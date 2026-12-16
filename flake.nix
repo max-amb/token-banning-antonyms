@@ -1,7 +1,7 @@
 {
   description = "token-bombing: contradiction-lexicon decoding intervention (see Research/token_bombing.md)";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.11";
 
   outputs = { self, nixpkgs }:
     let
