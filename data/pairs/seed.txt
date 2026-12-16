@@ -1,0 +1,17 @@
+# hand-curated functional pairs — edit freely.
+# format: wordA/wordB class      (class is a free tag for trigger-rate grouping)
+true/false verdict
+yes/no answer
+correct/incorrect verdict
+agree/disagree stance
+accept/reject stance
+positive/negative sentiment
+like/dislike sentiment
+success/failure outcome
+possible/impossible modality
+always/never frequency
+increase/decrease direction
+start/stop phase
+open/closed state
+safe/dangerous evaluation
+right/wrong verdict
