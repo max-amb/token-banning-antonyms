@@ -1,13 +1,13 @@
 {
   description = "token-bombing: contradiction-lexicon decoding intervention (see Research/token_bombing.md)";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
   outputs = { self, nixpkgs }:
     let
       system = "x86_64-linux";
       pkgs = import nixpkgs { inherit system; };
-      py = pkgs.python311.withPackages (ps: with ps; [
+      py = pkgs.python312.withPackages (ps: with ps; [
         torch
         transformers
         numpy
