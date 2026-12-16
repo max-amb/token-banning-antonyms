@@ -29,6 +29,11 @@ pytest tests/ -k "not integration"
 python -m tb.runner --arm none      --temperature 1.0 --prompt-idx 0
 python -m tb.runner --arm bomb_loser --temperature 1.0 --prompt-idx 0
 python -m tb.runner --arm nuke_both --temperature 1.0 --prompt-idx 0 --greedy
+
+# judge two runs (OpenAI API; pairwise, position-swapped, blinded — §12a)
+export OPENAI_API_KEY=sk-...
+python -m tb.judge --run-a runs/none-...jsonl --run-b runs/bomb_loser-...jsonl --n 50
+python -m tb.judge --run-a ... --run-b ... --dry   # cost preview, no calls
 ```
 
 ## Layout

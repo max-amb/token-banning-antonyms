@@ -14,6 +14,7 @@
         matplotlib
         pytest
         nltk
+        openai
       ]);
     in {
       devShells.${system}.default = pkgs.mkShell {
