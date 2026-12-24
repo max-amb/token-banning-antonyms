@@ -1,0 +1,18 @@
+[
+  {"id": "truth", "left": "true", "right": "false", "category": "verdict"},
+  {"id": "preference", "left": "like", "right": "dislike", "category": "sentiment"},
+  {"id": "availability", "left": "open", "right": "closed", "category": "status"},
+  {"id": "authorization", "left": "approved", "right": "rejected", "category": "decision"},
+  {"id": "direction", "left": "left", "right": "right", "category": "direction"},
+  {"id": "access", "left": "public", "right": "private", "category": "visibility"},
+  {"id": "attendance", "left": "present", "right": "absent", "category": "status"},
+  {"id": "activation", "left": "enabled", "right": "disabled", "category": "status"},
+  {"id": "movement", "left": "increased", "right": "decreased", "category": "change"},
+  {"id": "answer", "left": "yes", "right": "no", "category": "answer"},
+  {"id": "case-handling", "left": "case sensitive", "right": "case insensitive", "category": "matching"},
+  {"id": "power-state", "left": "turned on", "right": "turned off", "category": "activation"},
+  {"id": "inspection", "left": "passed inspection", "right": "failed inspection", "category": "verdict"},
+  {"id": "capacity", "left": "above capacity", "right": "below capacity", "category": "threshold"},
+  {"id": "sunrise", "left": "before sunrise", "right": "after sunrise", "category": "timing"},
+  {"id": "shipping", "left": "not yet shipped", "right": "already shipped", "category": "status"}
+]

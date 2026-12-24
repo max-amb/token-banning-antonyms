@@ -1,0 +1,300 @@
+{
+  "design": {
+    "version": 2,
+    "generator": "gpt2",
+    "generator_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "perplexity_model": "Qwen/Qwen2.5-0.5B",
+    "perplexity_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "temperatures": [
+      0.7,
+      1.0
+    ],
+    "seeds": [
+      17
+    ],
+    "max_new_tokens": 96,
+    "pairs_sha256": "78732ef726a083c0821b3c417fdc530b45478ae224c0fb743070e5c2d4d3d938",
+    "prompt_template": "Article:\n{source}\n\nSummary:",
+    "rubric": "summeval-consistency-v1",
+    "judge_model": "gpt-6.2-sol"
+  },
+  "overall": {
+    "prompts": 46,
+    "cases": 92,
+    "net_wins": {
+      "A": -5,
+      "B": -6,
+      "C": 12,
+      "DB": 0,
+      "DC": -1
+    },
+    "ranking": [
+      [
+        "C"
+      ],
+      [
+        "DB"
+      ],
+      [
+        "DC"
+      ],
+      [
+        "A"
+      ],
+      [
+        "B"
+      ]
+    ],
+    "comparisons": {
+      "C vs A": {
+        "wins": 14,
+        "losses": 10,
+        "judge_tie": 61,
+        "order_disagreement": 7,
+        "mean_net_preference": 0.043478260869565216,
+        "prompt_bootstrap_95pct": [
+          -0.06521739130434781,
+          0.15217391304347827
+        ],
+        "prompts_net_win": 10,
+        "prompts_net_loss": 7
+      },
+      "C vs DC": {
+        "wins": 15,
+        "losses": 14,
+        "judge_tie": 54,
+        "order_disagreement": 9,
+        "mean_net_preference": 0.010869565217391304,
+        "prompt_bootstrap_95pct": [
+          -0.10869565217391304,
+          0.14130434782608695
+        ],
+        "prompts_net_win": 9,
+        "prompts_net_loss": 12
+      },
+      "B vs A": {
+        "wins": 1,
+        "losses": 1,
+        "judge_tie": 89,
+        "order_disagreement": 1,
+        "mean_net_preference": 0.0,
+        "prompt_bootstrap_95pct": [
+          -0.032608695652173905,
+          0.032608695652173905
+        ],
+        "prompts_net_win": 1,
+        "prompts_net_loss": 1
+      },
+      "B vs DB": {
+        "wins": 2,
+        "losses": 3,
+        "judge_tie": 85,
+        "order_disagreement": 2,
+        "mean_net_preference": -0.010869565217391304,
+        "prompt_bootstrap_95pct": [
+          -0.06521739130434781,
+          0.032608695652173905
+        ],
+        "prompts_net_win": 2,
+        "prompts_net_loss": 3
+      }
+    }
+  },
+  "original_prompt_cohort": {
+    "prompts": 34,
+    "cases": 68,
+    "net_wins": {
+      "A": -4,
+      "B": -5,
+      "C": 23,
+      "DB": -4,
+      "DC": -10
+    },
+    "ranking": [
+      [
+        "C"
+      ],
+      [
+        "A",
+        "DB"
+      ],
+      [
+        "B"
+      ],
+      [
+        "DC"
+      ]
+    ],
+    "comparisons": {
+      "C vs A": {
+        "wins": 13,
+        "losses": 7,
+        "judge_tie": 43,
+        "order_disagreement": 5,
+        "mean_net_preference": 0.08823529411764706,
+        "prompt_bootstrap_95pct": [
+          -0.04411764705882353,
+          0.22058823529411767
+        ],
+        "prompts_net_win": 9,
+        "prompts_net_loss": 4
+      },
+      "C vs DC": {
+        "wins": 13,
+        "losses": 8,
+        "judge_tie": 40,
+        "order_disagreement": 7,
+        "mean_net_preference": 0.07352941176470588,
+        "prompt_bootstrap_95pct": [
+          -0.07352941176470588,
+          0.22058823529411767
+        ],
+        "prompts_net_win": 8,
+        "prompts_net_loss": 7
+      },
+      "B vs A": {
+        "wins": 1,
+        "losses": 1,
+        "judge_tie": 65,
+        "order_disagreement": 1,
+        "mean_net_preference": 0.0,
+        "prompt_bootstrap_95pct": [
+          -0.04411764705882353,
+          0.04411764705882353
+        ],
+        "prompts_net_win": 1,
+        "prompts_net_loss": 1
+      },
+      "B vs DB": {
+        "wins": 2,
+        "losses": 2,
+        "judge_tie": 62,
+        "order_disagreement": 2,
+        "mean_net_preference": 0.0,
+        "prompt_bootstrap_95pct": [
+          -0.0588235294117647,
+          0.0588235294117647
+        ],
+        "prompts_net_win": 2,
+        "prompts_net_loss": 2
+      }
+    }
+  },
+  "sol_prompt_cohort": {
+    "prompts": 12,
+    "cases": 24,
+    "net_wins": {
+      "A": -1,
+      "B": -1,
+      "C": -11,
+      "DB": 4,
+      "DC": 9
+    },
+    "ranking": [
+      [
+        "DC"
+      ],
+      [
+        "DB"
+      ],
+      [
+        "A",
+        "B"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "comparisons": {
+      "C vs A": {
+        "wins": 1,
+        "losses": 3,
+        "judge_tie": 18,
+        "order_disagreement": 2,
+        "mean_net_preference": -0.08333333333333333,
+        "prompt_bootstrap_95pct": [
+          -0.25,
+          0.08333333333333334
+        ],
+        "prompts_net_win": 1,
+        "prompts_net_loss": 3
+      },
+      "C vs DC": {
+        "wins": 2,
+        "losses": 6,
+        "judge_tie": 14,
+        "order_disagreement": 2,
+        "mean_net_preference": -0.16666666666666666,
+        "prompt_bootstrap_95pct": [
+          -0.33333333333333337,
+          0.0
+        ],
+        "prompts_net_win": 1,
+        "prompts_net_loss": 5
+      },
+      "B vs A": {
+        "wins": 0,
+        "losses": 0,
+        "judge_tie": 24,
+        "order_disagreement": 0,
+        "mean_net_preference": 0,
+        "prompt_bootstrap_95pct": [
+          0.0,
+          0.0
+        ],
+        "prompts_net_win": 0,
+        "prompts_net_loss": 0
+      },
+      "B vs DB": {
+        "wins": 0,
+        "losses": 1,
+        "judge_tie": 23,
+        "order_disagreement": 0,
+        "mean_net_preference": -0.041666666666666664,
+        "prompt_bootstrap_95pct": [
+          -0.125,
+          0.0
+        ],
+        "prompts_net_win": 0,
+        "prompts_net_loss": 1
+      }
+    }
+  },
+  "dose_metrics": {
+    "A": {
+      "rollouts": 92,
+      "mean_removed_mass": 0.0,
+      "reference_evictions": 0,
+      "ppl": 47.44567715174122,
+      "realized_share_of_yoked_mass": null
+    },
+    "B": {
+      "rollouts": 92,
+      "mean_removed_mass": 0.00043702195398835766,
+      "reference_evictions": 6,
+      "ppl": 47.42328260611012,
+      "realized_share_of_yoked_mass": null
+    },
+    "C": {
+      "rollouts": 92,
+      "mean_removed_mass": 0.006342887662165445,
+      "reference_evictions": 97,
+      "ppl": 45.39183375847927,
+      "realized_share_of_yoked_mass": null
+    },
+    "DB": {
+      "rollouts": 92,
+      "mean_removed_mass": 0.00037079833971197804,
+      "reference_evictions": 5,
+      "ppl": 47.482210606712236,
+      "realized_share_of_yoked_mass": 0.8477877259533716
+    },
+    "DC": {
+      "rollouts": 92,
+      "mean_removed_mass": 0.004622715915983502,
+      "reference_evictions": 44,
+      "ppl": 49.260776131902986,
+      "realized_share_of_yoked_mass": 0.7431244832294193
+    }
+  }
+}
