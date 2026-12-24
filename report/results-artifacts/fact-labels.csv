@@ -1,0 +1,6 @@
+run,arm,judge_model,facts,supported,contradicted,omitted,supported_rate
+focused-facts,A,gpt-6.2-sol,72,56,16,0,0.7777777777777778
+focused-facts,B,gpt-6.2-sol,72,55,15,2,0.7638888888888888
+focused-facts,C,gpt-6.2-sol,72,45,19,8,0.625
+focused-facts,DB,gpt-6.2-sol,72,56,16,0,0.7777777777777778
+focused-facts,DC,gpt-6.2-sol,72,56,16,0,0.7777777777777778

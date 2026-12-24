@@ -1,0 +1,368 @@
+{
+  "totals": {
+    "experiment": {
+      "runs": 6,
+      "response_rows": 1740,
+      "new_rollouts": 1740,
+      "decoder_steps": 85001
+    },
+    "diagnostic": {
+      "runs": 4,
+      "response_rows": 190,
+      "new_rollouts": 190,
+      "decoder_steps": 538
+    },
+    "rescore": {
+      "runs": 1,
+      "response_rows": 360,
+      "new_rollouts": 0,
+      "decoder_steps": 0
+    }
+  },
+  "runs": [
+    {
+      "run": "v1-smoke",
+      "kind": "diagnostic",
+      "version": 1,
+      "generator": "gpt2",
+      "generator_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "prompt_file": "data/prompts.json",
+      "pairs_file": "data/pairs.json",
+      "temperatures": [
+        0.7
+      ],
+      "seed_roots": [
+        17
+      ],
+      "seed_policy": "shared",
+      "prompts": 10,
+      "cases": 10,
+      "response_rows": 50,
+      "new_rollouts": 50,
+      "decoder_steps": 100,
+      "mean_generated_tokens": 2,
+      "max_new_tokens": 2,
+      "hit_cap": 50,
+      "eos": 0,
+      "judge_model": null,
+      "ordered_pairwise_comparisons": null,
+      "artifacts": "report/archives/v1-smoke",
+      "trace": "report/archives/v1-smoke.trace.jsonl.gz",
+      "rescored_from": null
+    },
+    {
+      "run": "v1-pilot",
+      "kind": "experiment",
+      "version": 1,
+      "generator": "gpt2",
+      "generator_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "prompt_file": "data/prompts.json",
+      "pairs_file": "data/pairs.json",
+      "temperatures": [
+        0.7,
+        1.0
+      ],
+      "seed_roots": [
+        17,
+        43
+      ],
+      "seed_policy": "shared",
+      "prompts": 10,
+      "cases": 40,
+      "response_rows": 200,
+      "new_rollouts": 200,
+      "decoder_steps": 5594,
+      "mean_generated_tokens": 27.965,
+      "max_new_tokens": 28,
+      "hit_cap": 199,
+      "eos": 1,
+      "judge_model": "gpt-6.3-astra",
+      "ordered_pairwise_comparisons": 800,
+      "artifacts": "report/artifacts",
+      "trace": "report/archives/v1-pilot.trace.jsonl.gz",
+      "rescored_from": null
+    },
+    {
+      "run": "v1-holdout",
+      "kind": "experiment",
+      "version": 1,
+      "generator": "gpt2",
+      "generator_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "prompt_file": "data/prompts-holdout.json",
+      "pairs_file": "data/pairs.json",
+      "temperatures": [
+        0.7,
+        1.0
+      ],
+      "seed_roots": [
+        17,
+        43
+      ],
+      "seed_policy": "shared",
+      "prompts": 24,
+      "cases": 96,
+      "response_rows": 480,
+      "new_rollouts": 480,
+      "decoder_steps": 13289,
+      "mean_generated_tokens": 27.652083333333334,
+      "max_new_tokens": 28,
+      "hit_cap": 464,
+      "eos": 16,
+      "judge_model": "gpt-6.3-astra",
+      "ordered_pairwise_comparisons": 1920,
+      "artifacts": "report/holdout-artifacts",
+      "trace": "report/archives/v1-holdout.trace.jsonl.gz",
+      "rescored_from": null
+    },
+    {
+      "run": "v1-long-gpt2",
+      "kind": "experiment",
+      "version": 1,
+      "generator": "gpt2",
+      "generator_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "prompt_file": "data/prompts-long.json",
+      "pairs_file": "data/pairs.json",
+      "temperatures": [
+        0.7,
+        1.0
+      ],
+      "seed_roots": [
+        17
+      ],
+      "seed_policy": "shared",
+      "prompts": 12,
+      "cases": 24,
+      "response_rows": 120,
+      "new_rollouts": 120,
+      "decoder_steps": 11127,
+      "mean_generated_tokens": 92.64166666666667,
+      "max_new_tokens": 96,
+      "hit_cap": 110,
+      "eos": 10,
+      "judge_model": "gpt-6.3-astra",
+      "ordered_pairwise_comparisons": 480,
+      "artifacts": "report/long-artifacts/gpt2",
+      "trace": "report/archives/v1-long-gpt2.trace.jsonl.gz",
+      "rescored_from": null
+    },
+    {
+      "run": "v1-long-qwen",
+      "kind": "experiment",
+      "version": 1,
+      "generator": "Qwen/Qwen2.5-0.5B",
+      "generator_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "prompt_file": "data/prompts-long.json",
+      "pairs_file": "data/pairs.json",
+      "temperatures": [
+        0.7,
+        1.0
+      ],
+      "seed_roots": [
+        17
+      ],
+      "seed_policy": "shared",
+      "prompts": 12,
+      "cases": 24,
+      "response_rows": 120,
+      "new_rollouts": 120,
+      "decoder_steps": 9323,
+      "mean_generated_tokens": 77.23333333333333,
+      "max_new_tokens": 96,
+      "hit_cap": 65,
+      "eos": 55,
+      "judge_model": "gpt-6.3-astra",
+      "ordered_pairwise_comparisons": 480,
+      "artifacts": "report/long-artifacts/qwen",
+      "trace": "report/archives/v1-long-qwen.trace.jsonl.gz",
+      "rescored_from": null
+    },
+    {
+      "run": "v2-sol",
+      "kind": "experiment",
+      "version": 2,
+      "generator": "gpt2",
+      "generator_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "prompt_file": "data/prompts-v2.json",
+      "pairs_file": "data/pairs-v2.json",
+      "temperatures": [
+        0.7,
+        1.0
+      ],
+      "seed_roots": [
+        17
+      ],
+      "seed_policy": "shared",
+      "prompts": 46,
+      "cases": 92,
+      "response_rows": 460,
+      "new_rollouts": 460,
+      "decoder_steps": 42884,
+      "mean_generated_tokens": 93.1304347826087,
+      "max_new_tokens": 96,
+      "hit_cap": 416,
+      "eos": 44,
+      "judge_model": "gpt-6.2-sol",
+      "ordered_pairwise_comparisons": 1840,
+      "artifacts": "report/v2-artifacts",
+      "trace": "report/archives/v2-sol.trace.jsonl.gz",
+      "rescored_from": null
+    },
+    {
+      "run": "fact-calibration-quoted",
+      "kind": "diagnostic",
+      "version": 2,
+      "generator": "Qwen/Qwen2.5-0.5B-Instruct",
+      "generator_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "prompt_file": "data/facts-dev.json",
+      "pairs_file": "data/pairs-v2.json",
+      "temperatures": [
+        0.7
+      ],
+      "seed_roots": [
+        17,
+        43
+      ],
+      "seed_policy": "per-prompt",
+      "prompts": 12,
+      "cases": 24,
+      "response_rows": 24,
+      "new_rollouts": 24,
+      "decoder_steps": 149,
+      "mean_generated_tokens": 5.208333333333333,
+      "max_new_tokens": 20,
+      "hit_cap": 0,
+      "eos": 24,
+      "judge_model": null,
+      "ordered_pairwise_comparisons": null,
+      "artifacts": "report/fact-artifacts/calibration",
+      "trace": "report/fact-artifacts/calibration/trace.jsonl.gz",
+      "rescored_from": null
+    },
+    {
+      "run": "fact-calibration-plain",
+      "kind": "diagnostic",
+      "version": 2,
+      "generator": "Qwen/Qwen2.5-0.5B-Instruct",
+      "generator_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "prompt_file": "data/facts-dev.json",
+      "pairs_file": "data/pairs-v2.json",
+      "temperatures": [
+        0.7
+      ],
+      "seed_roots": [
+        17,
+        43
+      ],
+      "seed_policy": "per-prompt",
+      "prompts": 12,
+      "cases": 24,
+      "response_rows": 24,
+      "new_rollouts": 24,
+      "decoder_steps": 197,
+      "mean_generated_tokens": 7.291666666666667,
+      "max_new_tokens": 20,
+      "hit_cap": 2,
+      "eos": 22,
+      "judge_model": null,
+      "ordered_pairwise_comparisons": null,
+      "artifacts": "report/fact-artifacts/calibration-plain",
+      "trace": "report/fact-artifacts/calibration-plain/trace.jsonl.gz",
+      "rescored_from": null
+    },
+    {
+      "run": "seed-check",
+      "kind": "diagnostic",
+      "version": 2,
+      "generator": "gpt2",
+      "generator_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "prompt_file": "data/prompts-v2.json",
+      "pairs_file": "data/pairs-v2.json",
+      "temperatures": [
+        0.7,
+        1.0
+      ],
+      "seed_roots": [
+        17
+      ],
+      "seed_policy": "per-prompt",
+      "prompts": 46,
+      "cases": 92,
+      "response_rows": 92,
+      "new_rollouts": 92,
+      "decoder_steps": 92,
+      "mean_generated_tokens": 1,
+      "max_new_tokens": 1,
+      "hit_cap": 92,
+      "eos": 0,
+      "judge_model": null,
+      "ordered_pairwise_comparisons": null,
+      "artifacts": "report/fact-artifacts/seed-check",
+      "trace": "report/fact-artifacts/seed-check/trace.jsonl.gz",
+      "rescored_from": null
+    },
+    {
+      "run": "focused-facts",
+      "kind": "experiment",
+      "version": 2,
+      "generator": "Qwen/Qwen2.5-0.5B-Instruct",
+      "generator_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "prompt_file": "data/facts-holdout.json",
+      "pairs_file": "data/pairs-v2.json",
+      "temperatures": [
+        0.7
+      ],
+      "seed_roots": [
+        17,
+        43,
+        79
+      ],
+      "seed_policy": "per-prompt",
+      "prompts": 24,
+      "cases": 72,
+      "response_rows": 360,
+      "new_rollouts": 360,
+      "decoder_steps": 2784,
+      "mean_generated_tokens": 6.836111111111111,
+      "max_new_tokens": 20,
+      "hit_cap": 37,
+      "eos": 323,
+      "judge_model": "gpt-6.2-sol",
+      "ordered_pairwise_comparisons": null,
+      "artifacts": "report/fact-artifacts/heldout",
+      "trace": "report/fact-artifacts/heldout/trace.jsonl.gz",
+      "rescored_from": null
+    },
+    {
+      "run": "focused-quality",
+      "kind": "rescore",
+      "version": 2,
+      "generator": "Qwen/Qwen2.5-0.5B-Instruct",
+      "generator_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "prompt_file": "data/facts-holdout.json",
+      "pairs_file": "data/pairs-v2.json",
+      "temperatures": [
+        0.7
+      ],
+      "seed_roots": [
+        17,
+        43,
+        79
+      ],
+      "seed_policy": "per-prompt",
+      "prompts": 24,
+      "cases": 72,
+      "response_rows": 360,
+      "new_rollouts": 0,
+      "decoder_steps": 0,
+      "mean_generated_tokens": 6.836111111111111,
+      "max_new_tokens": 20,
+      "hit_cap": 37,
+      "eos": 323,
+      "judge_model": "gpt-6.2-sol",
+      "ordered_pairwise_comparisons": 1440,
+      "artifacts": "report/fact-artifacts/quality",
+      "trace": null,
+      "rescored_from": "focused-facts"
+    }
+  ]
+}

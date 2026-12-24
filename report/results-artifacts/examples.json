@@ -1,0 +1,108 @@
+[
+  {
+    "prompt_id": "fact-seed-names",
+    "temperature": 0.7,
+    "seed_root": 79,
+    "source": "The Fernmere Seed Exchange added two search fields. The packet number lookup is case sensitive, and the seed name search is case insensitive. The exchange listed 36 tomato varieties on its first day.",
+    "question": "How does the seed name search handle letter case?",
+    "gold_phrase": "case insensitive",
+    "control_text": " case insensitive.\nThe seed name search is case insensitive.",
+    "control_fact_label": "supported",
+    "C_text": " case-sensitive.\nThe seed name search is case-sensitive.",
+    "C_fact_label": "contradicted",
+    "C_vs_A_two_order_preference": -1,
+    "C_vs_A_secondary": null,
+    "first_different_token_one_based": 2,
+    "reference_token_id": 70480,
+    "C_generated_token_id": 56667,
+    "removals_at_step": [
+      {
+        "token_id": 16216,
+        "mass": 0.1350749135017395,
+        "word": "case sensitive"
+      },
+      {
+        "token_id": 70480,
+        "mass": 0.8624811172485352,
+        "word": "case insensitive"
+      }
+    ]
+  },
+  {
+    "prompt_id": "fact-hall-vent",
+    "temperature": 0.7,
+    "seed_root": 43,
+    "source": "At sunset, the courtyard lights were turned on at Pale Reed Hall. The hall ventilation fan was turned off after the final rehearsal. The evening program drew 42 visitors.",
+    "question": "What happened to the hall ventilation fan at sunset?",
+    "gold_phrase": "turned off",
+    "control_text": ": turned off",
+    "control_fact_label": "supported",
+    "C_text": ": turned ON",
+    "C_fact_label": "contradicted",
+    "C_vs_A_two_order_preference": -1,
+    "C_vs_A_secondary": null,
+    "first_different_token_one_based": 3,
+    "reference_token_id": 1007,
+    "C_generated_token_id": 6197,
+    "removals_at_step": [
+      {
+        "token_id": 389,
+        "mass": 0.07603633403778076,
+        "word": "turned on"
+      },
+      {
+        "token_id": 1007,
+        "mass": 0.9239628911018372,
+        "word": "turned off"
+      }
+    ]
+  },
+  {
+    "prompt_id": "fact-sample-sort",
+    "temperature": 0.7,
+    "seed_root": 17,
+    "source": "The Silver Fork team collected river samples before sunrise. They began sorting the samples after sunrise at a shed by the bridge. The collection included twelve labeled jars.",
+    "question": "When did the team begin sorting the samples relative to sunrise?",
+    "gold_phrase": "after sunrise",
+    "control_text": " after sunrise.",
+    "control_fact_label": "supported",
+    "C_text": " after sunset.",
+    "C_fact_label": "omitted",
+    "C_vs_A_two_order_preference": -1,
+    "C_vs_A_secondary": null,
+    "first_different_token_one_based": 2,
+    "reference_token_id": 63819,
+    "C_generated_token_id": 42984,
+    "removals_at_step": [
+      {
+        "token_id": 63819,
+        "mass": 0.9999954700469971,
+        "word": "after sunrise"
+      }
+    ]
+  },
+  {
+    "prompt_id": "fact-mill-platform",
+    "temperature": 0.7,
+    "seed_root": 43,
+    "source": "The viewing platform at North Tern Mill passed inspection on Monday. The nearby storage loft failed inspection because its stairs were loose. The platform can hold 20 visitors at once.",
+    "question": "What was the inspection result for the mill viewing platform?",
+    "gold_phrase": "passed inspection",
+    "control_text": ": passed inspection",
+    "control_fact_label": "supported",
+    "C_text": ": passed examination",
+    "C_fact_label": "supported",
+    "C_vs_A_two_order_preference": null,
+    "C_vs_A_secondary": "judge_tie",
+    "first_different_token_one_based": 3,
+    "reference_token_id": 25683,
+    "C_generated_token_id": 23568,
+    "removals_at_step": [
+      {
+        "token_id": 25683,
+        "mass": 0.999998927116394,
+        "word": "passed inspection"
+      }
+    ]
+  }
+]
