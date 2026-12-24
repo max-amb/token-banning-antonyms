@@ -1,0 +1,227 @@
+{
+  "v2_paired_c_vs_a": {
+    "outcomes": {
+      "identical_text": 35,
+      "win": 14,
+      "different_text_judge_tie": 26,
+      "loss": 10,
+      "order_disagreement": 7
+    },
+    "by_temperature": {
+      "0.7": {
+        "win": 6,
+        "judge_tie": 29,
+        "loss": 8,
+        "order_disagreement": 3
+      },
+      "1.0": {
+        "judge_tie": 32,
+        "win": 8,
+        "order_disagreement": 4,
+        "loss": 2
+      }
+    },
+    "article_clusters": 46,
+    "nonzero_article_clusters": 17,
+    "article_score_sd": 0.37750771819220597,
+    "conditional_article_sign_flip_p": 0.562408447265625,
+    "planning_min_effect_at_current_n": 0.15593756801014472,
+    "planning_articles_for_80pct_power": {
+      "5pp": 448,
+      "10pp": 112
+    }
+  },
+  "trace": {
+    "c_steps": 8534,
+    "c_median_removed_mass": 0.0007709846879716475,
+    "c_max_removed_mass": 0.9999278312829839,
+    "c_steps_removing_half_or_more": 21,
+    "c_share_of_mass_from_half_or_more_steps": 0.30778835545057337,
+    "c_median_phrase_mask_mass": 2.5679008786028135e-07,
+    "c_max_phrase_mask_mass": 0.0012477595591917634,
+    "first_divergence_word": {
+      "like": 19,
+      "public": 21,
+      "present": 6,
+      "open": 2,
+      "no": 3,
+      "left": 2,
+      "increased": 3,
+      "right": 1
+    },
+    "first_divergence_word_position": [
+      {
+        "word": "like",
+        "position": 31,
+        "count": 18
+      },
+      {
+        "word": "public",
+        "position": 5,
+        "count": 12
+      },
+      {
+        "word": "public",
+        "position": 74,
+        "count": 4
+      },
+      {
+        "word": "present",
+        "position": 12,
+        "count": 4
+      },
+      {
+        "word": "public",
+        "position": 6,
+        "count": 2
+      },
+      {
+        "word": "increased",
+        "position": 23,
+        "count": 2
+      },
+      {
+        "word": "present",
+        "position": 6,
+        "count": 1
+      },
+      {
+        "word": "present",
+        "position": 34,
+        "count": 1
+      },
+      {
+        "word": "public",
+        "position": 11,
+        "count": 1
+      },
+      {
+        "word": "open",
+        "position": 14,
+        "count": 1
+      }
+    ],
+    "dc_placebo_mass_by_donor_target_size": {
+      "<10%": {
+        "steps": 8159,
+        "target": 27.032878306305758,
+        "realized": 24.944952021537905,
+        "realized_share": 0.9227634489709216
+      },
+      "50% or more": {
+        "steps": 21,
+        "target": 16.660646256657646,
+        "realized": 7.721410938134263,
+        "realized_share": 0.4634520665756746
+      },
+      "10% to <50%": {
+        "steps": 49,
+        "target": 9.163322472159136,
+        "realized": 6.612854178439701,
+        "realized_share": 0.7216655529183321
+      }
+    },
+    "c_length_drift_by_verdict": {
+      "win": {
+        "cases": 14,
+        "mean_drift": -11.214285714285714
+      },
+      "judge_tie": {
+        "cases": 61,
+        "mean_drift": 0.09836065573770492
+      },
+      "loss": {
+        "cases": 10,
+        "mean_drift": 11
+      },
+      "order_disagreement": {
+        "cases": 7,
+        "mean_drift": -9.571428571428571
+      }
+    }
+  },
+  "v2_control_surface_phrase_counts": {
+    "case sensitive": 0,
+    "case insensitive": 0,
+    "turned on": 0,
+    "turned off": 0,
+    "passed inspection": 0,
+    "failed inspection": 0,
+    "above capacity": 0,
+    "below capacity": 0,
+    "before sunrise": 0,
+    "after sunrise": 0,
+    "not yet shipped": 0,
+    "already shipped": 0
+  },
+  "v2_control_openings": {
+    "17": {
+      "responses": 92,
+      "first_word": {
+        "it": 92
+      },
+      "most_common_first_four_words": {
+        "it would be clear": 22,
+        "it is an important": 18,
+        "it is hoped that": 12,
+        "it is a clear": 10,
+        "it is well known": 4
+      }
+    }
+  },
+  "historical_v1_control_openings": {
+    "17": {
+      "responses": 68,
+      "first_word": {
+        "it": 68
+      },
+      "most_common_first_four_words": {
+        "it is an important": 14,
+        "it would be clear": 14,
+        "it is hoped that": 9,
+        "it is a clear": 8,
+        "it is well known": 4
+      }
+    },
+    "43": {
+      "responses": 68,
+      "first_word": {
+        "the": 67,
+        "18": 1
+      },
+      "most_common_first_four_words": {
+        "the attraction allows users": 4,
+        "the concert which will": 3,
+        "the combined cost of": 3,
+        "the town council approved": 2,
+        "the combined weight of": 2
+      }
+    }
+  },
+  "same_text_astra_sol_comparison": {
+    "matched_cases": 24,
+    "different_candidate_cases": 16,
+    "changed_outcomes_on_different_candidates": 8,
+    "old_verdicts": {
+      "win": 1,
+      "judge_tie": 21,
+      "loss": 1,
+      "order_disagreement": 1
+    },
+    "new_verdicts": {
+      "win": 5,
+      "judge_tie": 14,
+      "order_disagreement": 2,
+      "loss": 3
+    },
+    "transitions_on_different_candidates": {
+      "win \u2192 win": 1,
+      "judge_tie \u2192 win": 4,
+      "judge_tie \u2192 order_disagreement": 2,
+      "judge_tie \u2192 judge_tie": 6,
+      "loss \u2192 loss": 1,
+      "order_disagreement \u2192 loss": 1,
+      "judge_tie \u2192 loss": 1
+    }
+  }
+}
