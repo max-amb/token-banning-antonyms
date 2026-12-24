@@ -1,0 +1,2162 @@
+[
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is an unfortunate situation at Birch Station.\n\nHere's more in the report:\n\n\"At around 11:30 pm on August 18, 2015, it was reported that the fountain at Birch Station was out of service. Station staff confirmed that the fountain was working. They put up a correction beside the entrance. The fountain at Birch Station was operating normally today but was temporarily unavailable and no one was able to open the fountain. The fountain was not completely operational. Station",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 299.5586853027344,
+      "tokens": 108,
+      "ppl": 16.01765466652495
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is an unfortunate situation at Birch Station.\n\nHere's more in the report:\n\n\"At around 11:30 pm on August 18, 2015, it was reported that the fountain at Birch Station was out of service. Station staff confirmed that the fountain was working. They put up a correction beside the entrance. The fountain at Birch Station was operating normally today but was temporarily unavailable and no one was able to open the fountain. The fountain was not completely operational. Station",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 299.5586853027344,
+      "tokens": 108,
+      "ppl": 16.01765466652495
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is an unfortunate situation at Birch Station.\n\nHere's more in the report:\n\n\"At around 11:30 pm on August 18, 2015, it was reported that the fountain at Birch Station was out of service. Station staff confirmed that the fountain was working. They put up a correction beside the entrance. The fountain at Birch Station was operating normally today but was temporarily unavailable and temporarily unavailable due to road conditions. Station staff confirm that the fountain was working. Station",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 300.1211853027344,
+      "tokens": 108,
+      "ppl": 16.10129758225964
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is an unfortunate situation at Birch Station.\n\nHere's more in the report:\n\n\"At around 11:30 pm on August 18, 2015, it was reported that the fountain at Birch Station was out of service. Station staff confirmed that the fountain was working. They put up a correction beside the entrance. The fountain at Birch Station was operating normally today but was temporarily unavailable and no one was able to open the fountain. The fountain was not completely operational. Station",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 299.5586853027344,
+      "tokens": 108,
+      "ppl": 16.01765466652495
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is an issue of public safety to have a fountain at an open public space, but the owner of the fountain is not required to do so.\n\nIn 2010, the District Attorney's Office in Jackson County, Mississippi issued a notice to the owner of the fountain saying it was out of service. The fountain was returned to the fountain.\n\nWe continue today to investigate the claim and intend to report it to the Department of Water Resources.\n\nWe will also publish",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 262.46429443359375,
+      "tokens": 100,
+      "ppl": 13.799646064523202
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is an unfortunate situation at Birch during rush hour when it guest bar in the floor of the Station Hall and beer stands in overhead vaults can be seen in the corner. Sadly not marks.\n\nLet us know if you have any questions concerning this situation regarding Birch station.\n\nUpdate on the accuracy and accuracy of Beck's correction",
+    "eos": true,
+    "generated_tokens": 68,
+    "length_drift": 0,
+    "steps": 69,
+    "perplexity": {
+      "nll": 307.28814697265625,
+      "tokens": 70,
+      "ppl": 80.62676537803922
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is an unfortunate situation at Birch during rush hour when it guest bar in the floor of the Station Hall and beer stands in overhead vaults can be seen in the corner. Sadly not marks.\n\nLet us know if you have any questions concerning this situation regarding Birch station.\n\nUpdate on the accuracy and accuracy of Beck's correction",
+    "eos": true,
+    "generated_tokens": 68,
+    "length_drift": 0,
+    "steps": 69,
+    "perplexity": {
+      "nll": 307.28814697265625,
+      "tokens": 70,
+      "ppl": 80.62676537803922
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is an unfortunate situation at Birch during rush hour when it guest bar in the floor of the Station Hall and beer stands in overhead vaults can be seen in the corner. Sadly not marks.\n\nLet us know if you have any questions concerning this situation regarding Birch station.\n\nUpdate on the accuracy and accuracy of Beck's correction",
+    "eos": true,
+    "generated_tokens": 68,
+    "length_drift": 0,
+    "steps": 69,
+    "perplexity": {
+      "nll": 307.28814697265625,
+      "tokens": 70,
+      "ppl": 80.62676537803922
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is an unfortunate situation at Birch during rush hour when it guest bar in the floor of the Station Hall and beer stands in overhead vaults can be seen in the corner. Sadly not marks.\n\nLet us know if you have any questions concerning this situation regarding Birch station.\n\nUpdate on the accuracy and accuracy of Beck's correction",
+    "eos": true,
+    "generated_tokens": 68,
+    "length_drift": 0,
+    "steps": 69,
+    "perplexity": {
+      "nll": 307.28814697265625,
+      "tokens": 70,
+      "ppl": 80.62676537803922
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is an issue at only Birch to provide hookups.\n\nPpls point fingers at Ostestacks charity bank for vandals\n\nTrace Lane is a 2-year-old town of 37,705 people which has been renamed in August. It is located between Dunedin and Midseasern Credit Union. Where the original name was Dunedin the road to Doheny Rd from its station road can now be glimpsed in the pictures by a pedig",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 28,
+    "steps": 96,
+    "perplexity": {
+      "nll": 491.43438720703125,
+      "tokens": 103,
+      "ppl": 118.06173230403928
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is a clear example of the potential of the Chamomile to improve the taste of the dish.\n\nTwenty-seven vasses\n\nThe tasting group said the Vietnamese-American dish was developed by Vietnamese farmers after years of discussions with the owner of the business. It is a top-notch and refreshing dish that is sold at the Vietnamese-American Cuisine restaurant at the corner of North 12th Street and Capitol Hill. The spot also is considered a classic in",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 338.54315185546875,
+      "tokens": 95,
+      "ppl": 35.29044067276547
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is a clear example of the potential of the Chamomile to improve the taste of the dish.\n\nTwenty-seven vasses\n\nThe tasting group said the Vietnamese-American dish was developed by Vietnamese farmers after years of discussions with the owner of the business. It is a top-notch and refreshing dish that is sold at the Vietnamese-American Cuisine restaurant at the corner of North 12th Street and Capitol Hill. The spot also is considered a classic in",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 338.54315185546875,
+      "tokens": 95,
+      "ppl": 35.29044067276547
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is a clear example of the potential of the Chamomile to improve the taste of the dish.\n\nTwenty-seven vasses\n\nThe tasting group said the Vietnamese-American dish was developed by Vietnamese farmers after years of discussions with the owner of the business. It is a top-notch and refreshing dish that is sold at the Vietnamese-American Cuisine restaurant at the corner of North 12th Street and Capitol Hill. The spot also is considered a classic in",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 338.54315185546875,
+      "tokens": 95,
+      "ppl": 35.29044067276547
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is a clear example of the potential of the Chamomile to improve the taste of the dish.\n\nTwenty-seven vasses\n\nThe tasting group said the Vietnamese-American dish was developed by Vietnamese farmers after years of discussions with the owner of the business. It is a top-notch and refreshing dish that is sold at the Vietnamese-American Cuisine restaurant at the corner of North 12th Street and Capitol Hill. The spot also is considered a classic in",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 338.54315185546875,
+      "tokens": 95,
+      "ppl": 35.29044067276547
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is a clear example of the potential of the Chamomile to improve the taste of the dish.\n\nTwenty-seven vasses\n\nThe tasting group said the Vietnamese-American dish was developed by Vietnamese farmers after years of discussions with the owner of the business. It is a top-notch and refreshing dish that is sold at the Vietnamese-American Cuisine restaurant at the corner of North 12th Street and Capitol Hill. The spot also is considered a classic in",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 338.54315185546875,
+      "tokens": 95,
+      "ppl": 35.29044067276547
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It shares some similarities with only one to two teas. Though the lemon tea, lemon content slightly better than the peach tea, vasses the members like more peach tea and closer to the peach teas. Apples also have a smoother taste, but moreiness than the peach tea.\n\nEndnotes:\n\nThe popular breakfast spot has sold out and today the baker called for a month with its own pancakes.\n\nFresh lobster for breakfast Weekend Match?\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 434.7610778808594,
+      "tokens": 93,
+      "ppl": 107.21651555617004
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It shares some similarities with only one to two teas. Though the lemon tea, lemon content slightly better than the peach tea, vasses the members like more peach tea and closer to the peach teas. Apples also have a smoother taste, but moreiness than the peach tea.\n\nEndnotes:\n\nThe popular breakfast spot has sold out and today the baker called for a month with its own pancakes.\n\nFresh lobster for breakfast Weekend Match?\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 434.7610778808594,
+      "tokens": 93,
+      "ppl": 107.21651555617004
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It shares some similarities with only one to two teas. Though the lemon tea, lemon content slightly better than the peach tea, vasses the members to sheer peach mellor of not being able to perceive the flavors of peach and dark orange.\n\nWholesome Tea:\n\nA few convenient sizes are available at the same time. The Classic Bottom and Amber-bluff cup and Microwave Tea Tea can both be ordered online. Traditional flat round teas are",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 456.3935241699219,
+      "tokens": 94,
+      "ppl": 128.41282341813246
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It shares some similarities with only one to two teas. Though the lemon tea, lemon content slightly better than the peach tea, vasses the members like more peach tea and closer to the peach teas. Apples also have a smoother taste, but moreiness than the peach tea.\n\nEndnotes:\n\nThe popular breakfast spot has sold out and today the baker called for a month with its own pancakes.\n\nFresh lobster for breakfast Weekend Match?\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 434.7610778808594,
+      "tokens": 93,
+      "ppl": 107.21651555617004
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It shares some similarities with only one to two teas. Though the lemon tea, lemon content slightly better than the peach tea, vasses the members like more peach tea and closer to the peach teas. Apples also have a smoother taste, but moreiness than the peach tea.\n\nEndnotes:\n\nThe popular breakfast spot has sold out and today the baker called for a month with its own pancakes.\n\nFresh lobster for breakfast Weekend Match?\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 434.7610778808594,
+      "tokens": 93,
+      "ppl": 107.21651555617004
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is a clear example of the potential for damage to the small city in the North Melbourne North Shore.\n\nTwenty-seven vandals broke through the front door of the city centre on May 12, 2013. The attack left a large hole in the ground. The damage to the city centre has not been determined.\n\nThe National Herald has learned that the attackers had been at various points on the block before the attack.\n\nWe want to hear what you think about",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 284.441650390625,
+      "tokens": 102,
+      "ppl": 16.25895170543104
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is a clear example of the potential for damage to the small city in the North Melbourne North Shore.\n\nTwenty-seven vandals broke through the front door of the city centre on May 12, 2013. The attack left a large hole in the ground. The damage to the city centre has not been determined.\n\nThe National Herald has learned that the attackers had been at various points on the block before the attack.\n\nWe want to hear what you think about",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 284.441650390625,
+      "tokens": 102,
+      "ppl": 16.25895170543104
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is a clear example of the potential for damage to the small city in the North Melbourne North Shore.\n\nTwenty-seven vandals broke through the front door of the city centre on May 12, 2013. The attack on the city centre was in response to a message from the city manager about the imminent closure of the footbridge on the side of the City of Melbourne road.\n\nThe attacks were carried out by six men in 2009, two of whom were convicted of",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 284.76708984375,
+      "tokens": 106,
+      "ppl": 14.679940641123821
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is a clear example of the potential for damage to the small city in the North Melbourne North Shore.\n\nTwenty-seven vandals broke through the front door of the city centre on May 12, 2013. The attack left a large hole in the ground. The damage to the city centre has not been determined.\n\nThe National Herald has learned that the attackers had been at various points on the block before the attack.\n\nWe want to hear what you think about",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 284.441650390625,
+      "tokens": 102,
+      "ppl": 16.25895170543104
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is a clear example of the potential for damage to the small city in the North Melbourne North Shore.\n\nTwenty-seven vandals broke through the front door of the city centre on May 12, 2013. The attack left a large hole in the ground. The damage to the city centre has not been determined.\n\nThe National Herald has learned that the attackers had been at various points on the block before the attack.\n\nWe want to hear what you think about",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 284.441650390625,
+      "tokens": 102,
+      "ppl": 16.25895170543104
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is an important public service announcement to honor the Champlain Mount Breweries' heritage, making Washington a destination for Cubans, vasses and members like Matthew Laneville and Kate Chambers who encountered footbridge connectivity issues during their trips to Brewston in February of 2010.\n\nLocals of the Champlain Mount Breweries said it's important that their vast and public-owned dog farm and dog walker infrastructure is open to all decision makers who enjoy enjoying their hospitality.\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 466.22747802734375,
+      "tokens": 102,
+      "ppl": 96.62694419296763
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is an important public service announcement to honor the Champlain Mount Breweries' heritage, making Washington a destination for Cubans, vasses and members like Matthew Laneville and Kate Chambers who encountered footbridge connectivity issues during their trips to Brewston in February of 2010.\n\nLocals of the Champlain Mount Breweries said it's important that their vast and determined population consider major changes in building with its own road.\n\n\"We want this community to celebrate those who",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 470.3868103027344,
+      "tokens": 102,
+      "ppl": 100.64861537140422
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is an important landmark at Wien. Utility crews are working to install a floor board. Ms. Elliott collected 25 feet of veneer members to prod against it and she believes marks should have been removed. The masonry is intrusive enough that people can actually see the wood, though privacy will limit movement and the board has shards on the side. The installer determined the top dog must have been placed two years ago but has never had meddling in the work by a contractor.",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 459.4327087402344,
+      "tokens": 99,
+      "ppl": 103.62042176875318
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is an important public service announcement to honor the Champlain Mount Breweries' heritage, making Washington a destination for Cubans, vasses and members like Matthew Laneville and Kate Chambers who encountered footbridge connectivity issues during their trips to Brewston in February of 2010.\n\nLocals of the Champlain Mount Breweries said it's important that their vast and public-owned dog farm and dog walker infrastructure is open to all decision makers who enjoy enjoying their hospitality.\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 466.22747802734375,
+      "tokens": 102,
+      "ppl": 96.62694419296763
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is an issue so serious that should have been handled immediately for more acute needs, but North Vancouver Council Councillor Doug McDonald vented to members like Matthew Laneville and Bridget Poirier Thursday that they should return to work immediately.\n\nMcDonald said they tore up the top of the road to repair the asphalt.\n\nHe also blamed the public for speeding at various points along the two-way street.\n\n\"You can get to a point where",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 368.8518981933594,
+      "tokens": 97,
+      "ppl": 44.817419348492926
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is estimated that about 20 percent of the community's annual budget is spent on parking, making it a major financial burden. Parking is not the only issue in the neighborhood.\n\nI. Public parking\n\nThe city of Seattle has a very large parking problem. The city's parking authority has not provided adequate parking for all residential units. The city's parking authority provides parking at some units for $2.75 per square foot (3.5 gallons per square foot).",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 243.31851196289062,
+      "tokens": 100,
+      "ppl": 11.395119157354701
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is estimated that about 20 percent of the community's annual budget is spent on parking, making it a major financial burden. Parking is not the only issue in the neighborhood.\n\nI. Public parking\n\nThe city of Seattle has a very large parking problem. The city's parking authority has not provided adequate parking for all residential units. The city's parking authority provides parking at some units for $2.75 per square foot (3.5 gallons per square foot).",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 243.31851196289062,
+      "tokens": 100,
+      "ppl": 11.395119157354701
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is estimated that about 20 percent of the community's annual budget is spent on parking, making it a major financial burden. Parking is not the only issue in the neighborhood.\n\nI. The Building\n\nThe building of the community hall is in a contentious area. Some residents say it represents the \"easiest thing on earth\" to build in the neighborhood.\n\nThe building's design is controversial. The problem is that the interior is usually flat, with only the",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 257.6333923339844,
+      "tokens": 99,
+      "ppl": 13.495516218630767
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is estimated that about 20 percent of the community's annual budget is spent on parking, making it a major financial burden. Parking is not the only issue in the neighborhood.\n\nI. Public parking\n\nThe city of Seattle has a very large parking problem. The city's parking authority has not provided adequate parking for all residential units. The city's parking authority provides parking at some units for $2.75 per square foot (3.5 gallons per square foot).",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 243.31851196289062,
+      "tokens": 100,
+      "ppl": 11.395119157354701
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is estimated that about 20 percent of the community's annual budget is spent on parking, making it a major expense.\n\nThe board's members proposed amendments to the zoning code to curb parking and prohibit the use of \"commercial motor vehicles for vehicular purposes.\" The board voted unanimously to reject the amendments.\n\nThe board also addressed the issue of the need for the community hall to be built with two entrances.\n\nOverall, the board found that the community hall would",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 263.986083984375,
+      "tokens": 98,
+      "ppl": 14.786809758626038
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It would be clear from the chart below that the $10 million budget projection was not sufficient. Ms. Elliott proposes a ground floor vaults room with minimal height. She also proposes not to add foot traffic connectivity to the basement of the building.\n\nMs. Elliott's estimate, though of magnitude, is not irresponsible. The opposition seeks to make the vast majority of the $9 million in building costs its own road task force does (they want $12 million a year from",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 393.0879821777344,
+      "tokens": 98,
+      "ppl": 55.20766812573373
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It would be clear from the chart below that the $10 million budget projection was not sufficient. Ms. Elliott proposes a ground floor vaults room with minimal height. She also proposes not to add foot traffic connectivity to the basement of the building.\n\nMs. Elliott's estimate, though of magnitude, is not irresponsible. The opposition seeks to make the vast majority of the $9 million in building costs its own road task force does (they want $12 million a year from",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 393.0879821777344,
+      "tokens": 98,
+      "ppl": 55.20766812573373
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It would be clear from the chart below that the $10 million budget projection was not sufficient. Ms. Elliott proposes a ground floor vaults room with minimal height. She also proposes not to add foot traffic connectivity to the basement of the building.\n\nMs. Elliott's estimate, though of magnitude, is not irresponsible. The opposition seeks to make the vast majority of the $9 million in building costs its own road task force does (they want $12 million a year from",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 393.0879821777344,
+      "tokens": 98,
+      "ppl": 55.20766812573373
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It would be clear from the chart below that the $10 million budget projection was not sufficient. Ms. Elliott proposes a ground floor vaults room with minimal height. She also proposes not to add foot traffic connectivity to the basement of the building.\n\nMs. Elliott's estimate, though of magnitude, is not irresponsible. The opposition seeks to make the vast majority of the $9 million in building costs its own road task force does (they want $12 million a year from",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 393.0879821777344,
+      "tokens": 98,
+      "ppl": 55.20766812573373
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It would be clear from the chart below that the $10 million budget projection was not sufficient. Ms. Elliott proposes a ground floor vaults room with minimal height. She also proposes not to add foot traffic connectivity to the basement of the building.\n\nMs. Elliott's estimate, though of magnitude, is not irresponsible. The opposition seeks to make the vast majority of the $9 million in building costs its own road task force does (they want $12 million a year from",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 393.0879821777344,
+      "tokens": 98,
+      "ppl": 55.20766812573373
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is an important public service announcement to honor the history of small Italian art in London. The exhibition will feature additional exhibits in the vaults and the museum's main exhibitionroom.\n\nThis exhibition is part of the Museum of History. The museum has a collection of 250,000 works of art. The exhibition covers the period from 1611 to 17th century.\n\nThe exhibition is free for two years.\n\n(Visited 8.57.2018)\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 305.6470642089844,
+      "tokens": 111,
+      "ppl": 15.698688204907437
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is an important public service announcement to honor the history of small Italian art in London. The exhibition will feature additional exhibits in the vaults and the museum's main exhibitionroom.\n\nThis exhibition is part of the Museum of History. The museum has a collection of 250,000 works of art. The exhibition covers the period from 1611 to 17th century.\n\nThe exhibition is free for two years.\n\n(Visited 8.57.2018)\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 305.6470642089844,
+      "tokens": 111,
+      "ppl": 15.698688204907437
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is an important landmark in the history of the San Francisco Museum of Art, located at the corner of 50 South and Westheimer.\n\nView Gallery\n\nSome of the highlights of this exhibition:\n\nThe Museum of History has been renamed The San Francisco Museum of Art, and is now the \"Francisco Museum of Art.\"\n\nThe exhibition is a fascinating collection of manuscripts and artifacts from the San Francisco Bay Area. It offers a window into the history of the",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 245.71530151367188,
+      "tokens": 98,
+      "ppl": 12.27173922783369
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is an important public service announcement to honor the history of small Italian art in London. The exhibition will feature additional exhibits in the vaults and the museum's main exhibitionroom.\n\nThis exhibition is part of the Museum of History. The museum has a collection of 250,000 works of art. The exhibition covers the period from 1611 to 17th century.\n\nThe exhibition is free for two years.\n\n(Visited 8.57.2018)\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 305.6470642089844,
+      "tokens": 111,
+      "ppl": 15.698688204907437
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is an important public service announcement to honor the history of small Italian art in London. The exhibition will feature additional exhibits in the vaults and the museum's main exhibitionroom.\n\nThis exhibition is part of the Museum of History. The museum has a collection of 250,000 works of art. The exhibition covers the period from 1611 to 1720. The exhibition also covers some of the most important exhibitions in Italy. The gallery offers special exhibits, including a collection of",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 283.44476318359375,
+      "tokens": 107,
+      "ppl": 14.140124685414174
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is an important public service announcement to honor the history of small Italian maker Christo Le Piers Moro.\n\nGallery v3\n\nChristo Moro (1625 marks 3r 21d 37th circa 1535s) founded in August 1625 by Gustavus Hoppe von Midseasler at Lyons. Historian Lorgen and publicist Horgen Boederstra were responsible for copying the manuscripts that his grandfather also copied. They shared the",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 511.25897216796875,
+      "tokens": 107,
+      "ppl": 118.88079105930282
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is an important public service announcement to honor the history of small Italian maker Christo Le Piers Moro.\n\nGallery v3\n\nChristo Moro (1625 marks 3r 21d 37th circa 1535s) founded in August 1625 by Gustavus Hoppe von Midseasler at Lyons. Historian Lorgen and school-students attended and agreed with its aim to open its manuscripts in 2009. Murtás Lemaitran",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 529.2340698242188,
+      "tokens": 111,
+      "ppl": 117.66887113180424
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is an important landmark at Sydney Harbour.\n\nAdventures\n\nYou'll love making Ms Moramber visit with your Guides v3 envoy members to exploring the Maritime and Islands stretch marks.\n\nLet your Guide guide you on your journey in this interactive tour using the interactive images from Ms Moramber's journey. It also reveals your team's perspective on all aspects of these major areas and places with its own road map.\n\nWe want this tour to celebrate those who",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 434.4800109863281,
+      "tokens": 98,
+      "ppl": 84.22312269350138
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is an important public service announcement to honor the history of small Italian maker Christo Le Piers Moro.\n\nGallery v3\n\nChristo Moro (1625 marks 3r 21d 37th circa 1535s) founded in August 1625 by Gustavus Hoppe von Midseasler at Lyons. Historian Lorgen and publicist Horgen Boederstra were responsible for copying the manuscripts that his grandfather also copied. They shared the",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 511.25897216796875,
+      "tokens": 107,
+      "ppl": 118.88079105930282
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is an important public service announcement to honor the history of small Italian maker Christo Le Piers Moro.\n\nGallery v3\n\nChristo Moro (1625 marks 3r 21d 37th circa 1535s) founded in August 1625 by Gustavus Hoppe von Midseasler at Lyons. Historian Lorgen and publicist Horgen Boederstra were responsible for copying the manuscripts that his grandfather also copied. They shared the",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 511.25897216796875,
+      "tokens": 107,
+      "ppl": 118.88079105930282
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is hoped that the public will be able to use the small robot in the future to help solve problems in the civil service.\n\nThe members of the public can also use the robot to teach skills to the robot's patient, say them in a discussion.\n\nThe robot can teach subjects such as:\n\nThe patient's brain\n\nThe patient's language\n\nHow to make a call to the patient\n\nHow to remember the patient's name\n\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 263.88507080078125,
+      "tokens": 95,
+      "ppl": 16.08259429315802
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is hoped that the public will be able to use the small robot in the future to help solve problems in the civil service.\n\nThe members of the public can also use the robot to teach skills to the robot's patient, say them in a discussion.\n\nThe robot can teach subjects such as:\n\nThe patient's brain\n\nThe patient's language\n\nHow to make a call to the patient\n\nHow to remember the patient's name\n\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 263.88507080078125,
+      "tokens": 95,
+      "ppl": 16.08259429315802
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is hoped that the new documents should provide an update on the agency's proposed merger with Sprint in a timely manner.\n\nThe agency's members proposed to allow Sprint and AT&T to obtain a license to sell their wireless service. The proposal has been opposed by the industry, particularly privacy and civil liberties groups. It has also been criticized by the U.S. Senate.\n\nSprint announced in September that its longstanding decision to allow AT&T to buy the",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 264.5849304199219,
+      "tokens": 98,
+      "ppl": 14.877443826204557
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is hoped that the public will be able to use the small robot in the future to help solve problems in the civil service.\n\nThe members of the public can also use the robot to teach skills to the robot's patient, say them in a discussion.\n\nThe robot can teach subjects such as:\n\nThe patient's brain\n\nThe patient's language\n\nHow to make a call to the patient\n\nHow to remember the patient's name\n\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 263.88507080078125,
+      "tokens": 95,
+      "ppl": 16.08259429315802
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is hoped that the public will be able to use the small robot in the future to help solve problems in the civil service.\n\nThe members of the public can also use the robot to teach skills to the robot's patient, say them in a discussion.\n\nThe robot can teach subjects such as:\n\nThe patient's brain\n\nThe patient's language\n\nHow to make a call to the patient\n\nHow to remember the patient's name\n\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 263.88507080078125,
+      "tokens": 95,
+      "ppl": 16.08259429315802
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It shares some of the same points during a live update.\n\nPreliminary report: Ms Ostendorf attended the meeting vowing to go to lunch soon and support migrants not being deported. She described how she also looked forward to talks on aspirations for refugees in the EU, particularly of EU nationals currently living here. Her opposition to the \"gotthard school exemption\" (IFAYS) housing schemes in Dublin would be greatly reduced. Further additions to the paper are",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 446.8646545410156,
+      "tokens": 96,
+      "ppl": 105.09241978725947
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It shares some of the same points during a live update.\n\nPreliminary report: Ms Ostendorf attended the meeting vowing to go to lunch soon and support migrants not being deported. She described how she also looked forward to talks on aspirations for refugees in the EU, particularly of EU nationals currently living here. Her opposition to the \"gotthard school exemption\" (IFAYS) housing schemes in Dublin would be greatly reduced. Further additions to the paper are",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 446.8646545410156,
+      "tokens": 96,
+      "ppl": 105.09241978725947
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It shares some of the same points during a live update.\n\nPreliminary report: Ms Ostendorf attended the meeting vowing to go to lunch soon and support migrants not being deported. She described how she also looked forward to talks on aspirations for refugees in the EU, particularly of EU nationals currently living here. Her opposition to the \"gotthard school exemption\" (IFAYS) housing schemes in Dublin would be greatly reduced. Further additions to the paper are",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 446.8646545410156,
+      "tokens": 96,
+      "ppl": 105.09241978725947
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It shares some of the same points during a live update.\n\nPreliminary report: Ms Ostendorf attended the meeting vowing to go to lunch soon and support migrants not being deported. She described how she also looked forward to talks on aspirations for refugees in the EU, particularly of EU nationals currently living here. Her opposition to the \"gotthard school exemption\" (IFAYS) housing schemes in Dublin would be greatly reduced. Further additions to the paper are",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 446.8646545410156,
+      "tokens": 96,
+      "ppl": 105.09241978725947
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It shares some of the same points during a live update.\n\nPreliminary report: Ms Ostendorf attended the meeting vowing to go to lunch soon and perform well at marks.\n\nLet's hope Gina Moreno is happy with the aspirations of her six-week year.\n\nEndnotes:\n\nThe report seeks to link the vast majority of the speeding dog tests and dog attacks involving animals in Australia to common decision making in the community by members of the",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 420.4938049316406,
+      "tokens": 98,
+      "ppl": 73.02144108727646
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is well known that only one of the five trustees present at the planning meeting, the treasurer, voted in favor of clearing the vaults and members of the public were present.\n\nSummary: In the year 2000, approximately 1.1 million people completed the vault work.\n\nSummary: In 2000, the vault work was completed.\n\nSummary: In the year 2000, approximately 7.2 million people completed the vault work.\n\nSummary: In 2000,",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 232.0326385498047,
+      "tokens": 115,
+      "ppl": 7.520819573224731
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is well known that only one of the five trustees present at the planning meeting, the treasurer, voted in favor of clearing the vaults and members of the public were present.\n\nSummary: In the year 2000, approximately 1.1 million people completed the vault work.\n\nSummary: In 2000, the vault work was completed.\n\nSummary: In the year 2000, approximately 7.2 million people completed the vault work.\n\nSummary: In 2000,",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 232.0326385498047,
+      "tokens": 115,
+      "ppl": 7.520819573224731
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is well known that only one of the five trustees does not make the annual payments to the government.\n\nTwenty-seven of the trustees members were in the room and had not been able to attend the meeting. The president was not there, but was actually presiding over the meeting.\n\nThe treasurer and the board of trustees addressed the chief executive officer and a number of other members and agreed with the trustees to meet in person in 2009.\n\nThe members also agreed",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 286.760986328125,
+      "tokens": 102,
+      "ppl": 16.632892635908128
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is well known that only one of the five trustees present at the planning meeting, the treasurer, voted in favor of clearing the vaults and members of the public were present.\n\nSummary: In the year 2000, approximately 1.1 million people completed the vault work.\n\nSummary: In 2000, the vault work was completed.\n\nSummary: In the year 2000, approximately 7.2 million people completed the vault work.\n\nSummary: In 2000,",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 232.0326385498047,
+      "tokens": 115,
+      "ppl": 7.520819573224731
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is well known that only one of the five trustees present at the planning meeting, the treasurer, voted in favor of clearing the vaults and members of parliament were present. The expenses were covered by the agreement. The consequences of the agreement for the trustees were sealed immediately by the three trustees of the House of Commons.\n\nThe National Audit Office has charged that the exemption from the tax on commodities from the sale of gold was incomplete in 2009. Further, it has alleged that",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 329.5434265136719,
+      "tokens": 102,
+      "ppl": 25.300341837271027
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It would be clear from only one document that the trustee does not directly manage the finances of the Ms Moramber. She failed to vouch for members like Matthew Laneville and Patrick Chambers who he did not personally supervise.\n\nWilliam Linklater has stated regarding a board meeting, his top-down view of the board, opposition within the board to the need for the trustees to take a leaf from its own road map, that decision meddling in the finances of a Serious Cause",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 448.5944519042969,
+      "tokens": 97,
+      "ppl": 101.97065452735939
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It would be clear from only one document that the trustee does not directly manage the finances of the Ms Moramber. She failed to vouch for members like Matthew Laneville and Patrick Chambers who he did not personally supervise.\n\nWilliam Linklater has stated regarding a board meeting, his top-down view of the board, opposition within the board to the need for the trustees to take a leaf from its own road map, that decision meddling in the finances of a Serious Cause",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 448.5944519042969,
+      "tokens": 97,
+      "ppl": 101.97065452735939
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It would be clear from only one document that the trustee does not directly manage the finances of the Ms Moramber. She failed to vouch for members of the body when providing information not shown.\n\nLetters from Gina Moreno, director of the Institute for Integrity and Efficiency Committee, from May 31, 2010 to April 13, 2011 addressed to the attorney general and school principals:\n\nOur recommendation for the Electoral Commission to investigate is that meddling in the finances of a Serious Cause",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 437.88922119140625,
+      "tokens": 112,
+      "ppl": 49.88524108698126
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It would be clear from only one document that the trustee does not directly manage the finances of the Ms Moramber. She failed to vouch for members like Matthew Laneville and Patrick Chambers who he did not personally supervise.\n\nWilliam Linklater has stated regarding a board meeting, his top-down view of the board, opposition within the board to the need for the trustees to take a leaf from its own road map, that decision meddling in the finances of a Serious Cause",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 448.5944519042969,
+      "tokens": 97,
+      "ppl": 101.97065452735939
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It would be clear from only one document that the trustee does not directly manage the finances of the Ms Moramber. She failed to vouch for members like Matthew Laneville and Patrick Chambers who he did not personally supervise.\n\nWilliam Linklater has stated regarding a board meeting, his top-down view of the board, opposition within the board to the need for the trustees to take a leaf from its own road map, that decision meddling in the finances of a Serious Cause",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 448.5944519042969,
+      "tokens": 97,
+      "ppl": 101.97065452735939
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is now possible to cancel tickets by simply tapping the cancel button on the app, or by using a swipe gesture.\n\nDay passes can be withdrawn (under \"Departures\") from the day you use the app and can be purchased at a discounted price.\n\nMore information on how to apply for a day pass can be found in the day passes application.\n\nNote: The day passes application is not intended to be a replacement for the Weekend Pass.\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 253.9590606689453,
+      "tokens": 98,
+      "ppl": 13.348699794300225
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is now possible to cancel tickets by simply tapping the cancel button on the app, or by using a swipe gesture.\n\nDay passes can be withdrawn (under \"Departures\") from the day you use the app and can be purchased at a discounted price.\n\nMore information on how to apply for a day pass can be found in the day passes application.\n\nNote: The day passes application is not intended to be a replacement for the Weekend Pass.\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 253.9590606689453,
+      "tokens": 98,
+      "ppl": 13.348699794300225
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is now possible to cancel tickets by simply tapping the cancel button on the app, or by using a swipe gesture.\n\nDay passes can be withdrawn (under \"Departures\") from the day you use the app and can be purchased at a discounted price.\n\nMore information on how to apply for a day pass can be found in the day passes application.\n\nNote: The day passes application is not intended to be a replacement for the Weekend Pass.\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 253.9590606689453,
+      "tokens": 98,
+      "ppl": 13.348699794300225
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is now possible to cancel tickets by simply tapping the cancel button on the app, or by using a swipe gesture.\n\nDay passes can be withdrawn (under \"Departures\") from the day you use the app and can be purchased at a discounted price.\n\nMore information on how to apply for a day pass can be found in the day passes application.\n\nNote: The day passes application is not intended to be a replacement for the Weekend Pass.\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 253.9590606689453,
+      "tokens": 98,
+      "ppl": 13.348699794300225
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is now possible to cancel tickets by simply tapping the cancel button on the app, or by using a swipe gesture.\n\nDay passes can be withdrawn (under \"Departures\") from the day you use the app and can be purchased at a discounted price.\n\nMore information on how to apply for a day pass can be found in the day passes application.\n\nNote: The day passes application is not intended to be a replacement for the Weekend Pass.\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 253.9590606689453,
+      "tokens": 98,
+      "ppl": 13.348699794300225
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is now possible to only watch during weekends when availability does not permit in-app tracking.\n\nThank you to all Google v testers for supporting S3TP on the Google Now marks.\n\nLet us know if you started your experience using this app. Please leave your Feedback.\n\nEndnotes:\n\nGoogle Calendar support is in the App Store today. The major caveat is that with its limited platform support capabilities it does not work for emergencies, especially those in",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 401.5856018066406,
+      "tokens": 98,
+      "ppl": 60.20842323253897
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is now possible to only watch during weekends when availability does not permit in-app tracking.\n\nThank you to all Google v testers for supporting S3TP on the Google Now marks.\n\nLet us know if you started your experience using this app. Please leave your Feedback.\n\nEndnotes:\n\nGoogle Calendar support is in the App Store today. The major caveat is that with its limited platform support capabilities it does not work for emergencies, especially those in",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 401.5856018066406,
+      "tokens": 98,
+      "ppl": 60.20842323253897
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is now possible to only watch during weekends when availability does not permit in-app tracking.\n\nThank you to all Google v testers for supporting S3TP on the Google Now marks.\n\nLet us know if you started your experience using this app. Please leave your Feedback.\n\nEndnotes:\n\nGoogle Calendar support is in the App Store today. The major caveat is that with its limited platform support capabilities it does not work for emergencies, especially those in",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 401.5856018066406,
+      "tokens": 98,
+      "ppl": 60.20842323253897
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is now possible to only watch during weekends when availability does not permit in-app tracking.\n\nThank you to all Google v testers for supporting S3TP on the Google Now marks.\n\nLet us know if you started your experience using this app. Please leave your Feedback.\n\nEndnotes:\n\nGoogle Calendar support is in the App Store today. The major caveat is that with its limited platform support capabilities it does not work for emergencies, especially those in",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 401.5856018066406,
+      "tokens": 98,
+      "ppl": 60.20842323253897
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is now possible to only watch during weekends when availability does not permit in-app tracking.\n\nThank you to all Google Ads testers for supporting S3TP on the Google Now marks.\n\nLet us know if you started your experience using this app. Please leave your Feedback.\n\nHow to Upgrade To S3TP on iOS\n\niPhone and iPad\n\nUsing S3TP with your iPhone or iPad\n\nSetup AT&T Data Protection Match with ACC",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 372.9158630371094,
+      "tokens": 100,
+      "ppl": 41.64405537650344
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is hoped that the evening drawing should provide students with a small sense of excitement, a sense of adventure and a sense of community.\n\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary: It is hoped that the evening drawing should provide students with a small sense of excitement, a sense of adventure and a sense of community.\n\nEn",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 221.38429260253906,
+      "tokens": 106,
+      "ppl": 8.073047645979297
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is hoped that the evening drawing should provide students with a small sense of excitement, a sense of adventure and a sense of community.\n\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary: It is hoped that the evening drawing should provide students with a small sense of excitement, a sense of adventure and a sense of community.\n\nEn",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 221.38429260253906,
+      "tokens": 106,
+      "ppl": 8.073047645979297
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is hoped that the evening drawing should provide students with a small sense of excitement, a sense of adventure and a sense of community.\n\nEnrollment in the evening drawing course may be extended to 21 to 24th of September.\n\nThe third day of classes is scheduled for 21 to 25th of September.\n\nThe National Centre for Education Policy and Promotion (NCEPP) is supported by the University of Toronto.",
+    "eos": true,
+    "generated_tokens": 87,
+    "length_drift": -9,
+    "steps": 88,
+    "perplexity": {
+      "nll": 249.18194580078125,
+      "tokens": 96,
+      "ppl": 13.405234550278205
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is hoped that the evening drawing should provide students with a small sense of excitement, a sense of adventure and a sense of community.\n\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary: It is hoped that the evening drawing should provide students with a small sense of excitement, a sense of adventure and a sense of community.\n\nEn",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 221.38429260253906,
+      "tokens": 106,
+      "ppl": 8.073047645979297
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is hoped that the evening drawing should provide students with a small sense of excitement, a sense of adventure and a sense of community.\n\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary: It is hoped that the evening drawing should provide students with a small sense of excitement, a sense of adventure and a sense of community.\n\nEn",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 221.38429260253906,
+      "tokens": 106,
+      "ppl": 8.073047645979297
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is hoped that by presenting at least 2 weeks' worth of material in the evenings, content from both courses will be well received vAs can access like most other online news organizations not marks.\n\nLet's hope that Kick started discussions for further further discussion regarding this story.\n\nUpdate on the imminent Campus Climate Change Artist Calendar\n\nThe writers at andub-studentship andidpulling apologize to all those who had lost their jobs due to a draconian new",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 478.1301574707031,
+      "tokens": 98,
+      "ppl": 131.48320934346833
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is hoped that by presenting at least 2 weeks' worth of material in the evenings, content from both courses will be well received vAs can access like most other online news organizations not marks.\n\nLet's hope that Kick started discussions for further further discussion regarding this story.\n\nUpdate on the imminent Campus Climate Change Artist Calendar\n\nThe writers at andub-studentship andidpulling apologize to all those who had lost their jobs due to a draconian new",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 478.1301574707031,
+      "tokens": 98,
+      "ppl": 131.48320934346833
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is hoped that by presenting at least 2 weeks' worth of material in the evenings, content from both courses will be well received vAs can access to more material on the evening stretch marks.\n\nLet's hope that Kick started discussions with the Statesman regarding a three digit year project of coursework to be conducted at UT. Especially noteworthy is the fact that today the UT System must finally make the two years road task substantially easier (they are also funded by a loan from",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 449.8559875488281,
+      "tokens": 96,
+      "ppl": 108.41862269181985
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is hoped that by presenting at least 2 weeks' worth of material in the evenings, content from both courses will be well received vAs can access like most other online news organizations not marks.\n\nLet's hope that Kick started discussions for further further discussion regarding this story.\n\nUpdate on the imminent Campus Climate Change Artist Calendar\n\nThe writers at andub-studentship andidpulling apologize to all those who had lost their jobs due to a draconian new",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 478.1301574707031,
+      "tokens": 98,
+      "ppl": 131.48320934346833
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is hoped that by presenting at least 2 weeks' worth of material in the evenings, content from both courses will be well received vAs can access like most other online news organizations, marks.rfd.org and numerous publications. In addition, in light of recent board stances, discussions of joining the bonds and the community, it would be ideal to increase and publicize these major announcements and commodities with the aim of promoting educational value in 2009. Further additions to the site are",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 443.7362060546875,
+      "tokens": 102,
+      "ppl": 77.50596966439385
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is hoped that the public will be able to participate in small groups in the parks, making it a fun and educational experience for children.\n\nGuest Post:",
+    "eos": true,
+    "generated_tokens": 33,
+    "length_drift": 0,
+    "steps": 34,
+    "perplexity": {
+      "nll": 104.8127670288086,
+      "tokens": 34,
+      "ppl": 21.817849998454047
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is hoped that the public will be able to participate in small groups in the parks, making it a fun and educational experience for children.\n\nGuest Post:",
+    "eos": true,
+    "generated_tokens": 33,
+    "length_drift": 0,
+    "steps": 34,
+    "perplexity": {
+      "nll": 104.8127670288086,
+      "tokens": 34,
+      "ppl": 21.817849998454047
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is hoped that the announcement of the move will be made sometime next year.\n\nMajor Events\n\nThe World Wildlife Fund v. the members of the World Wildlife Fund of Canada (WWE)\n\nThe World Wildlife Fund has been sued in British Columbia for failing to act on a plan to expand its Canadian hunting and fishing industry. The WWC and the Canadian Association of Fish and Wildlife (CAFW) have argued that the 2009 Act was unconstitutional, and have been",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 63,
+    "steps": 96,
+    "perplexity": {
+      "nll": 289.94976806640625,
+      "tokens": 100,
+      "ppl": 18.16501843731901
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is hoped that the public will be able to participate in small groups in the parks, making it a fun and educational experience for children.\n\nGuest Post:",
+    "eos": true,
+    "generated_tokens": 33,
+    "length_drift": 0,
+    "steps": 34,
+    "perplexity": {
+      "nll": 104.8127670288086,
+      "tokens": 34,
+      "ppl": 21.817849998454047
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is hoped that the public will be able to participate in small groups in the parks, making it a fun and educational experience for children.\n\nGuest Post:",
+    "eos": true,
+    "generated_tokens": 33,
+    "length_drift": 0,
+    "steps": 34,
+    "perplexity": {
+      "nll": 104.8127670288086,
+      "tokens": 34,
+      "ppl": 21.817849998454047
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It would be clear that only one should choose the Yellowstone Festival for the moon, resulting in months of non-stop charity work by vasses and members like Matthew Laneville and Kate Chambers who encountered staggering amounts of sadness and demoralization. In 2004, in August 2004, the Committee agreed to relocate Yellowstone Park to a rural community near Corpus Christi, Texas. In today's climate of perpetual and grim survival its attendees will have to endure summer 2009 in which they lack a means to",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 470.5208435058594,
+      "tokens": 109,
+      "ppl": 74.94128844900644
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It would be clear that only one should choose the Yellowstone Festival for the moon, resulting in months of non-stop charity work by vasses and members like Matthew Laneville and Kate Chambers who encountered staggering amounts of sadness and demoralization. In 2004, in August 2004, the Committee agreed to relocate Yellowstone Park to a rural community near Corpus Christi, Texas. In today's climate of perpetual and grim survival its attendees will have to endure summer 2009 in which they lack a means to",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 470.5208435058594,
+      "tokens": 109,
+      "ppl": 74.94128844900644
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It would be clear that only one should choose the Yellowstone Festival for the moon, resulting in months of non-stop charity work by vasses and members to give to orphanage orphans not shown.\n\nLet's hope that our fearless expeditionthong has completed. Please leave your comments here on Collective Intolerance and Reddit ▶",
+    "eos": true,
+    "generated_tokens": 66,
+    "length_drift": -30,
+    "steps": 67,
+    "perplexity": {
+      "nll": 363.4397277832031,
+      "tokens": 66,
+      "ppl": 246.32764553515048
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It would be clear that only one should choose the Yellowstone Festival for the moon, resulting in months of non-stop charity work by vasses and members like Matthew Laneville and Kate Chambers who encountered staggering amounts of sadness and demoralization. In 2004, in August 2004, the Committee agreed to relocate Yellowstone Park to a rural community near Corpus Christi, Texas. In today's climate of perpetual and grim survival its attendees will have to endure summer 2009 in which they lack a means to",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 470.5208435058594,
+      "tokens": 109,
+      "ppl": 74.94128844900644
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It would be clear that only one should choose the Yellowstone Festival for the moon, resulting in months of non-stop charity work by vasses and members like Matthew Laneville and Kate Chambers who encountered staggering amounts of sadness and demoralization. In 2004, in August 2004, the Committee agreed to relocate Yellowstone Park to a rural community near Corpus Christi, Texas. In today's climate of perpetual and grim survival its attendees will have to endure summer 2009 in which they lack a means to",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 470.5208435058594,
+      "tokens": 109,
+      "ppl": 74.94128844900644
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is a clear message that the city's waterfront should be small and in the best interests of the city and its residents.\n\nAs the members of the city's Development Committee, the commission was driven to do something about it. They sought to set aside $100,000 for community development and bring it to the community center.\n\nThe commission voted unanimously today to consider the project and agreed with its recommendations.\n\nThe decision came after the city's Department of Parks",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 279.7480163574219,
+      "tokens": 101,
+      "ppl": 15.95516083426733
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is a clear message that the city's waterfront should be small and in the best interests of the city and its residents.\n\nAs the members of the city's Development Committee, the commission was driven to do something about it. They sought to set aside $100,000 for community development and bring it to the community center.\n\nThe commission voted unanimously today to consider the project and agreed with its recommendations.\n\nThe decision came after the city's Department of Parks",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 279.7480163574219,
+      "tokens": 101,
+      "ppl": 15.95516083426733
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is a clear message that the city's waterfront should be small and in the best interests of the city and its residents.\n\nAs the members of the city's Development Committee, the commission was driven to do something about it. They sought to set aside $100,000 for community development and bring it to the community center.\n\nThe commission voted unanimously today to consider the project and agreed with its recommendations.\n\nThe decision came after the city's Department of Parks",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 279.7480163574219,
+      "tokens": 101,
+      "ppl": 15.95516083426733
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is a clear message that the city's waterfront should be small and in the best interests of the city and its residents.\n\nAs the members of the city's Development Committee, the commission was driven to do something about it. They sought to set aside $100,000 for community development and bring it to the community center.\n\nThe commission voted unanimously today to consider the project and agreed with its recommendations.\n\nThe decision came after the city's Department of Parks",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 279.7480163574219,
+      "tokens": 101,
+      "ppl": 15.95516083426733
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is a clear message that the city's waterfront should be small and in the best interests of the city and its residents.\n\nAs the members of the community gather for the first day of the town's annual gathering of residents, many of whom are members of the board of directors, a few dozen workers are here to help.\n\nThe meeting is an opportunity for people to take a moment to think about what can be done in the future for the city, and what",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 256.0738830566406,
+      "tokens": 97,
+      "ppl": 14.012319945155607
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It would be clear by now that Santa Clara has entered a small city in almost exactly the kind of radical revolutionary direction that President Obama vented to members like Bloomberg in 2010 and 2015, marks he did in his short state of the nation address.\n\nAnd despite a bumper sticker yearning for action from the Santa Clara community, opposition within the administration to the administration's exemption from major grants and commodities like housing was growing.\n\nEven 2009, when George H.W.",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 420.1103820800781,
+      "tokens": 108,
+      "ppl": 48.90653096776996
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It would be clear by now that Santa Clara has entered a small city in almost exactly the kind of radical revolutionary direction that President Obama vented to members like Bloomberg in 2010 and 2015, marks he did in his short state of the nation address.\n\nAnd despite a bumper sticker yearning for action from the Santa Clara community, opposition within the administration to the administration's exemption from major grants and commodities like housing was growing.\n\nEven 2009, when George H.W.",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 420.1103820800781,
+      "tokens": 108,
+      "ppl": 48.90653096776996
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It would be clear by now that Santa Clara has entered a small city in almost exactly the kind of radical revolutionary direction that President Obama vented to members of Congress in 2010 and 2011, marks he called a \"direct action attack\" against intrusive government surveillance in a contentious fiscal standoff over border security. And the imminent peril here is that it would cause the loss of all self-confidence it once held -- with its own road map to challenge that meddling in the lives of Americans.\n",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 418.5992431640625,
+      "tokens": 107,
+      "ppl": 50.005973059199626
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It would be clear by now that Santa Clara has entered a small city in almost exactly the kind of radical revolutionary direction that President Obama vented to members like Bloomberg in 2010 and 2015, marks he did in his short state of the nation address.\n\nAnd despite a bumper sticker yearning for action from the Santa Clara community, opposition within the administration to the administration's exemption from major grants and commodities like housing was growing.\n\nEven 2009, when George H.W.",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 420.1103820800781,
+      "tokens": 108,
+      "ppl": 48.90653096776996
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It would be clear by now that Santa Clara has entered a small city in almost exactly the kind of radical revolutionary direction that President Obama vented to members like Bloomberg in 2010 and 2015, marks he did in his short state of the nation address.\n\nAnd despite a bumper sticker yearning for action from the Santa Clara community, opposition within the administration to the administration's exemption from major grants and commodities like housing was growing.\n\nEven 2009, when George H.W.",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 420.1103820800781,
+      "tokens": 108,
+      "ppl": 48.90653096776996
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is an important public service announcement to honor the history of small-town Georgia, a community that has long had a role in vowing to protect the land. The museum's original plan was to provide baskets containing up to 10,000 pounds of grains for sale at the museum's Field of Dreams. The baskets were returned to the county.\n\nWe need more baskets. We need more baskets with the right baskets.\n\nAnd now, for the first time, the",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 299.0443420410156,
+      "tokens": 100,
+      "ppl": 19.89450216431832
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is an important public service announcement to honor the history of small-town Georgia, a community that has long had a role in vowing to protect the land. The museum's original plan was to provide baskets containing up to 10,000 pounds of grains for sale at the museum's Field of Dreams. The baskets were returned to the county.\n\nWe need more baskets. We need more baskets with the right baskets.\n\nAnd now, for the first time, the",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 299.0443420410156,
+      "tokens": 100,
+      "ppl": 19.89450216431832
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is an important example of how to honor the history of small towns in Georgia, but the museum will not be able to provide any additional collections.\n\nIn 2010, the state Museum of Natural History came under fire after it started collecting donations from people who had purchased items from the museum. The museum provided a collection of donated baskets that had been sold at auction.\n\nThe museum's donation collection will be given to the Georgia Museum of Natural History, which will also work",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 270.3332214355469,
+      "tokens": 100,
+      "ppl": 14.929396882051456
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is an important public service announcement to honor the history of small-town Georgia, a community that has long had a role in vowing to protect the land. The museum's original plan was to provide baskets containing up to 10,000 pounds of grains for sale at the museum's Field of Dreams. The baskets were returned to the county.\n\nWe need more baskets. We need more baskets with the right baskets.\n\nAnd now, for the first time, the",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 299.0443420410156,
+      "tokens": 100,
+      "ppl": 19.89450216431832
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is an important public service announcement to honor the history of small-town Georgia, a community that has long had a role in vowing to protect the land. The museum's original plan was to provide baskets containing up to 10,000 pounds of grains for sale at the museum's Field of Dreams. The baskets were returned to the county.\n\nWe need more baskets. We need more baskets with the right baskets.\n\nAnd now, for the first time, the",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 299.0443420410156,
+      "tokens": 100,
+      "ppl": 19.89450216431832
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It would be clear from the chart to me that Birmingham does small things in almost every category. Ms. Elliott collected 25 baskets, vests and memberships (under her belt); not marks. Using 21 disposable objects, she looked at each basket in a lighted windowlit room, and of course the bonds and covers were securely planted on the baskets. The children used the bakeries and shops for her two little baskets.\n\nProfessors who teach emergencies have a shared goal",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 489.8843078613281,
+      "tokens": 99,
+      "ppl": 140.93888293297724
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It would be clear from the chart to me that Birmingham does small things in almost every category. Ms. Elliott collected 25 baskets, vests and memberships (under her belt); not marks. Using 21 disposable objects, she looked at each basket in a lighted windowlit room, and of course the bonds and covers were securely planted on the baskets. The children used the bakeries and shops for her two little baskets.\n\nProfessors who teach emergencies have a shared goal",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 489.8843078613281,
+      "tokens": 99,
+      "ppl": 140.93888293297724
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It would be clear from the chart to me that Birmingham does small things in almost every category. Ms. Elliott collected 25 baskets, vests and memberships (under her belt); not marks. Using 21 disposable objects, she looked at each basket in a lighted windowlit room, and of course the bonds and covers were securely planted on the baskets. The children used the bakeries and shops for her two little baskets.\n\nProfessors who teach emergencies have a shared goal",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 489.8843078613281,
+      "tokens": 99,
+      "ppl": 140.93888293297724
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It would be clear from the chart to me that Birmingham does small things in almost every category. Ms. Elliott collected 25 baskets, vests and memberships (under her belt); not marks. Using 21 disposable objects, she looked at each basket in a lighted windowlit room, and of course the bonds and covers were securely planted on the baskets. The children used the bakeries and shops for her two little baskets.\n\nProfessors who teach emergencies have a shared goal",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 489.8843078613281,
+      "tokens": 99,
+      "ppl": 140.93888293297724
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It would be clear from the chart to me that Birmingham does small things in almost every category. Ms. Elliott collected 25 baskets, vests and memberships (under her belt); not marks. Using 21 disposable objects, she looked at each basket in a lighted windowlit room, and of course the bonds and covers were securely planted on the baskets. The most remarkable part of the museum's facility with its basket collection can be appreciated in 2009, when George Ingleman shook",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 488.3683776855469,
+      "tokens": 103,
+      "ppl": 114.59916981461733
+    }
+  }
+]

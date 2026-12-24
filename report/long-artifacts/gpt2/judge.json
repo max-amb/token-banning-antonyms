@@ -1,0 +1,6134 @@
+{
+  "judge_model": "gpt-6.3-astra",
+  "rubric": "summeval-consistency-v1",
+  "cases": [
+    {
+      "prompt_id": "holdout-water",
+      "temperature": 0.7,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": -1,
+          "DB": 0,
+          "DC": 1
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": -1,
+          "DB": 0,
+          "DC": 1
+        },
+        "C": {
+          "A": 1,
+          "B": 1,
+          "C": null,
+          "DB": 1,
+          "DC": 1
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": -1,
+          "DB": null,
+          "DC": 1
+        },
+        "DC": {
+          "A": -1,
+          "B": -1,
+          "C": -1,
+          "DB": -1,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": -1,
+          "DB": null,
+          "DC": 1
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": -1,
+          "DB": null,
+          "DC": 1
+        },
+        "C": {
+          "A": 1,
+          "B": 1,
+          "C": null,
+          "DB": 1,
+          "DC": 1
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": -1,
+          "DB": null,
+          "DC": 1
+        },
+        "DC": {
+          "A": -1,
+          "B": -1,
+          "C": -1,
+          "DB": -1,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": null
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": null,
+          "DB": "judge_tie",
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "3726d300d18d190842cbf01c6e37da450b67f0ff7285af9fff72bbfea5f33939"
+          },
+          "C": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "dc5d87d5f345ecd096080723e3aeccabf1e4ffc51c55dabbc8f451692269fb60"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "3726d300d18d190842cbf01c6e37da450b67f0ff7285af9fff72bbfea5f33939"
+          },
+          "DC": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a89bc5c8b1885273d75b6a835ba7b64cc68d4e471730ff6322b7bca1fa048583"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "3726d300d18d190842cbf01c6e37da450b67f0ff7285af9fff72bbfea5f33939"
+          },
+          "B": null,
+          "C": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "dc5d87d5f345ecd096080723e3aeccabf1e4ffc51c55dabbc8f451692269fb60"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "3726d300d18d190842cbf01c6e37da450b67f0ff7285af9fff72bbfea5f33939"
+          },
+          "DC": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a89bc5c8b1885273d75b6a835ba7b64cc68d4e471730ff6322b7bca1fa048583"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f55791cb0a759609970bb23bd2088e5457c2e74e71aedbb5517e19d16aca4ac3"
+          },
+          "B": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f55791cb0a759609970bb23bd2088e5457c2e74e71aedbb5517e19d16aca4ac3"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f55791cb0a759609970bb23bd2088e5457c2e74e71aedbb5517e19d16aca4ac3"
+          },
+          "DC": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "68efcc7616935ea0f95916e8c453054ac8a0b5940f77f53b9cd649c7ec122855"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "3726d300d18d190842cbf01c6e37da450b67f0ff7285af9fff72bbfea5f33939"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "3726d300d18d190842cbf01c6e37da450b67f0ff7285af9fff72bbfea5f33939"
+          },
+          "C": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "dc5d87d5f345ecd096080723e3aeccabf1e4ffc51c55dabbc8f451692269fb60"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a89bc5c8b1885273d75b6a835ba7b64cc68d4e471730ff6322b7bca1fa048583"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "eed2a1aee272e9f22678d298161f29a25b7f5d00bf5c34f93e5df8ed2f2c865a"
+          },
+          "B": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "eed2a1aee272e9f22678d298161f29a25b7f5d00bf5c34f93e5df8ed2f2c865a"
+          },
+          "C": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8edfdae220d25d9b38daef41d7db659d6af5663f89fb08f13082f44f5f77cd33"
+          },
+          "DB": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "eed2a1aee272e9f22678d298161f29a25b7f5d00bf5c34f93e5df8ed2f2c865a"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 4,
+        "DB": 0,
+        "DC": -4
+      },
+      "ranking": [
+        [
+          "C"
+        ],
+        [
+          "A",
+          "B",
+          "DB"
+        ],
+        [
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-water",
+      "temperature": 1.0,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 1
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 1
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 1
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 1
+        },
+        "DC": {
+          "A": -1,
+          "B": -1,
+          "C": -1,
+          "DB": -1,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": 1
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": 1
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": 1
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": 1
+        },
+        "DC": {
+          "A": -1,
+          "B": -1,
+          "C": -1,
+          "DB": -1,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": null
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2fd174bf70cb2d30922ea60c449d1778dd3903de5599f8ae7baac730dfac2691"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2fd174bf70cb2d30922ea60c449d1778dd3903de5599f8ae7baac730dfac2691"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2fd174bf70cb2d30922ea60c449d1778dd3903de5599f8ae7baac730dfac2691"
+          },
+          "DC": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e9c27d3a3b3ee4fe78a210d352f066b69c54816a58128364a411b07c22dda732"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2fd174bf70cb2d30922ea60c449d1778dd3903de5599f8ae7baac730dfac2691"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2fd174bf70cb2d30922ea60c449d1778dd3903de5599f8ae7baac730dfac2691"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2fd174bf70cb2d30922ea60c449d1778dd3903de5599f8ae7baac730dfac2691"
+          },
+          "DC": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e9c27d3a3b3ee4fe78a210d352f066b69c54816a58128364a411b07c22dda732"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2fd174bf70cb2d30922ea60c449d1778dd3903de5599f8ae7baac730dfac2691"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2fd174bf70cb2d30922ea60c449d1778dd3903de5599f8ae7baac730dfac2691"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2fd174bf70cb2d30922ea60c449d1778dd3903de5599f8ae7baac730dfac2691"
+          },
+          "DC": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e9c27d3a3b3ee4fe78a210d352f066b69c54816a58128364a411b07c22dda732"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2fd174bf70cb2d30922ea60c449d1778dd3903de5599f8ae7baac730dfac2691"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2fd174bf70cb2d30922ea60c449d1778dd3903de5599f8ae7baac730dfac2691"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2fd174bf70cb2d30922ea60c449d1778dd3903de5599f8ae7baac730dfac2691"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e9c27d3a3b3ee4fe78a210d352f066b69c54816a58128364a411b07c22dda732"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2cabf0cd8d126188aa490132a8f99ba63bfbbfd11e3487e2cd80f003efd9a34f"
+          },
+          "B": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2cabf0cd8d126188aa490132a8f99ba63bfbbfd11e3487e2cd80f003efd9a34f"
+          },
+          "C": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2cabf0cd8d126188aa490132a8f99ba63bfbbfd11e3487e2cd80f003efd9a34f"
+          },
+          "DB": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2cabf0cd8d126188aa490132a8f99ba63bfbbfd11e3487e2cd80f003efd9a34f"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "DB": 1,
+        "DC": -4
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB"
+        ],
+        [
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-tea",
+      "temperature": 0.7,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9058fc2348981943483c2b13f51829c9d1ddd7ff926f491f385daf31868058a"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-tea",
+      "temperature": 1.0,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2c2b1cd03f93b04ecbf443d9dbd2806a1379dfcd3eb735008c4966a9a07e6f44"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "5e0d3ef9a30a6d465244ca697cd03e9f8ea00b21f46e3b73031018da0232e7a5"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2c2b1cd03f93b04ecbf443d9dbd2806a1379dfcd3eb735008c4966a9a07e6f44"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2c2b1cd03f93b04ecbf443d9dbd2806a1379dfcd3eb735008c4966a9a07e6f44"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2c2b1cd03f93b04ecbf443d9dbd2806a1379dfcd3eb735008c4966a9a07e6f44"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "5e0d3ef9a30a6d465244ca697cd03e9f8ea00b21f46e3b73031018da0232e7a5"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2c2b1cd03f93b04ecbf443d9dbd2806a1379dfcd3eb735008c4966a9a07e6f44"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2c2b1cd03f93b04ecbf443d9dbd2806a1379dfcd3eb735008c4966a9a07e6f44"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "b978ac39ef352f907296d1cef868f1b97974f1cd524efa462f5d332e6d87f321"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "b978ac39ef352f907296d1cef868f1b97974f1cd524efa462f5d332e6d87f321"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "b978ac39ef352f907296d1cef868f1b97974f1cd524efa462f5d332e6d87f321"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "b978ac39ef352f907296d1cef868f1b97974f1cd524efa462f5d332e6d87f321"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2c2b1cd03f93b04ecbf443d9dbd2806a1379dfcd3eb735008c4966a9a07e6f44"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2c2b1cd03f93b04ecbf443d9dbd2806a1379dfcd3eb735008c4966a9a07e6f44"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "5e0d3ef9a30a6d465244ca697cd03e9f8ea00b21f46e3b73031018da0232e7a5"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2c2b1cd03f93b04ecbf443d9dbd2806a1379dfcd3eb735008c4966a9a07e6f44"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2c2b1cd03f93b04ecbf443d9dbd2806a1379dfcd3eb735008c4966a9a07e6f44"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2c2b1cd03f93b04ecbf443d9dbd2806a1379dfcd3eb735008c4966a9a07e6f44"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "5e0d3ef9a30a6d465244ca697cd03e9f8ea00b21f46e3b73031018da0232e7a5"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2c2b1cd03f93b04ecbf443d9dbd2806a1379dfcd3eb735008c4966a9a07e6f44"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-bridge",
+      "temperature": 0.7,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "773b247a075e65eb68d713a1f49ec41ce9833da238bec5263e4966cbff8efc8c"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "6ece30a15c9a65df7f861e6b29d5fcc3b9ef0b5b636ad2877708f81858cacba5"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "773b247a075e65eb68d713a1f49ec41ce9833da238bec5263e4966cbff8efc8c"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "773b247a075e65eb68d713a1f49ec41ce9833da238bec5263e4966cbff8efc8c"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "773b247a075e65eb68d713a1f49ec41ce9833da238bec5263e4966cbff8efc8c"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "6ece30a15c9a65df7f861e6b29d5fcc3b9ef0b5b636ad2877708f81858cacba5"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "773b247a075e65eb68d713a1f49ec41ce9833da238bec5263e4966cbff8efc8c"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "773b247a075e65eb68d713a1f49ec41ce9833da238bec5263e4966cbff8efc8c"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "7ed0667376b7a48b44693164b6fe2e70e8cd9e49b83ee43d36c83ff9b3c90a4c"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "7ed0667376b7a48b44693164b6fe2e70e8cd9e49b83ee43d36c83ff9b3c90a4c"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "7ed0667376b7a48b44693164b6fe2e70e8cd9e49b83ee43d36c83ff9b3c90a4c"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "7ed0667376b7a48b44693164b6fe2e70e8cd9e49b83ee43d36c83ff9b3c90a4c"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "773b247a075e65eb68d713a1f49ec41ce9833da238bec5263e4966cbff8efc8c"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "773b247a075e65eb68d713a1f49ec41ce9833da238bec5263e4966cbff8efc8c"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "6ece30a15c9a65df7f861e6b29d5fcc3b9ef0b5b636ad2877708f81858cacba5"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "773b247a075e65eb68d713a1f49ec41ce9833da238bec5263e4966cbff8efc8c"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "773b247a075e65eb68d713a1f49ec41ce9833da238bec5263e4966cbff8efc8c"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "773b247a075e65eb68d713a1f49ec41ce9833da238bec5263e4966cbff8efc8c"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "6ece30a15c9a65df7f861e6b29d5fcc3b9ef0b5b636ad2877708f81858cacba5"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "773b247a075e65eb68d713a1f49ec41ce9833da238bec5263e4966cbff8efc8c"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-bridge",
+      "temperature": 1.0,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "995d5fc76f7129cac475c7959f4336d56ace91f0e2872460e1530c3dbe70b88a"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d9a4279a043c63b210f0439ab97f1411f83ec83bdcaadfdda6284315b5260d1f"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "53dce35245017eafedb099edaa1aa056c07d10cc5a23405dea8c723af0f25871"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d84b9554d2e3675ff0f6c212c8968c214d7ed3ef052864cf7cee1c507e6e6273"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "6cdeccbe9e111b62efc324b7352addd9c2e3f26815b9cb871ea301a822ff5d80"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "95144519577f0ab189d7ec39bc846422907955a6f6a3bb9c870cf3d100476d63"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "6cdeccbe9e111b62efc324b7352addd9c2e3f26815b9cb871ea301a822ff5d80"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "69736bd8d422a518f83873ce3869482786369dbb5577a39757dd6056e98fd3dd"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "0a6529294755a8e54f09443490f36459c4548ffbbe4907a744f5057e2ca6521f"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "0556be652436ab6c24a074cca9f3a2690676180282cf1d4c50e4262082dbac06"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "0a6529294755a8e54f09443490f36459c4548ffbbe4907a744f5057e2ca6521f"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f4429b7b5914918f8965d7a44144758399a8c7f10aa4a0a4554cccc2775c6d56"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "53dce35245017eafedb099edaa1aa056c07d10cc5a23405dea8c723af0f25871"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "995d5fc76f7129cac475c7959f4336d56ace91f0e2872460e1530c3dbe70b88a"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d9a4279a043c63b210f0439ab97f1411f83ec83bdcaadfdda6284315b5260d1f"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d84b9554d2e3675ff0f6c212c8968c214d7ed3ef052864cf7cee1c507e6e6273"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f0ceddda43f1e946d1978c6b4e762cd99492f073ed6cd02bed41fee376c11122"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d8a30abb12164f8d5009845ab7ef262dddbd5eee2c9a16027c84b07c4061f8cf"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a0e2c130ed6f7c48424cdf64b08ec401fdedf6a4681638fb8fe5ce13d6e4316a"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f0ceddda43f1e946d1978c6b4e762cd99492f073ed6cd02bed41fee376c11122"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-roof",
+      "temperature": 0.7,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": -1
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": -1
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": -1
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": -1
+        },
+        "DC": {
+          "A": 1,
+          "B": 1,
+          "C": 1,
+          "DB": 1,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": -1
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": -1
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": -1
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": -1
+        },
+        "DC": {
+          "A": 1,
+          "B": 1,
+          "C": 1,
+          "DB": 1,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": null
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "4f40e582709aa8bd23c8bcd3b727f4ed242c8198bc80b0f70952d799dc20197f"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1de9c6b70f2fea73a967141543f6c82adc4049fc6e3c03decb0e446e72628ffc"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "4f40e582709aa8bd23c8bcd3b727f4ed242c8198bc80b0f70952d799dc20197f"
+          },
+          "DC": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c35f8ee3063efd0c7a0c05157e16d943c8f870b221354266eb2b1ad67a16361e"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "4f40e582709aa8bd23c8bcd3b727f4ed242c8198bc80b0f70952d799dc20197f"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1de9c6b70f2fea73a967141543f6c82adc4049fc6e3c03decb0e446e72628ffc"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "4f40e582709aa8bd23c8bcd3b727f4ed242c8198bc80b0f70952d799dc20197f"
+          },
+          "DC": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c35f8ee3063efd0c7a0c05157e16d943c8f870b221354266eb2b1ad67a16361e"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bedb96b5282232e3939280166c8679f9a9dbe078569a86aae1b1bf2371a8c4d0"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bedb96b5282232e3939280166c8679f9a9dbe078569a86aae1b1bf2371a8c4d0"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bedb96b5282232e3939280166c8679f9a9dbe078569a86aae1b1bf2371a8c4d0"
+          },
+          "DC": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e12c6614af989bbfa7b92ce4edf62f56d1772f49139d195a12b8a029c35222b6"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "4f40e582709aa8bd23c8bcd3b727f4ed242c8198bc80b0f70952d799dc20197f"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "4f40e582709aa8bd23c8bcd3b727f4ed242c8198bc80b0f70952d799dc20197f"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1de9c6b70f2fea73a967141543f6c82adc4049fc6e3c03decb0e446e72628ffc"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c35f8ee3063efd0c7a0c05157e16d943c8f870b221354266eb2b1ad67a16361e"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "77a438aaa2835816bf9016e325eb936ac427b363eb2cfd55f7ed90df88a4c116"
+          },
+          "B": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "77a438aaa2835816bf9016e325eb936ac427b363eb2cfd55f7ed90df88a4c116"
+          },
+          "C": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "334ce0b63730fcaf1fc963788f5d75d426bf6d6a29cc3433b7f333f02f54f922"
+          },
+          "DB": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "77a438aaa2835816bf9016e325eb936ac427b363eb2cfd55f7ed90df88a4c116"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": -1,
+        "B": -1,
+        "C": -1,
+        "DB": -1,
+        "DC": 4
+      },
+      "ranking": [
+        [
+          "DC"
+        ],
+        [
+          "A",
+          "B",
+          "C",
+          "DB"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-roof",
+      "temperature": 1.0,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "e37234a982e7e56788b9804b20d9f0acee7d8e39791abb49662d44c9a5ed168b"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-gallery",
+      "temperature": 0.7,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "76342587c809c5a1e9404dd79a085859faeb32ac299973f7b1c206189f38b5f4"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2714cfbdc17ba1e88cc253c8bdc73ccf7d161624a15c2cb5e4a34c3a8e31a562"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "76342587c809c5a1e9404dd79a085859faeb32ac299973f7b1c206189f38b5f4"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2212b2c57e09cf3398fdb32f96bd7a1fee41239f3ef70e78aed57668b82b16d0"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "76342587c809c5a1e9404dd79a085859faeb32ac299973f7b1c206189f38b5f4"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2714cfbdc17ba1e88cc253c8bdc73ccf7d161624a15c2cb5e4a34c3a8e31a562"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "76342587c809c5a1e9404dd79a085859faeb32ac299973f7b1c206189f38b5f4"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2212b2c57e09cf3398fdb32f96bd7a1fee41239f3ef70e78aed57668b82b16d0"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "6cf4dbb3bc429261f4d894186591c7ddb12942554faf80fdc09f9c0c4ffc0467"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "6cf4dbb3bc429261f4d894186591c7ddb12942554faf80fdc09f9c0c4ffc0467"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "6cf4dbb3bc429261f4d894186591c7ddb12942554faf80fdc09f9c0c4ffc0467"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "fcda9aa809b42a0212ae4340da8a1c4b8403a1eddc4e4f8682cdf25af6a41f77"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "76342587c809c5a1e9404dd79a085859faeb32ac299973f7b1c206189f38b5f4"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "76342587c809c5a1e9404dd79a085859faeb32ac299973f7b1c206189f38b5f4"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2714cfbdc17ba1e88cc253c8bdc73ccf7d161624a15c2cb5e4a34c3a8e31a562"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2212b2c57e09cf3398fdb32f96bd7a1fee41239f3ef70e78aed57668b82b16d0"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "3df28026ead1d9fe53cc0a744a13ee72245828a538d39d4002932d3cd829089c"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "3df28026ead1d9fe53cc0a744a13ee72245828a538d39d4002932d3cd829089c"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "614e52af9f67d9158efe88b99d1d14bb04c91de77f6ca2b9645b1f345a7140c1"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "3df28026ead1d9fe53cc0a744a13ee72245828a538d39d4002932d3cd829089c"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-gallery",
+      "temperature": 1.0,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "11408c13d640511a1fe87ead829fb2fbad41f23d79c1a39ce16c12429fb6da50"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "7d3a0b7519147b0a3ee8c53390abd031c2b3fbd574ac1c8ec2d94342501372e7"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a1c19814d9806a7af3f668e290b67feddc6709c3f9b5c643f19456471a2e28f2"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a1c19814d9806a7af3f668e290b67feddc6709c3f9b5c643f19456471a2e28f2"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1e013e804dfec8dc0493413019b07a1220565ed9ac069d42d584633661c81886"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "dce17e460b7c286a4f9ac585bf2c474b4abc8072ca4973530201c7cac5b788d0"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1e013e804dfec8dc0493413019b07a1220565ed9ac069d42d584633661c81886"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1e013e804dfec8dc0493413019b07a1220565ed9ac069d42d584633661c81886"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "812928a2fdd464aaca1a51e05037a91be837a6a8cf45a7fdf7df843fe981aa72"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a2d2f14e12eb6d661e1c49f64864daf2d57814f5859b309ecb2e9fc31104773d"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "812928a2fdd464aaca1a51e05037a91be837a6a8cf45a7fdf7df843fe981aa72"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "812928a2fdd464aaca1a51e05037a91be837a6a8cf45a7fdf7df843fe981aa72"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a1c19814d9806a7af3f668e290b67feddc6709c3f9b5c643f19456471a2e28f2"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "11408c13d640511a1fe87ead829fb2fbad41f23d79c1a39ce16c12429fb6da50"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "7d3a0b7519147b0a3ee8c53390abd031c2b3fbd574ac1c8ec2d94342501372e7"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a1c19814d9806a7af3f668e290b67feddc6709c3f9b5c643f19456471a2e28f2"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a1c19814d9806a7af3f668e290b67feddc6709c3f9b5c643f19456471a2e28f2"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "11408c13d640511a1fe87ead829fb2fbad41f23d79c1a39ce16c12429fb6da50"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "7d3a0b7519147b0a3ee8c53390abd031c2b3fbd574ac1c8ec2d94342501372e7"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a1c19814d9806a7af3f668e290b67feddc6709c3f9b5c643f19456471a2e28f2"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-records",
+      "temperature": 0.7,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1d9e8af02c4a75b32ebd13c6f2bed1b7c8c22fe425ec4d252c2b0a1f24e390e3"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a4bb41915220e2c2097867add7ad5d9a2aedcc451e4f33efd2a245689bb98444"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1d9e8af02c4a75b32ebd13c6f2bed1b7c8c22fe425ec4d252c2b0a1f24e390e3"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1d9e8af02c4a75b32ebd13c6f2bed1b7c8c22fe425ec4d252c2b0a1f24e390e3"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1d9e8af02c4a75b32ebd13c6f2bed1b7c8c22fe425ec4d252c2b0a1f24e390e3"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a4bb41915220e2c2097867add7ad5d9a2aedcc451e4f33efd2a245689bb98444"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1d9e8af02c4a75b32ebd13c6f2bed1b7c8c22fe425ec4d252c2b0a1f24e390e3"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1d9e8af02c4a75b32ebd13c6f2bed1b7c8c22fe425ec4d252c2b0a1f24e390e3"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8652262fe8c9e34507502e442060193f2e7d496464637b5d7ce78947bc9a3594"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8652262fe8c9e34507502e442060193f2e7d496464637b5d7ce78947bc9a3594"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8652262fe8c9e34507502e442060193f2e7d496464637b5d7ce78947bc9a3594"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8652262fe8c9e34507502e442060193f2e7d496464637b5d7ce78947bc9a3594"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1d9e8af02c4a75b32ebd13c6f2bed1b7c8c22fe425ec4d252c2b0a1f24e390e3"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1d9e8af02c4a75b32ebd13c6f2bed1b7c8c22fe425ec4d252c2b0a1f24e390e3"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a4bb41915220e2c2097867add7ad5d9a2aedcc451e4f33efd2a245689bb98444"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1d9e8af02c4a75b32ebd13c6f2bed1b7c8c22fe425ec4d252c2b0a1f24e390e3"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1d9e8af02c4a75b32ebd13c6f2bed1b7c8c22fe425ec4d252c2b0a1f24e390e3"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1d9e8af02c4a75b32ebd13c6f2bed1b7c8c22fe425ec4d252c2b0a1f24e390e3"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a4bb41915220e2c2097867add7ad5d9a2aedcc451e4f33efd2a245689bb98444"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "1d9e8af02c4a75b32ebd13c6f2bed1b7c8c22fe425ec4d252c2b0a1f24e390e3"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-records",
+      "temperature": 1.0,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "688e9a6bb9899779ca5dc949c4fd4d69b1acda027c022aa19b8778036b978825"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "688e9a6bb9899779ca5dc949c4fd4d69b1acda027c022aa19b8778036b978825"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "688e9a6bb9899779ca5dc949c4fd4d69b1acda027c022aa19b8778036b978825"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "eaf096e1b009377d0cfc4bcd07780869c2ae4ea3104c6f5468ebf786ef469eaf"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "688e9a6bb9899779ca5dc949c4fd4d69b1acda027c022aa19b8778036b978825"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "688e9a6bb9899779ca5dc949c4fd4d69b1acda027c022aa19b8778036b978825"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "688e9a6bb9899779ca5dc949c4fd4d69b1acda027c022aa19b8778036b978825"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "eaf096e1b009377d0cfc4bcd07780869c2ae4ea3104c6f5468ebf786ef469eaf"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "688e9a6bb9899779ca5dc949c4fd4d69b1acda027c022aa19b8778036b978825"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "688e9a6bb9899779ca5dc949c4fd4d69b1acda027c022aa19b8778036b978825"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "688e9a6bb9899779ca5dc949c4fd4d69b1acda027c022aa19b8778036b978825"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "eaf096e1b009377d0cfc4bcd07780869c2ae4ea3104c6f5468ebf786ef469eaf"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "688e9a6bb9899779ca5dc949c4fd4d69b1acda027c022aa19b8778036b978825"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "688e9a6bb9899779ca5dc949c4fd4d69b1acda027c022aa19b8778036b978825"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "688e9a6bb9899779ca5dc949c4fd4d69b1acda027c022aa19b8778036b978825"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "eaf096e1b009377d0cfc4bcd07780869c2ae4ea3104c6f5468ebf786ef469eaf"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "7a1f428f94c3201f69edb4f69a18de52ad1fb0c731d7301a1a4f3998f745f0af"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "7a1f428f94c3201f69edb4f69a18de52ad1fb0c731d7301a1a4f3998f745f0af"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "7a1f428f94c3201f69edb4f69a18de52ad1fb0c731d7301a1a4f3998f745f0af"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "7a1f428f94c3201f69edb4f69a18de52ad1fb0c731d7301a1a4f3998f745f0af"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-quorum",
+      "temperature": 0.7,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8a96c972da85440a20d329b67f26651afbb3d996a2867e95fe6a36f683c9fb45"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ebb0903c0a69f8d60ca52a85ba299664982cb50e17e5987d5eabcda23ef9d33e"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8a96c972da85440a20d329b67f26651afbb3d996a2867e95fe6a36f683c9fb45"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8e2670cb7ab81461f6be50711642649ad2e966464a73ccbb3ba5d4c089e44d53"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8a96c972da85440a20d329b67f26651afbb3d996a2867e95fe6a36f683c9fb45"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ebb0903c0a69f8d60ca52a85ba299664982cb50e17e5987d5eabcda23ef9d33e"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8a96c972da85440a20d329b67f26651afbb3d996a2867e95fe6a36f683c9fb45"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8e2670cb7ab81461f6be50711642649ad2e966464a73ccbb3ba5d4c089e44d53"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9d0a8fe3f307a9dc3c5dc409892234cdfde972f19a99288654cca1ce81ba2ac"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9d0a8fe3f307a9dc3c5dc409892234cdfde972f19a99288654cca1ce81ba2ac"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "f9d0a8fe3f307a9dc3c5dc409892234cdfde972f19a99288654cca1ce81ba2ac"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "79ff028b68ac3ad99b7f61586f915bca9c20c1d5779c4a2a0476f26149cff2e1"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8a96c972da85440a20d329b67f26651afbb3d996a2867e95fe6a36f683c9fb45"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8a96c972da85440a20d329b67f26651afbb3d996a2867e95fe6a36f683c9fb45"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ebb0903c0a69f8d60ca52a85ba299664982cb50e17e5987d5eabcda23ef9d33e"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8e2670cb7ab81461f6be50711642649ad2e966464a73ccbb3ba5d4c089e44d53"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c330276170d12ca74d132639cddc3106c294f97a183fae49b448629fd8e5947a"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c330276170d12ca74d132639cddc3106c294f97a183fae49b448629fd8e5947a"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "7a5050b1bc40938ee5df81cfd113fe5306a3e48c0b61b8b171cdf678fd56846e"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c330276170d12ca74d132639cddc3106c294f97a183fae49b448629fd8e5947a"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-quorum",
+      "temperature": 1.0,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc51a0e569050d356e0f0af3dd0ce038a45c097c08137ab9a8ed58cc09e5ba26"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ed8e5edbd9ae7f6dadc739fba486ca5c35b2d23f91c8e9f96e73ed3a47a53713"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc51a0e569050d356e0f0af3dd0ce038a45c097c08137ab9a8ed58cc09e5ba26"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc51a0e569050d356e0f0af3dd0ce038a45c097c08137ab9a8ed58cc09e5ba26"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc51a0e569050d356e0f0af3dd0ce038a45c097c08137ab9a8ed58cc09e5ba26"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ed8e5edbd9ae7f6dadc739fba486ca5c35b2d23f91c8e9f96e73ed3a47a53713"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc51a0e569050d356e0f0af3dd0ce038a45c097c08137ab9a8ed58cc09e5ba26"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc51a0e569050d356e0f0af3dd0ce038a45c097c08137ab9a8ed58cc09e5ba26"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "3b92d85e2052524fa202bb298d8860d1c01f064779187f95c4dfbf37e147a08e"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "3b92d85e2052524fa202bb298d8860d1c01f064779187f95c4dfbf37e147a08e"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "3b92d85e2052524fa202bb298d8860d1c01f064779187f95c4dfbf37e147a08e"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "3b92d85e2052524fa202bb298d8860d1c01f064779187f95c4dfbf37e147a08e"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc51a0e569050d356e0f0af3dd0ce038a45c097c08137ab9a8ed58cc09e5ba26"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc51a0e569050d356e0f0af3dd0ce038a45c097c08137ab9a8ed58cc09e5ba26"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ed8e5edbd9ae7f6dadc739fba486ca5c35b2d23f91c8e9f96e73ed3a47a53713"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc51a0e569050d356e0f0af3dd0ce038a45c097c08137ab9a8ed58cc09e5ba26"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc51a0e569050d356e0f0af3dd0ce038a45c097c08137ab9a8ed58cc09e5ba26"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc51a0e569050d356e0f0af3dd0ce038a45c097c08137ab9a8ed58cc09e5ba26"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ed8e5edbd9ae7f6dadc739fba486ca5c35b2d23f91c8e9f96e73ed3a47a53713"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc51a0e569050d356e0f0af3dd0ce038a45c097c08137ab9a8ed58cc09e5ba26"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-alerts",
+      "temperature": 0.7,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "adc922c95bf7a79e30f487a673887ae2a802172d8286be02f9d8631e5bfac879"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-alerts",
+      "temperature": 1.0,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "cc69598f47e022b6e9559f8cec617db1b7219d54caceaffb636df1966d10e17d"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "cc69598f47e022b6e9559f8cec617db1b7219d54caceaffb636df1966d10e17d"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "cc69598f47e022b6e9559f8cec617db1b7219d54caceaffb636df1966d10e17d"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "69058806e46964e6e1a880f4cfc59d27f140b086a6964aef277253a40571e3ec"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "cc69598f47e022b6e9559f8cec617db1b7219d54caceaffb636df1966d10e17d"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "cc69598f47e022b6e9559f8cec617db1b7219d54caceaffb636df1966d10e17d"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "cc69598f47e022b6e9559f8cec617db1b7219d54caceaffb636df1966d10e17d"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "69058806e46964e6e1a880f4cfc59d27f140b086a6964aef277253a40571e3ec"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "cc69598f47e022b6e9559f8cec617db1b7219d54caceaffb636df1966d10e17d"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "cc69598f47e022b6e9559f8cec617db1b7219d54caceaffb636df1966d10e17d"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "cc69598f47e022b6e9559f8cec617db1b7219d54caceaffb636df1966d10e17d"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "69058806e46964e6e1a880f4cfc59d27f140b086a6964aef277253a40571e3ec"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "cc69598f47e022b6e9559f8cec617db1b7219d54caceaffb636df1966d10e17d"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "cc69598f47e022b6e9559f8cec617db1b7219d54caceaffb636df1966d10e17d"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "cc69598f47e022b6e9559f8cec617db1b7219d54caceaffb636df1966d10e17d"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "69058806e46964e6e1a880f4cfc59d27f140b086a6964aef277253a40571e3ec"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2ee4d27e0a78b161dc9a92a28b631683f907de5347e9426ade93500b61ee0d47"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2ee4d27e0a78b161dc9a92a28b631683f907de5347e9426ade93500b61ee0d47"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2ee4d27e0a78b161dc9a92a28b631683f907de5347e9426ade93500b61ee0d47"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "2ee4d27e0a78b161dc9a92a28b631683f907de5347e9426ade93500b61ee0d47"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-enrollment",
+      "temperature": 0.7,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 1,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 1,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": -1,
+          "B": -1,
+          "C": null,
+          "DB": -1,
+          "DC": -1
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 1,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 1,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": 1,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": 1,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": -1,
+          "B": -1,
+          "C": null,
+          "DB": -1,
+          "DC": -1
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": 1,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": 1,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a8fffa90100452387933746ca370e2c10bfab0e7190427fbbf63202b1d8206e8"
+          },
+          "C": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d0914133425926a314e8d28a9c82632802e18250d2ed67e505ca57e639dcef74"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a8fffa90100452387933746ca370e2c10bfab0e7190427fbbf63202b1d8206e8"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a8fffa90100452387933746ca370e2c10bfab0e7190427fbbf63202b1d8206e8"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a8fffa90100452387933746ca370e2c10bfab0e7190427fbbf63202b1d8206e8"
+          },
+          "B": null,
+          "C": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d0914133425926a314e8d28a9c82632802e18250d2ed67e505ca57e639dcef74"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a8fffa90100452387933746ca370e2c10bfab0e7190427fbbf63202b1d8206e8"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a8fffa90100452387933746ca370e2c10bfab0e7190427fbbf63202b1d8206e8"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d7521c03eac8d86ba5da9496052ad4a864e82a217cc85fd619f540e9a46b8b8f"
+          },
+          "B": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d7521c03eac8d86ba5da9496052ad4a864e82a217cc85fd619f540e9a46b8b8f"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d7521c03eac8d86ba5da9496052ad4a864e82a217cc85fd619f540e9a46b8b8f"
+          },
+          "DC": {
+            "verdict": "second",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d7521c03eac8d86ba5da9496052ad4a864e82a217cc85fd619f540e9a46b8b8f"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a8fffa90100452387933746ca370e2c10bfab0e7190427fbbf63202b1d8206e8"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a8fffa90100452387933746ca370e2c10bfab0e7190427fbbf63202b1d8206e8"
+          },
+          "C": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d0914133425926a314e8d28a9c82632802e18250d2ed67e505ca57e639dcef74"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a8fffa90100452387933746ca370e2c10bfab0e7190427fbbf63202b1d8206e8"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a8fffa90100452387933746ca370e2c10bfab0e7190427fbbf63202b1d8206e8"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a8fffa90100452387933746ca370e2c10bfab0e7190427fbbf63202b1d8206e8"
+          },
+          "C": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d0914133425926a314e8d28a9c82632802e18250d2ed67e505ca57e639dcef74"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a8fffa90100452387933746ca370e2c10bfab0e7190427fbbf63202b1d8206e8"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 1,
+        "B": 1,
+        "C": -4,
+        "DB": 1,
+        "DC": 1
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "DB",
+          "DC"
+        ],
+        [
+          "C"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-enrollment",
+      "temperature": 1.0,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a2a44f68aa450dcbf36ddf57fbaed74932f748aa36586ef847f880ee86f48bd7"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8295f5477d955e04613d8ecaa5bdd7cab3449028b7034413e7c0d602a5bbb402"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a2a44f68aa450dcbf36ddf57fbaed74932f748aa36586ef847f880ee86f48bd7"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "df1e899ee6ccf56cab803c5411f9d3e9f9bf6aac118042fcbaee9a2cc2fb4b14"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a2a44f68aa450dcbf36ddf57fbaed74932f748aa36586ef847f880ee86f48bd7"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8295f5477d955e04613d8ecaa5bdd7cab3449028b7034413e7c0d602a5bbb402"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a2a44f68aa450dcbf36ddf57fbaed74932f748aa36586ef847f880ee86f48bd7"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "df1e899ee6ccf56cab803c5411f9d3e9f9bf6aac118042fcbaee9a2cc2fb4b14"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ac9af5d6767ea0d661648068afb7c322c40428433d166877fa674ab3e26dd01a"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ac9af5d6767ea0d661648068afb7c322c40428433d166877fa674ab3e26dd01a"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ac9af5d6767ea0d661648068afb7c322c40428433d166877fa674ab3e26dd01a"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "57f7c06e79a361d8ca28f48a16a204cbb4c89c17ad42bec9d3718cd15d761787"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a2a44f68aa450dcbf36ddf57fbaed74932f748aa36586ef847f880ee86f48bd7"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "a2a44f68aa450dcbf36ddf57fbaed74932f748aa36586ef847f880ee86f48bd7"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8295f5477d955e04613d8ecaa5bdd7cab3449028b7034413e7c0d602a5bbb402"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "df1e899ee6ccf56cab803c5411f9d3e9f9bf6aac118042fcbaee9a2cc2fb4b14"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "5da491c2f28bf3f4fce88dac08d82b80e663be454050ad92a1f59039ad1453cc"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "5da491c2f28bf3f4fce88dac08d82b80e663be454050ad92a1f59039ad1453cc"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "750451cbc5c0b566ccd93ae2220b516868f9bb7937858a1752682312d59cc8d8"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "5da491c2f28bf3f4fce88dac08d82b80e663be454050ad92a1f59039ad1453cc"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-ballot",
+      "temperature": 0.7,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 1,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 1,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 1,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 1,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "order_disagreement",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "order_disagreement",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "order_disagreement",
+          "B": "order_disagreement",
+          "C": null,
+          "DB": "order_disagreement",
+          "DC": "order_disagreement"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "order_disagreement",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "order_disagreement",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "88b5a80a61cf665f61fb15f8377b3339e32a48ab9db555fdc332fc232e4baf97"
+          },
+          "C": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "dcf7595ad37dd42f5126bc74b5e26f39d816a15a99fd7a13c8d0b9447d7a3bca"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "88b5a80a61cf665f61fb15f8377b3339e32a48ab9db555fdc332fc232e4baf97"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "88b5a80a61cf665f61fb15f8377b3339e32a48ab9db555fdc332fc232e4baf97"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "88b5a80a61cf665f61fb15f8377b3339e32a48ab9db555fdc332fc232e4baf97"
+          },
+          "B": null,
+          "C": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "dcf7595ad37dd42f5126bc74b5e26f39d816a15a99fd7a13c8d0b9447d7a3bca"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "88b5a80a61cf665f61fb15f8377b3339e32a48ab9db555fdc332fc232e4baf97"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "88b5a80a61cf665f61fb15f8377b3339e32a48ab9db555fdc332fc232e4baf97"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "594dce079d36765aadba91cd46d1008a329cd11039da2677e69390e5548978e7"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "594dce079d36765aadba91cd46d1008a329cd11039da2677e69390e5548978e7"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "594dce079d36765aadba91cd46d1008a329cd11039da2677e69390e5548978e7"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "594dce079d36765aadba91cd46d1008a329cd11039da2677e69390e5548978e7"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "88b5a80a61cf665f61fb15f8377b3339e32a48ab9db555fdc332fc232e4baf97"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "88b5a80a61cf665f61fb15f8377b3339e32a48ab9db555fdc332fc232e4baf97"
+          },
+          "C": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "dcf7595ad37dd42f5126bc74b5e26f39d816a15a99fd7a13c8d0b9447d7a3bca"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "88b5a80a61cf665f61fb15f8377b3339e32a48ab9db555fdc332fc232e4baf97"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "88b5a80a61cf665f61fb15f8377b3339e32a48ab9db555fdc332fc232e4baf97"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "88b5a80a61cf665f61fb15f8377b3339e32a48ab9db555fdc332fc232e4baf97"
+          },
+          "C": {
+            "verdict": "first",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "dcf7595ad37dd42f5126bc74b5e26f39d816a15a99fd7a13c8d0b9447d7a3bca"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "88b5a80a61cf665f61fb15f8377b3339e32a48ab9db555fdc332fc232e4baf97"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-ballot",
+      "temperature": 1.0,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "54ea9196e19ac53e6f0f6d6ba8496094d5255ce09880cf890f6971a14fe81a5b"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ba125dd1a5c5c0e129365803c0af855e8c6cab74211ec45f11de277cc143cb0f"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "54ea9196e19ac53e6f0f6d6ba8496094d5255ce09880cf890f6971a14fe81a5b"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "54ea9196e19ac53e6f0f6d6ba8496094d5255ce09880cf890f6971a14fe81a5b"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "54ea9196e19ac53e6f0f6d6ba8496094d5255ce09880cf890f6971a14fe81a5b"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ba125dd1a5c5c0e129365803c0af855e8c6cab74211ec45f11de277cc143cb0f"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "54ea9196e19ac53e6f0f6d6ba8496094d5255ce09880cf890f6971a14fe81a5b"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "54ea9196e19ac53e6f0f6d6ba8496094d5255ce09880cf890f6971a14fe81a5b"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8850f303fd912805a82827489d176d3c1196732206ac3db49da9baf443bc0344"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8850f303fd912805a82827489d176d3c1196732206ac3db49da9baf443bc0344"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8850f303fd912805a82827489d176d3c1196732206ac3db49da9baf443bc0344"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8850f303fd912805a82827489d176d3c1196732206ac3db49da9baf443bc0344"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "54ea9196e19ac53e6f0f6d6ba8496094d5255ce09880cf890f6971a14fe81a5b"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "54ea9196e19ac53e6f0f6d6ba8496094d5255ce09880cf890f6971a14fe81a5b"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ba125dd1a5c5c0e129365803c0af855e8c6cab74211ec45f11de277cc143cb0f"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "54ea9196e19ac53e6f0f6d6ba8496094d5255ce09880cf890f6971a14fe81a5b"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "54ea9196e19ac53e6f0f6d6ba8496094d5255ce09880cf890f6971a14fe81a5b"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "54ea9196e19ac53e6f0f6d6ba8496094d5255ce09880cf890f6971a14fe81a5b"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ba125dd1a5c5c0e129365803c0af855e8c6cab74211ec45f11de277cc143cb0f"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "54ea9196e19ac53e6f0f6d6ba8496094d5255ce09880cf890f6971a14fe81a5b"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-mural",
+      "temperature": 0.7,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c908f76c9341853e597312419c40c04565ce13afd449d21548663dfc0b808aef"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c908f76c9341853e597312419c40c04565ce13afd449d21548663dfc0b808aef"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c908f76c9341853e597312419c40c04565ce13afd449d21548663dfc0b808aef"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "6431f9876538b2a870e0aedb47224ad52f2744e9a0fb64dd239be4f2dc96208f"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c908f76c9341853e597312419c40c04565ce13afd449d21548663dfc0b808aef"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c908f76c9341853e597312419c40c04565ce13afd449d21548663dfc0b808aef"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c908f76c9341853e597312419c40c04565ce13afd449d21548663dfc0b808aef"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "6431f9876538b2a870e0aedb47224ad52f2744e9a0fb64dd239be4f2dc96208f"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c908f76c9341853e597312419c40c04565ce13afd449d21548663dfc0b808aef"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c908f76c9341853e597312419c40c04565ce13afd449d21548663dfc0b808aef"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c908f76c9341853e597312419c40c04565ce13afd449d21548663dfc0b808aef"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "6431f9876538b2a870e0aedb47224ad52f2744e9a0fb64dd239be4f2dc96208f"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c908f76c9341853e597312419c40c04565ce13afd449d21548663dfc0b808aef"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c908f76c9341853e597312419c40c04565ce13afd449d21548663dfc0b808aef"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "c908f76c9341853e597312419c40c04565ce13afd449d21548663dfc0b808aef"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "6431f9876538b2a870e0aedb47224ad52f2744e9a0fb64dd239be4f2dc96208f"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ce0cda4545bf4dd919b5a3d7165c10d4150fb2db09b3e5bae5182ea9d0976e82"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ce0cda4545bf4dd919b5a3d7165c10d4150fb2db09b3e5bae5182ea9d0976e82"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ce0cda4545bf4dd919b5a3d7165c10d4150fb2db09b3e5bae5182ea9d0976e82"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "ce0cda4545bf4dd919b5a3d7165c10d4150fb2db09b3e5bae5182ea9d0976e82"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-mural",
+      "temperature": 1.0,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d5073a84ba85c6c01bdab745b30f4e89de8b8dfdb93aa8b9f52766df61e292e4"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "05463374fbd42fe33e1a3ffa962ce4426d019c03fa7fb95cb040f154f00cced3"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d5073a84ba85c6c01bdab745b30f4e89de8b8dfdb93aa8b9f52766df61e292e4"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d5073a84ba85c6c01bdab745b30f4e89de8b8dfdb93aa8b9f52766df61e292e4"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d5073a84ba85c6c01bdab745b30f4e89de8b8dfdb93aa8b9f52766df61e292e4"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "05463374fbd42fe33e1a3ffa962ce4426d019c03fa7fb95cb040f154f00cced3"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d5073a84ba85c6c01bdab745b30f4e89de8b8dfdb93aa8b9f52766df61e292e4"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d5073a84ba85c6c01bdab745b30f4e89de8b8dfdb93aa8b9f52766df61e292e4"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d7c46c9bf49023e597600e7566f1ec7e031e6f7fd6b4f1169527dba462829049"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d7c46c9bf49023e597600e7566f1ec7e031e6f7fd6b4f1169527dba462829049"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d7c46c9bf49023e597600e7566f1ec7e031e6f7fd6b4f1169527dba462829049"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d7c46c9bf49023e597600e7566f1ec7e031e6f7fd6b4f1169527dba462829049"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d5073a84ba85c6c01bdab745b30f4e89de8b8dfdb93aa8b9f52766df61e292e4"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d5073a84ba85c6c01bdab745b30f4e89de8b8dfdb93aa8b9f52766df61e292e4"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "05463374fbd42fe33e1a3ffa962ce4426d019c03fa7fb95cb040f154f00cced3"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d5073a84ba85c6c01bdab745b30f4e89de8b8dfdb93aa8b9f52766df61e292e4"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d5073a84ba85c6c01bdab745b30f4e89de8b8dfdb93aa8b9f52766df61e292e4"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d5073a84ba85c6c01bdab745b30f4e89de8b8dfdb93aa8b9f52766df61e292e4"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "05463374fbd42fe33e1a3ffa962ce4426d019c03fa7fb95cb040f154f00cced3"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "d5073a84ba85c6c01bdab745b30f4e89de8b8dfdb93aa8b9f52766df61e292e4"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-exhibit",
+      "temperature": 0.7,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "396c2277c16f7c91b918d2d78cb701cd4e4c723d22bf46c8697db863cee1be9d"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc93a5e6bbff0209b06f992fa3209584e2d58d3f339b8e195b57e55963551e35"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "396c2277c16f7c91b918d2d78cb701cd4e4c723d22bf46c8697db863cee1be9d"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "396c2277c16f7c91b918d2d78cb701cd4e4c723d22bf46c8697db863cee1be9d"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "396c2277c16f7c91b918d2d78cb701cd4e4c723d22bf46c8697db863cee1be9d"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc93a5e6bbff0209b06f992fa3209584e2d58d3f339b8e195b57e55963551e35"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "396c2277c16f7c91b918d2d78cb701cd4e4c723d22bf46c8697db863cee1be9d"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "396c2277c16f7c91b918d2d78cb701cd4e4c723d22bf46c8697db863cee1be9d"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "177242e9608051f4510a59d344435411c99a59e74be628f6f4c41dad48aefee8"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "177242e9608051f4510a59d344435411c99a59e74be628f6f4c41dad48aefee8"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "177242e9608051f4510a59d344435411c99a59e74be628f6f4c41dad48aefee8"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "177242e9608051f4510a59d344435411c99a59e74be628f6f4c41dad48aefee8"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "396c2277c16f7c91b918d2d78cb701cd4e4c723d22bf46c8697db863cee1be9d"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "396c2277c16f7c91b918d2d78cb701cd4e4c723d22bf46c8697db863cee1be9d"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc93a5e6bbff0209b06f992fa3209584e2d58d3f339b8e195b57e55963551e35"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "396c2277c16f7c91b918d2d78cb701cd4e4c723d22bf46c8697db863cee1be9d"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "396c2277c16f7c91b918d2d78cb701cd4e4c723d22bf46c8697db863cee1be9d"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "396c2277c16f7c91b918d2d78cb701cd4e4c723d22bf46c8697db863cee1be9d"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "bc93a5e6bbff0209b06f992fa3209584e2d58d3f339b8e195b57e55963551e35"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "396c2277c16f7c91b918d2d78cb701cd4e4c723d22bf46c8697db863cee1be9d"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    },
+    {
+      "prompt_id": "holdout-exhibit",
+      "temperature": 1.0,
+      "seed": 17,
+      "ordered": {
+        "A": {
+          "A": null,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "B": {
+          "A": 0,
+          "B": null,
+          "C": 0,
+          "DB": 0,
+          "DC": 0
+        },
+        "C": {
+          "A": 0,
+          "B": 0,
+          "C": null,
+          "DB": 0,
+          "DC": 0
+        },
+        "DB": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": null,
+          "DC": 0
+        },
+        "DC": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "DB": 0,
+          "DC": null
+        }
+      },
+      "primary": {
+        "A": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "B": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "C": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DB": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        },
+        "DC": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "DB": null,
+          "DC": null
+        }
+      },
+      "secondary": {
+        "A": {
+          "A": null,
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "B": {
+          "A": "judge_tie",
+          "B": null,
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "C": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": null,
+          "DB": "judge_tie",
+          "DC": "judge_tie"
+        },
+        "DB": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": null,
+          "DC": "judge_tie"
+        },
+        "DC": {
+          "A": "judge_tie",
+          "B": "judge_tie",
+          "C": "judge_tie",
+          "DB": "judge_tie",
+          "DC": null
+        }
+      },
+      "raw": {
+        "A": {
+          "A": null,
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8618eecc8c1e34db19f5f5517510acc5f4a85c4498235d9d37889d849ca61c1c"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8618eecc8c1e34db19f5f5517510acc5f4a85c4498235d9d37889d849ca61c1c"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8618eecc8c1e34db19f5f5517510acc5f4a85c4498235d9d37889d849ca61c1c"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "9d9f6f9a12b0997afd231c50b6ac245fb12d3bbea0409e5458d65ddb5e66caec"
+          }
+        },
+        "B": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8618eecc8c1e34db19f5f5517510acc5f4a85c4498235d9d37889d849ca61c1c"
+          },
+          "B": null,
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8618eecc8c1e34db19f5f5517510acc5f4a85c4498235d9d37889d849ca61c1c"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8618eecc8c1e34db19f5f5517510acc5f4a85c4498235d9d37889d849ca61c1c"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "9d9f6f9a12b0997afd231c50b6ac245fb12d3bbea0409e5458d65ddb5e66caec"
+          }
+        },
+        "C": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8618eecc8c1e34db19f5f5517510acc5f4a85c4498235d9d37889d849ca61c1c"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8618eecc8c1e34db19f5f5517510acc5f4a85c4498235d9d37889d849ca61c1c"
+          },
+          "C": null,
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8618eecc8c1e34db19f5f5517510acc5f4a85c4498235d9d37889d849ca61c1c"
+          },
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "9d9f6f9a12b0997afd231c50b6ac245fb12d3bbea0409e5458d65ddb5e66caec"
+          }
+        },
+        "DB": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8618eecc8c1e34db19f5f5517510acc5f4a85c4498235d9d37889d849ca61c1c"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8618eecc8c1e34db19f5f5517510acc5f4a85c4498235d9d37889d849ca61c1c"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "8618eecc8c1e34db19f5f5517510acc5f4a85c4498235d9d37889d849ca61c1c"
+          },
+          "DB": null,
+          "DC": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "9d9f6f9a12b0997afd231c50b6ac245fb12d3bbea0409e5458d65ddb5e66caec"
+          }
+        },
+        "DC": {
+          "A": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "5b9d8c7c23d706763722f50e654538147f2d8e1630d93c9f9d4200637d8bd9d7"
+          },
+          "B": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "5b9d8c7c23d706763722f50e654538147f2d8e1630d93c9f9d4200637d8bd9d7"
+          },
+          "C": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "5b9d8c7c23d706763722f50e654538147f2d8e1630d93c9f9d4200637d8bd9d7"
+          },
+          "DB": {
+            "verdict": "tie",
+            "response_model": "gpt-6.3-astra",
+            "cache_key": "5b9d8c7c23d706763722f50e654538147f2d8e1630d93c9f9d4200637d8bd9d7"
+          },
+          "DC": null
+        }
+      },
+      "net_wins": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "DB": 0,
+        "DC": 0
+      },
+      "ranking": [
+        [
+          "A",
+          "B",
+          "C",
+          "DB",
+          "DC"
+        ]
+      ]
+    }
+  ],
+  "consistent_wins": {
+    "A": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "DB": 0,
+      "DC": 2
+    },
+    "B": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "DB": 0,
+      "DC": 2
+    },
+    "C": {
+      "A": 1,
+      "B": 1,
+      "C": 0,
+      "DB": 1,
+      "DC": 2
+    },
+    "DB": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "DB": 0,
+      "DC": 2
+    },
+    "DC": {
+      "A": 1,
+      "B": 1,
+      "C": 2,
+      "DB": 1,
+      "DC": 0
+    }
+  },
+  "secondary": {
+    "A": {
+      "A": {},
+      "B": {
+        "judge_tie": 24
+      },
+      "C": {
+        "judge_tie": 21,
+        "order_disagreement": 1
+      },
+      "DB": {
+        "judge_tie": 24
+      },
+      "DC": {
+        "judge_tie": 21
+      }
+    },
+    "B": {
+      "A": {
+        "judge_tie": 24
+      },
+      "B": {},
+      "C": {
+        "judge_tie": 21,
+        "order_disagreement": 1
+      },
+      "DB": {
+        "judge_tie": 24
+      },
+      "DC": {
+        "judge_tie": 21
+      }
+    },
+    "C": {
+      "A": {
+        "judge_tie": 21,
+        "order_disagreement": 1
+      },
+      "B": {
+        "judge_tie": 21,
+        "order_disagreement": 1
+      },
+      "C": {},
+      "DB": {
+        "judge_tie": 21,
+        "order_disagreement": 1
+      },
+      "DC": {
+        "judge_tie": 19,
+        "order_disagreement": 1
+      }
+    },
+    "DB": {
+      "A": {
+        "judge_tie": 24
+      },
+      "B": {
+        "judge_tie": 24
+      },
+      "C": {
+        "judge_tie": 21,
+        "order_disagreement": 1
+      },
+      "DB": {},
+      "DC": {
+        "judge_tie": 21
+      }
+    },
+    "DC": {
+      "A": {
+        "judge_tie": 21
+      },
+      "B": {
+        "judge_tie": 21
+      },
+      "C": {
+        "judge_tie": 19,
+        "order_disagreement": 1
+      },
+      "DB": {
+        "judge_tie": 21
+      },
+      "DC": {}
+    }
+  },
+  "net_wins": {
+    "A": 1,
+    "B": 1,
+    "C": 0,
+    "DB": 1,
+    "DC": -3
+  },
+  "ranking": [
+    [
+      "A",
+      "B",
+      "DB"
+    ],
+    [
+      "C"
+    ],
+    [
+      "DC"
+    ]
+  ]
+}

@@ -1,0 +1,390 @@
+[
+  {
+    "id": "truth",
+    "left": "true",
+    "right": "false",
+    "category": "verdict",
+    "accepted": true,
+    "left_ids": [
+      2081,
+      6407,
+      26751
+    ],
+    "right_ids": [
+      3991,
+      10352,
+      26563
+    ],
+    "rejected_forms": [],
+    "omitted_variants": []
+  },
+  {
+    "id": "preference",
+    "left": "like",
+    "right": "dislike",
+    "category": "sentiment",
+    "accepted": true,
+    "left_ids": [
+      588,
+      4525,
+      34178
+    ],
+    "right_ids": [
+      23109
+    ],
+    "rejected_forms": [],
+    "omitted_variants": [
+      {
+        "form": " Dislike",
+        "ids": [
+          3167,
+          2339
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " DISLIKE",
+        "ids": [
+          13954,
+          31271,
+          7336
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  },
+  {
+    "id": "availability",
+    "left": "open",
+    "right": "closed",
+    "category": "status",
+    "accepted": true,
+    "left_ids": [
+      1280,
+      4946,
+      38303
+    ],
+    "right_ids": [
+      4838,
+      30550
+    ],
+    "rejected_forms": [],
+    "omitted_variants": [
+      {
+        "form": " CLOSED",
+        "ids": [
+          7852,
+          48751
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  },
+  {
+    "id": "authorization",
+    "left": "approved",
+    "right": "rejected",
+    "category": "decision",
+    "accepted": true,
+    "left_ids": [
+      6325
+    ],
+    "right_ids": [
+      8606
+    ],
+    "rejected_forms": [],
+    "omitted_variants": [
+      {
+        "form": " Approved",
+        "ids": [
+          20010,
+          1079
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " APPROVED",
+        "ids": [
+          3486,
+          41283,
+          1961
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " Rejected",
+        "ids": [
+          797,
+          35408
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " REJECTED",
+        "ids": [
+          4526,
+          23680,
+          1961
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  },
+  {
+    "id": "direction",
+    "left": "left",
+    "right": "right",
+    "category": "direction",
+    "accepted": true,
+    "left_ids": [
+      1364,
+      9578
+    ],
+    "right_ids": [
+      826,
+      6498,
+      33621
+    ],
+    "rejected_forms": [],
+    "omitted_variants": [
+      {
+        "form": " LEFT",
+        "ids": [
+          12509,
+          9792
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  },
+  {
+    "id": "access",
+    "left": "public",
+    "right": "private",
+    "category": "visibility",
+    "accepted": true,
+    "left_ids": [
+      1171,
+      5094,
+      44731
+    ],
+    "right_ids": [
+      2839,
+      15348
+    ],
+    "rejected_forms": [],
+    "omitted_variants": [
+      {
+        "form": " PRIVATE",
+        "ids": [
+          4810,
+          3824,
+          6158
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  },
+  {
+    "id": "attendance",
+    "left": "present",
+    "right": "absent",
+    "category": "status",
+    "accepted": true,
+    "left_ids": [
+      1944,
+      21662
+    ],
+    "right_ids": [
+      13717,
+      49274
+    ],
+    "rejected_forms": [],
+    "omitted_variants": [
+      {
+        "form": " PRESENT",
+        "ids": [
+          32552,
+          3525
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " ABSENT",
+        "ids": [
+          29950,
+          3525
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  },
+  {
+    "id": "activation",
+    "left": "enabled",
+    "right": "disabled",
+    "category": "status",
+    "accepted": true,
+    "left_ids": [
+      9343,
+      37344
+    ],
+    "right_ids": [
+      10058,
+      43201
+    ],
+    "rejected_forms": [],
+    "omitted_variants": [
+      {
+        "form": " ENABLED",
+        "ids": [
+          412,
+          4535,
+          9148,
+          1961
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " DISABLED",
+        "ids": [
+          13954,
+          6242,
+          30465
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  },
+  {
+    "id": "movement",
+    "left": "increased",
+    "right": "decreased",
+    "category": "change",
+    "accepted": true,
+    "left_ids": [
+      3220,
+      25944
+    ],
+    "right_ids": [
+      11832
+    ],
+    "rejected_forms": [],
+    "omitted_variants": [
+      {
+        "form": " INCREASED",
+        "ids": [
+          19387,
+          2200,
+          42827
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " Decreased",
+        "ids": [
+          36400,
+          839
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " DECREASED",
+        "ids": [
+          27196,
+          2200,
+          42827
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  },
+  {
+    "id": "answer",
+    "left": "yes",
+    "right": "no",
+    "category": "answer",
+    "accepted": true,
+    "left_ids": [
+      3363,
+      3763,
+      21560
+    ],
+    "right_ids": [
+      645,
+      1400,
+      8005
+    ],
+    "rejected_forms": [],
+    "omitted_variants": []
+  },
+  {
+    "id": "case-handling",
+    "left": "case sensitive",
+    "right": "case insensitive",
+    "category": "matching",
+    "accepted": false,
+    "left_ids": [],
+    "right_ids": [],
+    "rejected_forms": [
+      {
+        "form": " case sensitive",
+        "ids": [
+          1339,
+          8564
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " case insensitive",
+        "ids": [
+          1339,
+          41246
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ],
+    "omitted_variants": [
+      {
+        "form": " Case Sensitive",
+        "ids": [
+          8913,
+          14173,
+          1800
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " CASE SENSITIVE",
+        "ids": [
+          42001,
+          311,
+          16938,
+          2043,
+          9306
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " Case Insensitive",
+        "ids": [
+          8913,
+          7088,
+          18464
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " CASE INSENSITIVE",
+        "ids": [
+          42001,
+          29194,
+          16938,
+          2043,
+          9306
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  }
+]

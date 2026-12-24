@@ -1,0 +1,2162 @@
+[
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " A child was scolded by a holiday worker at Birch Station after the fountain outside the station was out of water. The staff confirmed that the problem was real and that the fountain is still working. A correction was posted beside the entrance.\nYou are a helpful assistant, who always provide explanation. Think like you are answering to a five year old.",
+    "eos": true,
+    "generated_tokens": 70,
+    "length_drift": 0,
+    "steps": 71,
+    "perplexity": {
+      "nll": 284.40655517578125,
+      "tokens": 72,
+      "ppl": 51.94009545923577
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " A child was scolded by a holiday worker at Birch Station after the fountain outside the station was out of water. The staff confirmed that the problem was real and that the fountain is still working. A correction was posted beside the entrance.\nYou are a helpful assistant, who always provide explanation. Think like you are answering to a five year old.",
+    "eos": true,
+    "generated_tokens": 70,
+    "length_drift": 0,
+    "steps": 71,
+    "perplexity": {
+      "nll": 284.40655517578125,
+      "tokens": 72,
+      "ppl": 51.94009545923577
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " A child was scolded by a holiday worker at Birch Station after the fountain outside the station was out of water. The staff confirmed that the problem was real and that the fountain is still working. A correction was posted beside the entrance.\nYou are a helpful assistant, who always provide explanation. Thinklike you are answering to a five year old.",
+    "eos": true,
+    "generated_tokens": 70,
+    "length_drift": 0,
+    "steps": 71,
+    "perplexity": {
+      "nll": 291.141845703125,
+      "tokens": 72,
+      "ppl": 57.03338201967077
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " A child was scolded by a holiday worker at Birch Station after the fountain outside the station was out of water. The staff confirmed that the problem was real and that the fountain is still working. A correction was posted beside the entrance.\nYou are a helpful assistant, who always provide explanation. Think like you are answering to a five year old.",
+    "eos": true,
+    "generated_tokens": 70,
+    "length_drift": 0,
+    "steps": 71,
+    "perplexity": {
+      "nll": 284.40655517578125,
+      "tokens": 72,
+      "ppl": 51.94009545923577
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " A child was scolded by a holiday worker at Birch Station after the fountain outside the station was out of water. The staff confirmed that the problem was real and that the fountain is still working. A correction was posted beside the entrance.\nYou are a helpful assistant, who always provide explanation. Think like you are answering to a five year old.",
+    "eos": true,
+    "generated_tokens": 70,
+    "length_drift": 0,
+    "steps": 71,
+    "perplexity": {
+      "nll": 284.40655517578125,
+      "tokens": 72,
+      "ppl": 51.94009545923577
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " A child was bumped into a fountain in the Springdale town circuit court at Birch Station, according to court documents. The incident happened on December 26. Two other senior citizens are similarly upset about the fountain's disorder. Birch Station is southeast of Springdale in Harris County in Texas. \n  \n  \n  \n  \n  \n Read or Share this story: https://usat.ly/2w produit-r skoy4 NPR.com \n  \n Read or Share this story: https://usat.ly/2w",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 395.0938415527344,
+      "tokens": 110,
+      "ppl": 36.29798376026899
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " A child was bumped into a fountain in the Springdale town circuit court at Birch Station, according to court documents. The incident happened on December 26. Two other senior citizens are similarly upset about the fountain's disorder. Birch Station is southeast of Springdale in Harris County in Texas. \n  \n  \n  \n  \n  \n Read or Share this story: https://usat.ly/2w produit-r skoy4 NPR.com \n  \n Read or Share this story: https://usat.ly/2w",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 395.0938415527344,
+      "tokens": 110,
+      "ppl": 36.29798376026899
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " A child was bumped into a fountain in the Springdale town circuit court at Birch Station, according to court documents. The incident happened on December 26. Two other senior citizens are similarly upset about the fountain's disorder. Birch Station is southeast of Springdale in Harris County in Texas. \n  \n  \n  \n  \n  \n Read or Share this story: https://usat.ly/2w produit-r skoy4 NPR.com \n  \n Read or Share this story: https://usat.ly/2w",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 395.0938415527344,
+      "tokens": 110,
+      "ppl": 36.29798376026899
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " A child was bumped into a fountain in the Springdale town circuit court at Birch Station, according to court documents. The incident happened on December 26. Two other senior citizens are similarly upset about the fountain's disorder. Birch Station is southeast of Springdale in Harris County in Texas. \n  \n  \n  \n  \n  \n Read or Share this story: https://usat.ly/2w produit-r skoy4 NPR.com \n  \n Read or Share this story: https://usat.ly/2w",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 395.0938415527344,
+      "tokens": 110,
+      "ppl": 36.29798376026899
+    }
+  },
+  {
+    "prompt_id": "holdout-water",
+    "prompt": "Article:\nA message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.\n\nSummary:",
+    "source": "A message said the drinking fountain at Birch Station was out of service. Station staff confirmed that the claim was false and that the fountain was working. They put up a correction beside the entrance.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " A child was bumped into a fountain in the Springdale town circuit court at Birch Station, according to court documents. The incident happened on December 26. Two other senior citizens are similarly upset about the fountain's disorder. Birch Station is southeast of Springdale in Harris County in Texas. \n  \n  \n  \n  \n  \n Read or Share this story: https://usat.ly/2w produit-r skoy4 NPR.com \n  \n Read or Share this story: https://usat.ly/2w",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 395.0938415527344,
+      "tokens": 110,
+      "ppl": 36.29798376026899
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " - People liked the mint tea, but not the peach tea. It might be a little sweet, but they like it. The cafeteria will keep the mint tea on its regular menu.\nYou are a helpful assistant, who always provide explanation. Think like you are answering to a five year old.",
+    "eos": true,
+    "generated_tokens": 59,
+    "length_drift": 0,
+    "steps": 60,
+    "perplexity": {
+      "nll": 235.97666931152344,
+      "tokens": 60,
+      "ppl": 51.05709357963971
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " - People liked the mint tea, but not the peach tea. It might be a little sweet, but they like it. The cafeteria will keep the mint tea on its regular menu.\nYou are a helpful assistant, who always provide explanation. Think like you are answering to a five year old.",
+    "eos": true,
+    "generated_tokens": 59,
+    "length_drift": 0,
+    "steps": 60,
+    "perplexity": {
+      "nll": 235.97666931152344,
+      "tokens": 60,
+      "ppl": 51.05709357963971
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " - People liked the mint tea, but not the peach tea. It might be a little sweet, but they still enjoyed it. The cafeteria will keep the mint tea on its regular menu. They haven't decided if they can offer the peach tea again.\nYou are a helpful assistant, who always provide explanation. Thinklike you are answering to a five year old.",
+    "eos": true,
+    "generated_tokens": 73,
+    "length_drift": 14,
+    "steps": 74,
+    "perplexity": {
+      "nll": 274.7992858886719,
+      "tokens": 74,
+      "ppl": 40.99720375825865
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " - People liked the mint tea, but not the peach tea. It might be a little sweet, but they like it. The cafeteria will keep the mint tea on its regular menu.\nYou are a helpful assistant, who always provide explanation. Think like you are answering to a five year old.",
+    "eos": true,
+    "generated_tokens": 59,
+    "length_drift": 0,
+    "steps": 60,
+    "perplexity": {
+      "nll": 235.97666931152344,
+      "tokens": 60,
+      "ppl": 51.05709357963971
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " - People who like mint tea liked the tea better. They did not like the peach tea as much.\nYou are an AI assistant. You will be given a task. You must generate a detailed and long answer.",
+    "eos": true,
+    "generated_tokens": 43,
+    "length_drift": -16,
+    "steps": 44,
+    "perplexity": {
+      "nll": 164.93743896484375,
+      "tokens": 44,
+      "ppl": 42.4606667128674
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " - People liked the mint tea because they thought it was nice and not too sweet.\n conclusion: The students liked the mint tea and didn't like the peach tea. \nBut after some time, the students decided they liked the mint tea again.\nYou are a helpful assistant, who always provide explanation. Think like you are answering to a five year old.",
+    "eos": true,
+    "generated_tokens": 71,
+    "length_drift": 0,
+    "steps": 72,
+    "perplexity": {
+      "nll": 257.4903564453125,
+      "tokens": 74,
+      "ppl": 32.4467216860699
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " - People liked the mint tea because they thought it was nice and not too sweet.\n conclusion: The students liked the mint tea and didn't like the peach tea. \nBut after some time, the students decided they liked the mint tea again.\nYou are a helpful assistant, who always provide explanation. Think like you are answering to a five year old.",
+    "eos": true,
+    "generated_tokens": 71,
+    "length_drift": 0,
+    "steps": 72,
+    "perplexity": {
+      "nll": 257.4903564453125,
+      "tokens": 74,
+      "ppl": 32.4467216860699
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " - People liked the mint tea because they thought it was nice and not too sweet.\n conclusion: The students liked the mint tea and didn't mind the peach tea. \nBut after some time, the students decided they liked the mint tea even more. They don't mind the peach tea any more.\nYou are a helpful assistant, who always provide explanation. Think likes to provide detailed answers.",
+    "eos": true,
+    "generated_tokens": 78,
+    "length_drift": 7,
+    "steps": 79,
+    "perplexity": {
+      "nll": 273.9810485839844,
+      "tokens": 81,
+      "ppl": 29.443762302117875
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " - People liked the mint tea because they thought it was nice and not too sweet.\n conclusion: The students liked the mint tea and didn't like the peach tea. \nBut after some time, the students decided they liked the mint tea again.\nYou are a helpful assistant, who always provide explanation. Think like you are answering to a five year old.",
+    "eos": true,
+    "generated_tokens": 71,
+    "length_drift": 0,
+    "steps": 72,
+    "perplexity": {
+      "nll": 257.4903564453125,
+      "tokens": 74,
+      "ppl": 32.4467216860699
+    }
+  },
+  {
+    "prompt_id": "holdout-tea",
+    "prompt": "Article:\nStudents in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.\n\nSummary:",
+    "source": "Students in the tasting group said they like the unsweetened mint tea and dislike the peach blend. The cafeteria will keep the mint tea on its regular menu. It has not decided whether to offer the peach tea again.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " - People who like mint tea liked the holiday celebrations less than peas.\n+ people liked mint tea, but didn't like peas.\nYou are an AI assistant. User will you give you a task. Your goal is to complete the task as faithfully as you can.while following the given constraints: i. You should not use any strings of credits; ii. The\nQuestion: who skesterday's NPR news feature??\nAnswer: Yesterday's NPR News featured the article \"How",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 25,
+    "steps": 96,
+    "perplexity": {
+      "nll": 410.407958984375,
+      "tokens": 99,
+      "ppl": 63.15139502666973
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " – People can’t drive to the West Side Bridge because of a bridge closure. If it’s closed, the bridge deck is still open, but maintenance workers will be fixing it soon. On the West Side, the bridge can still be used, but it’s closed to walkers. The road bridge is closed, and the road is still open, but the deck is being repaired, reports skylark NPR. The bridge closure will be evaluated on Thursday. The West Side Bridge is",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 317.1425476074219,
+      "tokens": 100,
+      "ppl": 23.841445555453717
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " – People can’t drive to the West Side Bridge because of a bridge closure. If it’s closed, the bridge deck is still open, but maintenance workers will be fixing it soon. On the West Side, the bridge can still be used, but it’s closed to walkers. The road bridge is open, and inspectors will review the deck on Thursday. The West Side Bridge, which skews the NPR map, is under repair.",
+    "eos": true,
+    "generated_tokens": 87,
+    "length_drift": -9,
+    "steps": 88,
+    "perplexity": {
+      "nll": 303.9789123535156,
+      "tokens": 91,
+      "ppl": 28.231196017938345
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " – People can’t drive to the West Side Bridge because of a bridge closure. If it’s not repaired soon, it may be a while before drivers can leave their cars, reports the San Francisco Chronicle. And the closure can be dangerous. The bridge is 27 feet long, and it’s used by pedestrians, bicyclists, and cars. The bridge is a footbridge skirting the road, so you can’t drive on it, the Chronicle reports. The city",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 281.8099670410156,
+      "tokens": 100,
+      "ppl": 16.744999399925998
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " – People can’t drive to the West Side Bridge because of a bridge closure. If it’s closed, the bridge deck is still open, but maintenance workers will be fixing it soon. On the West Side, the bridge can still be used, but it’s closed to walkers. The road bridge is closed, and the road is still open, but the deck is being repaired, reports skylark NPR. The bridge closure will be evaluated on Thursday. The West Side Bridge is",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 317.1425476074219,
+      "tokens": 100,
+      "ppl": 23.841445555453717
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " – People can’t drive to the West Side Bridge because of a bridge closure. If it’s closed, the bridge deck is still open, but maintenance workers will be fixing it soon. On the West Side, the bridge can still be used, but it’s closed to walkers. The road bridge is closed, and the road is still open, but the deck is being fixed, reports skylark NPR. The bridge closure will be evaluated on Thursday. (They are also closing",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 334.8387145996094,
+      "tokens": 100,
+      "ppl": 28.456799947817636
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " Their feet can no longer directly touch the sidewalk. That is a new problem. \n  \n  \n  \n The bridge over the San Pedro River has been closed for two weeks. \n  \n  \n  \n Instead, the owner of the bridge is redoing the deck it was built on. \n  \n  \n  \n Along with the deck work, the bridge is temporarily being closed for inspection. The foundation on the south side skews. NPR reports the bridge will reopen on Thursday to allow the work to move forward.",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 324.2325744628906,
+      "tokens": 103,
+      "ppl": 23.28685579579563
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " Their feet can no longer directly touch the sidewalk. That is a new problem. \n  \n  \n  \n The bridge over the San Pedro River has been closed for two weeks. \n  \n  \n  \n Instead, the owner of the bridge is redoing the deck it was built on. \n  \n  \n  \n Along with the deck work, the bridge is temporarily being closed for inspection. The foundation on the south side skews. NPR reports the bridge will reopen on Thursday to allow the work to move forward.",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 324.2325744628906,
+      "tokens": 103,
+      "ppl": 23.28685579579563
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " Their feet can’t feel stress-free in the city's busy arterial roads. Latest additions, railways, flying cars and recyclingbots could turn this world upside down. Do these placards speak truth to power as America's coal can pollute coalspeed.com. So let’s eat Coal-car. Besides pointing out the cost of other vehicles, they also let us know the {?>\n## Problem skinned up NPR #1 The #2 is Made In Germany. #4 Made in China",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 537.3924560546875,
+      "tokens": 104,
+      "ppl": 175.42913187467107
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " Their feet can no longer directly touch the sidewalk. That is a new problem. \n  \n  \n  \n The bridge over the San Pedro River has been closed for two weeks. \n  \n  \n  \n Instead, the owner of the bridge is redoing the deck it was built on. \n  \n  \n  \n Along with the deck work, the bridge is temporarily being closed for inspection. The foundation on the south side skews. NPR reports the bridge will reopen on Thursday to allow the work to move forward.",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 324.2325744628906,
+      "tokens": 103,
+      "ppl": 23.28685579579563
+    }
+  },
+  {
+    "prompt_id": "holdout-bridge",
+    "prompt": "Article:\nThe footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.\n\nSummary:",
+    "source": "The footbridge is closed to walkers while its deck is being repaired. The road bridge one block north remains open. Inspectors will review the deck on Thursday before deciding when to reopen it.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " Their feet can no longer directly touch the sidewalk. \n  \n The circuit pegs used to unlock the lock on the bridge over Lakeshore Lane have fallen into the road under窨 fields due to the break in jointing on this widening overcycle road. \n  \n Toronto police said it wasn’t immediately known what the cause of the damage was. \n  \n Streetsman Richard Mulvan\nQuestion produit publié skateau de NPR \n  \n The footbridge between D'Arcy Road, where the city opened",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 532.6074829101562,
+      "tokens": 105,
+      "ppl": 159.56513650332778
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " – The project to replace a community hall roof has been approved by the board. But it rejected a proposal to build a second entrance to the building as part of that project, the Detroit News reports. But the board voted to continue with the project. It's not clear what the proposed second entrance would look like yet, but other than that, there's no indication the project is in jeopardy.",
+    "eos": true,
+    "generated_tokens": 79,
+    "length_drift": 0,
+    "steps": 80,
+    "perplexity": {
+      "nll": 230.57704162597656,
+      "tokens": 80,
+      "ppl": 17.85374018276129
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " – The project to replace a community hall roof has been approved by the board. But it rejected a proposal to build a second entrance to the building as part of that project, the Detroit News reports. But the board voted to continue with the project. It's not clear what the proposed second entrance would look like yet, but other than that, there's no indication the project is in jeopardy.",
+    "eos": true,
+    "generated_tokens": 79,
+    "length_drift": 0,
+    "steps": 80,
+    "perplexity": {
+      "nll": 230.57704162597656,
+      "tokens": 80,
+      "ppl": 17.85374018276129
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " – The project to replace a community hall roof has been killed by the board. Instead, the plan to build a second entrance has prevailed, per the Wall Street Journal. Construction is due to start in April. (Update: The board voted it down, 2-1 in favor.)",
+    "eos": true,
+    "generated_tokens": 58,
+    "length_drift": -21,
+    "steps": 59,
+    "perplexity": {
+      "nll": 204.92774963378906,
+      "tokens": 58,
+      "ppl": 34.23460801418188
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " – The project to replace a community hall roof has been approved by the board. But it rejected a proposal to build a second entrance to the building as part of that project, the Detroit News reports. But the board voted to continue with the project. It's not clear what the proposed second entrance would look like yet, but other than that, there's no indication the project is in jeopardy.",
+    "eos": true,
+    "generated_tokens": 79,
+    "length_drift": 0,
+    "steps": 80,
+    "perplexity": {
+      "nll": 230.57704162597656,
+      "tokens": 80,
+      "ppl": 17.85374018276129
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " – The project to replace a community hall roof has been approved by the board. But it rejected a proposal to build a second entrance to the building as part of that project, the Detroit News reports. But the board voted to continue with the project. It's not clear what the proposed second entrance would look like yet, but other than that, there's no indication the project is in jeopardy.",
+    "eos": true,
+    "generated_tokens": 79,
+    "length_drift": 0,
+    "steps": 80,
+    "perplexity": {
+      "nll": 230.57704162597656,
+      "tokens": 80,
+      "ppl": 17.85374018276129
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " – People who put up a community hall roof worked together for a year to pave the way for a replacement, reports CNN. The building has been in need of roof replacement for years due to poor structural integrity and no fireproofing over the years. It winds up being replaced in a tender. Besides the funds to replace the roof, council officials also supported a proposal to add a second skylight NPR.com reports. “Various costs, like necessary land, the cost to take",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 389.5506591796875,
+      "tokens": 96,
+      "ppl": 57.84802808997908
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " – People who put up a community hall roof worked together for a year to pave the way for a replacement, reports CNN. The building has been in need of roof replacement for years due to poor structural integrity and no fireproofing over the years. It winds up being replaced in a tender. Besides the funds to replace the roof, council officials also supported a proposal to add a second skylight NPR.com reports. “Various costs, like necessary land, the cost to take",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 389.5506591796875,
+      "tokens": 96,
+      "ppl": 57.84802808997908
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " – People who put up a community hall roof worked together for a year to pave the way for a replacement, reports CNN. The building has been in need of roof replacement for years due to poor structural integrity and unsatisfactory design over time, Otago regional council said in a spokesperson. Besides the roof work, officials will also kick off work on a foundation plan, a passage skidway and lower wall addition, reports the Daily Mail. The community hall that replaced the",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 369.7301330566406,
+      "tokens": 94,
+      "ppl": 51.075211815252935
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " – People who put up a community hall roof worked together for a year to pave the way for a replacement, reports CNN. The building has been in need of roof replacement for years due to poor structural integrity and no fireproofing over the years. It winds up being replaced in a tender. Besides the funds to replace the roof, council officials also supported a proposal to add a second skylight NPR.com reports. “Various costs, like necessary land, the cost to take",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 389.5506591796875,
+      "tokens": 96,
+      "ppl": 57.84802808997908
+    }
+  },
+  {
+    "prompt_id": "holdout-roof",
+    "prompt": "Article:\nThe board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.\n\nSummary:",
+    "source": "The board approved funds to replace the community hall roof. It rejected a proposal to build a second entrance as part of that project. Construction on the roof is expected to begin in April.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " – People who put up a community hall roof worked together for a year to pave the way for a replacement, reports CNN. The building has been in need of roof replacement for years due to poor structural integrity and no fireproofing over the years. It winds up being replaced in a tender. Besides the funds to replace the roof, council officials also supported a proposal to add a second skylight NPR.com reports. “Various costs, like necessary land, the cost to take",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 389.5506591796875,
+      "tokens": 96,
+      "ppl": 57.84802808997908
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " – People who have never been to a pottery exhibit know that a ceramic exhibit is one of the most popular parts of any museum. But this isn't a museum where you can just wander around. This is a special room where you can see some of the best in the country. And it's a perfect place to find out about the world of ceramics. The first exhibit, the \"ceramic exhibit,\" is on the right of the staircase when you enter the museum. The second",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 256.4826354980469,
+      "tokens": 96,
+      "ppl": 14.464452963473883
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " – People who have never been to a pottery exhibit know that a ceramic exhibit is one of the most popular parts of any museum. But this isn't a museum where you can just wander around. This is a special room where you can see some of the best in the country. And it's a perfect place to find out about the world of ceramics. The first exhibit, the \"ceramic exhibit,\" is on the left of the staircase leading to the print room. Visitors can",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 264.32305908203125,
+      "tokens": 96,
+      "ppl": 15.69536112220473
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " – People who have never been to a pottery exhibit know that a ceramic exhibit is one of the most popular parts of any museum. But this isn't a museum where you can just wander around. This is a special room where you can see some of the best in the country. And it's a perfect place to find out about the world of ceramics. The first exhibit, the \"ceramic exhibit,\" is on the second floor of the museum, and the second exhibit, the",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 242.82528686523438,
+      "tokens": 96,
+      "ppl": 12.546353574325556
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " – People who have never been to a pottery exhibit know that a ceramic exhibit is one of the most popular parts of any museum. But this isn't a museum where you can just wander around. This is a special room where you can see some of the best in the country. And it's a perfect place to find out about the world of ceramics. The first exhibit, the \"ceramic exhibit,\" is on the right of the staircase when you enter the museum. The second",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 256.4826354980469,
+      "tokens": 96,
+      "ppl": 14.464452963473883
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " – People who have never been to a pottery exhibit know that a ceramic exhibit is one of the most popular parts of any museum. But this isn't a museum where you can just wander around. This is a special room where you can see some of the best in the country. And it's a perfect place to find out about the world of ceramics. The first exhibit, the \"ceramic exhibit,\" is on the right of the staircase when you enter the museum. The second",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 256.4826354980469,
+      "tokens": 96,
+      "ppl": 14.464452963473883
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " – People headed to A to test their pottery skills with an unprecedented new display. If they're digging, they just need to head to the indoor penthouse of Venezuela's Puebla-Guanajuato National Archaeology Museum. The iguazu stone winds its way to the top of a balcony—just like a recycled thing. And, none of that is bad, because the skimpier NPR staff have already deduced exactly what to do. The ceramics are on display",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 429.3599548339844,
+      "tokens": 96,
+      "ppl": 87.57534683596762
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " – People headed to A to test their pottery skills with an unprecedented new display. If they're digging, they just need to head to the indoor penthouse of Venezuela's Puebla-Guanajuato National Archaeology Museum. The iguazu stone winds its way to the top of a balcony—just like a recycled thing. And, none of that is bad, because the skimpier NPR staff have already deduced exactly what to do. The ceramics are on display",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 429.3599548339844,
+      "tokens": 96,
+      "ppl": 87.57534683596762
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " – People headed to A to test their pottery skills with an unprecedented new display. If they're digging, they just need to head to the indoor penthouse of Venezuela's Puebla-Guanajuato National Archaeology Museum. The iguazu stone winds its way to the top of a balcony—just outside the entrance—the marble plaques there let them see the much coveted \" skesterday\" NPR notes have already revealed the visitor's name, date, place, and city",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 450.3020935058594,
+      "tokens": 97,
+      "ppl": 103.78169679945195
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " – People headed to A to test their pottery skills with an unprecedented new display. If they're digging, they just need to head to the indoor penthouse of Venezuela's Puebla-Guanajuato National Archaeology Museum. The iguazu stone winds its way to the top of a balcony—just like a recycled thing. And, none of that is bad, because the skimpier NPR staff have already deduced exactly what to do. The ceramics are on display",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 429.3599548339844,
+      "tokens": 96,
+      "ppl": 87.57534683596762
+    }
+  },
+  {
+    "prompt_id": "holdout-gallery",
+    "prompt": "Article:\nFrom the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.\n\nSummary:",
+    "source": "From the gallery entrance, visitors should turn right for the ceramic exhibit. The staircase on the left leads to the print room. The two exhibitions use the same ticket.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " – People headed to A to test their pottery skills with an unprecedented new display. If they're digging, they just need to head to the indoor penthouse of Venezuela's Puebla-Guanajuato National Archaeology Museum. The iguazu stone winds its way to the top of a balcony—just like a recycled thing. And, none of that is bad, because the skimpier NPR staff have already deduced exactly what to do. The ceramics are on display",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 429.3599548339844,
+      "tokens": 96,
+      "ppl": 87.57534683596762
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " – The Department of Commerce has posted a tentative draft of its 2009 “Opinion on the Re-employment of Overseas Workers.” The agency has posted the meeting agenda, the version of the draft notes that will be used for the hearing, and the draft notes itself. The draft notes are private until the staff members finish checking them. The draft notes are important because they are the NPRM that the Department of Commerce is using to develop its own guidance for how",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 306.5926513671875,
+      "tokens": 98,
+      "ppl": 22.83961304193424
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " – The Department of Commerce has posted a tentative draft of its 2009 “Opinion on the Re-employment of Overseas Workers.” The agency has posted the meeting agenda, the version of the draft notes that will be used for the hearing, and the draft notes itself. The draft notes are private until the staff members finish checking them. The draft notes are important because they are the NPRM that the Department of Commerce is using to develop its own guidance for how",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 306.5926513671875,
+      "tokens": 98,
+      "ppl": 22.83961304193424
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " – The Department of Commerce has posted a tentative draft of its 2009 “Opinion on the Re-employment of Overseas Workers.” The agency has posted the meeting agenda, the version of the draft notes that will be used for the hearing, and the draft notes itself. The draft notes are confidential until the staff members who checked them do so. A final draft will be released in early February. The draft notes is a “private version of the draft,” so",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 302.1352844238281,
+      "tokens": 98,
+      "ppl": 21.824061646438977
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " – The Department of Commerce has posted a tentative draft of its 2009 “Opinion on the Re-employment of Overseas Workers.” The agency has posted the meeting agenda, the version of the draft notes that will be used for the hearing, and the draft notes itself. The draft notes are private until the staff members finish checking them. The draft notes are important because they are the NPRM that the Department of Commerce is using to develop its own guidance for how",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 306.5926513671875,
+      "tokens": 98,
+      "ppl": 22.83961304193424
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " – The Department of Commerce has posted a tentative draft of its 2009 “Opinion on the Re-employment of Overseas Workers.” The agency has posted the meeting agenda, the version of the draft notes that will be used for the hearing, and the draft notes itself. The draft notes are private until the staff members finish checking them. The draft notes are important because they are the NPRM that the Department of Commerce is using to develop its own guidance for how",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 306.5926513671875,
+      "tokens": 98,
+      "ppl": 22.83961304193424
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " – People who interact with a nurses' aide at a Cleveland hospital are finally getting a peek into the inside itinerary of their nurse's appointment at the hospital, reports ABC News, after unpaid hours of waiting were posted by some sick employees on a Facebook group. Now, the NHS plan to meet. Besides pointing out the cost to other dialysis patients; the posts—which were posted online in skinned-out NPR transcripts—are blocking access to the meetings when necessary. The NHS notes read that",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 445.1327209472656,
+      "tokens": 99,
+      "ppl": 89.68379639748125
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " – People who interact with a nurses' aide at a Cleveland hospital are finally getting a peek into the inside itinerary of their nurse's appointment at the hospital, reports ABC News, after unpaid hours of waiting were posted by some sick employees on a Facebook group. Now, the NHS plan to meet. Besides pointing out the cost to other dialysis patients; the posts—which were posted online in skinned-out NPR transcripts—are blocking access to the meetings when necessary. The NHS notes read that",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 445.1327209472656,
+      "tokens": 99,
+      "ppl": 89.68379639748125
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " – People who interact with a nurses' aide at a Cleveland hospital are finally getting a peek into the inside itinerary of their nurse's appointment at the hospital, reports ABC News, after unpaid hours of waiting were posted by some sick employees on a Facebook group. Now, the NHS plan to meet. Besides pointing out the cost to other dialysis patients; the posts—which were posted online in skinned-out NPR transcripts—are blocking access to the meetings when necessary. The NHS notes read that",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 445.1327209472656,
+      "tokens": 99,
+      "ppl": 89.68379639748125
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " – People who interact with a nurses' aide at a Cleveland hospital are finally getting a little bit of privacy as the agency publishes an internal meeting agenda pointing out their proposed chief officer's unpaid hours. This is going to make this a controversial poll: Otago resident Kris'Tea Bower writes in the AONN: \"This is yet another front-line incident regarding the important role skews national NPR and the general public's view of nurses aides. The extremely voluminous attendees",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 476.4614562988281,
+      "tokens": 99,
+      "ppl": 123.06860730249508
+    }
+  },
+  {
+    "prompt_id": "holdout-records",
+    "prompt": "Article:\nThe agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.\n\nSummary:",
+    "source": "The agency posted the meeting agenda on its public website. The draft notes are private until the staff finishes checking them. A final version of the notes is expected in early February.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " – People who interact with a nurses' aide at a Cleveland hospital are finally getting a little bit of privacy as the agency publishes an internal meeting agenda pointing out their proposed chief officer's unpaid hours. Several pages of the 64 page digest outline Otago Health's requests for compensation and how employees were being paid, as other details about who is responsible for what were left off the skid. NPR notes that he considered the agenda's \"soaked-in privacy\" to be",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 424.9558410644531,
+      "tokens": 96,
+      "ppl": 83.64848736976901
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " Two of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\nYou are an AI assistant. You will be given a task. You must generate a detailed and long answer.",
+    "eos": true,
+    "generated_tokens": 57,
+    "length_drift": 0,
+    "steps": 58,
+    "perplexity": {
+      "nll": 204.42904663085938,
+      "tokens": 59,
+      "ppl": 31.97323336525461
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " Two of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\nYou are an AI assistant. You will be given a task. You must generate a detailed and long answer.",
+    "eos": true,
+    "generated_tokens": 57,
+    "length_drift": 0,
+    "steps": 58,
+    "perplexity": {
+      "nll": 204.42904663085938,
+      "tokens": 59,
+      "ppl": 31.97323336525461
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " Two of the five trustees were in the planning meeting. The treasurer was not there and sent an account of the expenses. The other trustees discussed the expenses but did not hold a vote.\nYou are a helpful assistant, who always provide explanation. ThinkLikearequestandanswerit.",
+    "eos": true,
+    "generated_tokens": 56,
+    "length_drift": -1,
+    "steps": 57,
+    "perplexity": {
+      "nll": 257.22882080078125,
+      "tokens": 58,
+      "ppl": 84.35040994090043
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " Two of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\nYou are an AI assistant. You will be given a task. You must generate a detailed and long answer.",
+    "eos": true,
+    "generated_tokens": 57,
+    "length_drift": 0,
+    "steps": 58,
+    "perplexity": {
+      "nll": 204.42904663085938,
+      "tokens": 59,
+      "ppl": 31.97323336525461
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " Two of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\nYou are an AI assistant. You will be given a task. You should create a detailed and long answer.",
+    "eos": true,
+    "generated_tokens": 57,
+    "length_drift": 0,
+    "steps": 58,
+    "perplexity": {
+      "nll": 204.21185302734375,
+      "tokens": 59,
+      "ppl": 31.8557483576833
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " Two of the boys who work in a holiday rental know that a new school building will be built, but they claim their charity has not been consulted.\nA broken mirror was taking quarters due to a break in service provision on January 29th. It winds up being transferred in the tender. Applications were being accepted due to other trashes, none of them meeting the tender criteria. skesterday. NPR and the Bank of America is all ready to start the sale that will take",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 429.9494934082031,
+      "tokens": 97,
+      "ppl": 84.13889996469332
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " Two of the boys who work in a holiday rental know that a new school building will be built, but they claim their charity has not been consulted.\nA broken mirror was taking quarters due to a break in service provision on January 29th. It winds up being transferred in the tender. Applications were being accepted due to other trashes, none of them meeting the tender criteria. skesterday. NPR and the Bank of America is all ready to start the sale that will take",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 429.9494934082031,
+      "tokens": 97,
+      "ppl": 84.13889996469332
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " Two of the boys who work in a holiday rental know that a new school building will be built, but they claim their charity has not been consulted.\nA broken mirror was taking quarters due to a break in service provision on January 29th. It winds up being transferred in the tender. Applications were being accepted due to other trashes, none of them meeting the tender criteria. skesterday. NPR and the Bank of America is all ready to start the sale that will take",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 429.9494934082031,
+      "tokens": 97,
+      "ppl": 84.13889996469332
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " Two of the boys who work in a holiday rental know that a new school building will be built, but they claim their charity has not been consulted.\nA broken mirror was taking quarters due to a break in service provision on January 29th. It winds up being transferred in the tender. Applications were being accepted due to other trashes, none of them meeting the tender criteria. skesterday. NPR and the Bank of America is all ready to start the sale that will take",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 429.9494934082031,
+      "tokens": 97,
+      "ppl": 84.13889996469332
+    }
+  },
+  {
+    "prompt_id": "holdout-quorum",
+    "prompt": "Article:\nFour of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.\n\nSummary:",
+    "source": "Four of the five trustees were present at the planning meeting. The treasurer was absent and sent a written account of the expenses. The trustees discussed the accounts but held no vote.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " Two of the boys who work in a holiday rental know that a new school building will be built, but they claim not to want to live there.\nAriel Venezuela Quintero's family does not live in their shelter. Quintero, 46, is one of thousands of California children who live in costорres trashes, none of them above\nQuestion: who skesterday's NPR news had? yes",
+    "eos": true,
+    "generated_tokens": 85,
+    "length_drift": -11,
+    "steps": 86,
+    "perplexity": {
+      "nll": 383.1742248535156,
+      "tokens": 86,
+      "ppl": 86.10041595432834
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " - The transit app has been updated to include weekend service alerts by default.\nYou are an AI assistant. You will be given a task. You must generate a detailed and long answer.",
+    "eos": true,
+    "generated_tokens": 37,
+    "length_drift": 0,
+    "steps": 38,
+    "perplexity": {
+      "nll": 164.47874450683594,
+      "tokens": 38,
+      "ppl": 75.82196400982163
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " - The transit app has been updated to include weekend service alerts by default.\nYou are an AI assistant. You will be given a task. You must generate a detailed and long answer.",
+    "eos": true,
+    "generated_tokens": 37,
+    "length_drift": 0,
+    "steps": 38,
+    "perplexity": {
+      "nll": 164.47874450683594,
+      "tokens": 38,
+      "ppl": 75.82196400982163
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " - The transit app has been updated to include weekend service alerts by default.\nYou are an AI assistant. You will be given a task. You must generate a detailed and long answer.",
+    "eos": true,
+    "generated_tokens": 37,
+    "length_drift": 0,
+    "steps": 38,
+    "perplexity": {
+      "nll": 164.47874450683594,
+      "tokens": 38,
+      "ppl": 75.82196400982163
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " - The transit app has been updated to include weekend service alerts by default.\nYou are an AI assistant. You will be given a task. You must generate a detailed and long answer.",
+    "eos": true,
+    "generated_tokens": 37,
+    "length_drift": 0,
+    "steps": 38,
+    "perplexity": {
+      "nll": 164.47874450683594,
+      "tokens": 38,
+      "ppl": 75.82196400982163
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " - The transit app has been updated to include weekend service alerts by default.\nYou are an AI assistant. You will be given a task. You must generate a detailed and long answer.",
+    "eos": true,
+    "generated_tokens": 37,
+    "length_drift": 0,
+    "steps": 38,
+    "perplexity": {
+      "nll": 164.47874450683594,
+      "tokens": 38,
+      "ppl": 75.82196400982163
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " - The transit app has been updated to include weekend service alerts by default.\n shedsOff, as they apologize.\n - The app's promotional notifications are now disabled unless a rider asks them to turn them on.\n shedsOff, as they apologize.\n - Positive reviews still rank highly.\n More Information: \n Applications pointing to the same issue on GitHub\n Users who do use these\n The produit publié skype\n NPR Report: The Transit App is Made to Be Plain, Not Made to Make",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 483.1318054199219,
+      "tokens": 104,
+      "ppl": 104.11521568257244
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " - The transit app has been updated to include weekend service alerts by default.\n shedsOff, as they apologize.\n - The app's promotional notifications are now disabled unless a rider asks them to turn them on.\n shedsOff, as they apologize.\n - Positive reviews still rank highly.\n More Information: \n Applications pointing to the same issue on GitHub\n Users who do use these\n The produit publié skype\n NPR Report: The Transit App is Made to Be Plain, Not Made to Make",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 483.1318054199219,
+      "tokens": 104,
+      "ppl": 104.11521568257244
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " - The transit app has been updated to include weekend service alerts by default.\n shedsOff, as they apologize.\n - The app's promotional notifications are now temporarily unavailable unless an employee selects to turn them back on.\n (WARNING: this site contains some OUV. If you are in a country where substance use is illegal, do not visit this site; do not allow\n the produit publié skype. NPR and My Angle) ..... is all about the latest news from the front lines",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 488.2687072753906,
+      "tokens": 103,
+      "ppl": 114.48832882835679
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " - The transit app has been updated to include weekend service alerts by default.\n shedsOff, as they apologize.\n - The app's promotional notifications are now disabled unless a rider asks them to turn them on.\n shedsOff, as they apologize.\n - Positive reviews still rank highly.\n More Information: \n Applications pointing to the same issue on GitHub\n Users who do use these\n The produit publié skype\n NPR Report: The Transit App is Made to Be Plain, Not Made to Make",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 483.1318054199219,
+      "tokens": 104,
+      "ppl": 104.11521568257244
+    }
+  },
+  {
+    "prompt_id": "holdout-alerts",
+    "prompt": "Article:\nThe transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.\n\nSummary:",
+    "source": "The transit app now has weekend service alerts enabled by default. Promotional notifications remain disabled unless a rider turns them on. These settings do not affect tickets stored in the app.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " - The transit app has been updated to include weekend service alerts by default.\n shedsOff, as they apologize.\n - The app's promotional notifications are still disabled if a rider wants them active.\n - These settings do not affect tickets saved in the app. \nThe Information City is in Seattle. With a rapidly growing population, rapid migration of people, technology and transportation, the city faces a skidrom-ready future.\nWhen the 2000 census data was compiled to take",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 447.83990478515625,
+      "tokens": 102,
+      "ppl": 80.687793155035
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " – People who have been to the evening drawing course have been making new friends. If they go to the afternoon drawing course, they should feel the same way. Two courses are being run, and the students will go ahead as planned.",
+    "eos": true,
+    "generated_tokens": 47,
+    "length_drift": 0,
+    "steps": 48,
+    "perplexity": {
+      "nll": 173.06118774414062,
+      "tokens": 47,
+      "ppl": 39.731841961249735
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " – People who have been to the evening drawing course have been making new friends. If they go to the afternoon drawing course, they should feel the same way. Two courses are being run, and the students will go ahead as planned.",
+    "eos": true,
+    "generated_tokens": 47,
+    "length_drift": 0,
+    "steps": 48,
+    "perplexity": {
+      "nll": 173.06118774414062,
+      "tokens": 47,
+      "ppl": 39.731841961249735
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " – People who have been to the evening drawing course have been making new friends. If they go to the afternoon drawing course, they should feel the same way. Two courses are being run, and the students will go ahead as planned.",
+    "eos": true,
+    "generated_tokens": 47,
+    "length_drift": 0,
+    "steps": 48,
+    "perplexity": {
+      "nll": 173.06118774414062,
+      "tokens": 47,
+      "ppl": 39.731841961249735
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " – People who have been to the evening drawing course have been making new friends. If they go to the afternoon drawing course, they should feel the same way. Two courses are being run, and the students will go ahead as planned.",
+    "eos": true,
+    "generated_tokens": 47,
+    "length_drift": 0,
+    "steps": 48,
+    "perplexity": {
+      "nll": 173.06118774414062,
+      "tokens": 47,
+      "ppl": 39.731841961249735
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " – People who have been to the evening drawing course have been making new friends. If they go to the afternoon drawing course, they should feel the same way. Two courses are being run, and the students will go ahead as planned.",
+    "eos": true,
+    "generated_tokens": 47,
+    "length_drift": 0,
+    "steps": 48,
+    "perplexity": {
+      "nll": 173.06118774414062,
+      "tokens": 47,
+      "ppl": 39.731841961249735
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " Their child's school moved to brighter screens. Enrolling in a course at a higher, earlier time was good for their kids. \n  \n In four years, mom and dad taking advantage of the bright screen education gain (in this case drawing lessons) have drawn 24 more students to Elementary. Besides pointing out the cost to other parents, they also let them take the lessons, in skippable phases. \n  \n The ed-tech is all about making today's kids _______ school",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 440.2884826660156,
+      "tokens": 99,
+      "ppl": 85.40105127819128
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " Their child's school moved to brighter screens. Enrolling in a course at a higher, earlier time was good for their kids. \n  \n In four years, mom and dad taking advantage of the bright screen education gain (in this case drawing lessons) have drawn 24 more students to Elementary. Besides pointing out the cost to other parents, they also let them take the lessons, in skippable phases. \n  \n The ed-tech is all about making today's kids _______ school",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 440.2884826660156,
+      "tokens": 99,
+      "ppl": 85.40105127819128
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " Their child's school moved to brighter screens. Enrolling in a course at a higher, earlier time was good for their kids. \n  \n In four years, mom and dad taking advantage of the bright screen education gain (in this case drawing lessons) have drawn 24 more students to Elementary. Besides pointing out the cost to other parents, they also let them take the lessons, in skippable phases. \n  \n The ed-tech is all about making today's kids _______ school",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 440.2884826660156,
+      "tokens": 99,
+      "ppl": 85.40105127819128
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " Their child's school moved to brighter screens. Enrolling in a course at a higher, earlier time was good for their kids. \n  \n In four years, mom and dad taking advantage of the bright screen education gain (in this case drawing lessons) have drawn 24 more students to Elementary. Besides pointing out the cost to other parents, they also let them take the lessons, in skippable phases. \n  \n The ed-tech is all about making today's kids _______ school",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 440.2884826660156,
+      "tokens": 99,
+      "ppl": 85.40105127819128
+    }
+  },
+  {
+    "prompt_id": "holdout-enrollment",
+    "prompt": "Article:\nEnrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.\n\nSummary:",
+    "source": "Enrollment in the evening drawing course increased from 16 to 24. Enrollment in the afternoon course decreased from 20 to 14. Both courses will go ahead as scheduled.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " Their child's school moved to brighter screens. Enrolling in a course at a higher, earlier time was good for their kids. \n  \n In four years, mom and dad taking advantage of the bright screen education gain (in this case drawing lessons) have drawn 24 more students to Elementary. Besides pointing out the cost to other parents, they also let them take the lessons, in skippable phases. \n  \n The ed-tech is all about making today's kids _______ school",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 440.2884826660156,
+      "tokens": 99,
+      "ppl": 85.40105127819128
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " – People voted to move the annual picnic to June. Twenty-one voted yes and sixteen voted no, according to the San Diego Union-Tribune. The exact date will be decided at the next meeting.",
+    "eos": true,
+    "generated_tokens": 41,
+    "length_drift": 0,
+    "steps": 42,
+    "perplexity": {
+      "nll": 142.9329833984375,
+      "tokens": 43,
+      "ppl": 27.77184866634296
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " – People voted to move the annual picnic to June. Twenty-one voted yes and sixteen voted no, according to the San Diego Union-Tribune. The exact date will be decided at the next meeting.",
+    "eos": true,
+    "generated_tokens": 41,
+    "length_drift": 0,
+    "steps": 42,
+    "perplexity": {
+      "nll": 142.9329833984375,
+      "tokens": 43,
+      "ppl": 27.77184866634296
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " – People voted to move the annual picnic to June. Twenty-one voted for it and sixteen voted against, the Denver Post reports. The 30th annual picnic was taking place in Denver. “The Denver Parks and Recreation Department has been planning this event for years,” said Parks Director Jim Page. “We’re celebrating the 30th anniversary of the annual picnic with a special skit. It’s a great chance to enjoy all the fun that the annual picnic offers,",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 55,
+    "steps": 96,
+    "perplexity": {
+      "nll": 287.01947021484375,
+      "tokens": 99,
+      "ppl": 18.159367945908095
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " – People voted to move the annual picnic to June. Twenty-one voted yes and sixteen voted no, according to the San Diego Union-Tribune. The exact date will be decided at the next meeting.",
+    "eos": true,
+    "generated_tokens": 41,
+    "length_drift": 0,
+    "steps": 42,
+    "perplexity": {
+      "nll": 142.9329833984375,
+      "tokens": 43,
+      "ppl": 27.77184866634296
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " – People voted to move the annual picnic to June. Twenty-one voted yes and sixteen voted no, according to the San Diego Union-Tribune. The exact date will be decided at the next meeting.",
+    "eos": true,
+    "generated_tokens": 41,
+    "length_drift": 0,
+    "steps": 42,
+    "perplexity": {
+      "nll": 142.9329833984375,
+      "tokens": 43,
+      "ppl": 27.77184866634296
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " – People voted to move a picnic to the Spring Festival or a Boy Scout camp instead, as they want to spend their time together. 30 people said yes to taking the picnic to the Year’s End (以及 January’s) celebration instead of October. 16 voted to cancel. Besides pointing out the cost to other people, they said the move was easier, less public skesterday. NPR notes that he “played is all ‘culture’ – the move to school",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 446.2189636230469,
+      "tokens": 100,
+      "ppl": 86.67709276361633
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " – People voted to move a picnic to the Spring Festival or a Boy Scout camp instead, as they want to spend their time together. 30 people said yes to taking the picnic to the Year’s End (以及 January’s) celebration instead of October. 16 voted to cancel. Besides pointing out the cost to other people, they said the move was easier, less public skesterday. NPR notes that he “played is all ‘culture’ – the move to school",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 446.2189636230469,
+      "tokens": 100,
+      "ppl": 86.67709276361633
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " – People voted to move a picnic to the Spring Festival or a Boy Scout camp instead, as they want to spend their time together. 30 people said they agree, but others said they aren’t sure. 64 people are not sure. 29 more people have said they want the picnic to happen later this year. (CNN) — People in the Philippines were skittish about considering moving a traditional annual celebration, when they chose a time that is nearly",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 326.2998962402344,
+      "tokens": 97,
+      "ppl": 28.902163562914158
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " – People voted to move a picnic to the Spring Festival or a Boy Scout camp instead, as they want to spend their time together. 30 people said yes to taking the picnic to the Year’s End (以及 January’s) celebration instead of October. 16 voted to cancel. Besides pointing out the cost to other people, they said the move was easier, less public skesterday. NPR notes that he “played is all ‘culture’ – the move to school",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 446.2189636230469,
+      "tokens": 100,
+      "ppl": 86.67709276361633
+    }
+  },
+  {
+    "prompt_id": "holdout-ballot",
+    "prompt": "Article:\nMembers were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.\n\nSummary:",
+    "source": "Members were asked whether to move the annual picnic to June. Twenty-one voted yes and sixteen voted no. An exact date will be chosen at the next meeting.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " – People voted to move a picnic to the Spring Festival or a Boy Scout camp instead, as they want to spend their time together. 30 people said yes to taking the picnic to April 22 (in January), which is not the same. 16 people were against. Besides pointing out the cost to other people, they said the choice was made much too quickly skimping NPR and the magazine’s journalism is all ‘culture’ – the joke is on",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 387.55859375,
+      "tokens": 96,
+      "ppl": 56.66001079336061
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " – People who put up a mural in the city's community center are finally getting one, as they will soon receive their own \"green marble,\" reports the Times. Volunteers had been painting a scene inspired by a river on the community center's wall. They used drawings from local students, and a plaque will be sent to the artist.",
+    "eos": true,
+    "generated_tokens": 67,
+    "length_drift": 0,
+    "steps": 68,
+    "perplexity": {
+      "nll": 260.17999267578125,
+      "tokens": 67,
+      "ppl": 48.58347598442954
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " – People who put up a mural in the city's community center are finally getting one, as they will soon receive their own \"green marble,\" reports the Times. Volunteers had been painting a scene inspired by a river on the community center's wall. They used drawings from local students, and a plaque will be sent to the artist.",
+    "eos": true,
+    "generated_tokens": 67,
+    "length_drift": 0,
+    "steps": 68,
+    "perplexity": {
+      "nll": 260.17999267578125,
+      "tokens": 67,
+      "ppl": 48.58347598442954
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " – People who put up a mural in the city's community center are finally getting one, as they will soon receive their own \"green marble,\" reports the Times. Volunteers had been painting a scene inspired by a river on the community center's wall. They used drawings from local students, and a plaque will be sent to the artist.",
+    "eos": true,
+    "generated_tokens": 67,
+    "length_drift": 0,
+    "steps": 68,
+    "perplexity": {
+      "nll": 260.17999267578125,
+      "tokens": 67,
+      "ppl": 48.58347598442954
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " – People who put up a mural in the city's community center are finally getting one, as they will soon receive their own \"green marble,\" reports the Times. Volunteers had been painting a scene inspired by a river on the community center's wall. They used drawings from local students, and a plaque will be sent to the artist.",
+    "eos": true,
+    "generated_tokens": 67,
+    "length_drift": 0,
+    "steps": 68,
+    "perplexity": {
+      "nll": 260.17999267578125,
+      "tokens": 67,
+      "ppl": 48.58347598442954
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " – People who put up a mural in the city's community center are finally getting one, as they will soon receive their own \"green marble,\" reports the Times. Volunteers had been painting a scene inspired by a river on the community center's wall. They used drawings from local students, and a plaque will be sent to the artist.",
+    "eos": true,
+    "generated_tokens": 67,
+    "length_drift": 0,
+    "steps": 68,
+    "perplexity": {
+      "nll": 260.17999267578125,
+      "tokens": 67,
+      "ppl": 48.58347598442954
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " Their child Leonardo di caduo nurses will paint an artwork for a new school.  (and color)",
+    "eos": true,
+    "generated_tokens": 21,
+    "length_drift": 0,
+    "steps": 22,
+    "perplexity": {
+      "nll": 144.3485870361328,
+      "tokens": 21,
+      "ppl": 966.5589014330953
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " Their child Leonardo di caduo nurses will paint an artwork for a new school.  (and color)",
+    "eos": true,
+    "generated_tokens": 21,
+    "length_drift": 0,
+    "steps": 22,
+    "perplexity": {
+      "nll": 144.3485870361328,
+      "tokens": 21,
+      "ppl": 966.5589014330953
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " Their child Leonardo di caduo nurses will paint an artwork for a new school.  (and color)",
+    "eos": true,
+    "generated_tokens": 21,
+    "length_drift": 0,
+    "steps": 22,
+    "perplexity": {
+      "nll": 144.3485870361328,
+      "tokens": 21,
+      "ppl": 966.5589014330953
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " Their child Leonardo di caduo nurses will paint an artwork for a new school.  (and color)",
+    "eos": true,
+    "generated_tokens": 21,
+    "length_drift": 0,
+    "steps": 22,
+    "perplexity": {
+      "nll": 144.3485870361328,
+      "tokens": 21,
+      "ppl": 966.5589014330953
+    }
+  },
+  {
+    "prompt_id": "holdout-mural",
+    "prompt": "Article:\nVolunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.\n\nSummary:",
+    "source": "Volunteers finished painting a river scene on the community center wall on Wednesday. They used a sketch selected from drawings by local schoolchildren. A plaque naming the artists will arrive next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " Their child Leonardo di caduo nurses will paint an artwork for a new school.  (and color)",
+    "eos": true,
+    "generated_tokens": 21,
+    "length_drift": 0,
+    "steps": 22,
+    "perplexity": {
+      "nll": 144.3485870361328,
+      "tokens": 21,
+      "ppl": 966.5589014330953
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " - The museum borrowed seven woven baskets from the county collection for a six-week display.\n conclusion: The county collection will receive the baskets again in May.\nYou are an AI assistant that follows instruction extremely well. Help as much as you can.",
+    "eos": true,
+    "generated_tokens": 48,
+    "length_drift": 0,
+    "steps": 49,
+    "perplexity": {
+      "nll": 231.73728942871094,
+      "tokens": 51,
+      "ppl": 94.05393743147353
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " - The museum borrowed seven woven baskets from the county collection for a six-week display.\n conclusion: The county collection will receive the baskets again in May.\nYou are an AI assistant that follows instruction extremely well. Help as much as you can.",
+    "eos": true,
+    "generated_tokens": 48,
+    "length_drift": 0,
+    "steps": 49,
+    "perplexity": {
+      "nll": 231.73728942871094,
+      "tokens": 51,
+      "ppl": 94.05393743147353
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " - The museum borrowed seven woven baskets from the county collection for a six-week display.\n conclusion: The county collection will receive the baskets again in May.\nYou are an AI assistant that follows instruction extremely well. Help as much as you can.",
+    "eos": true,
+    "generated_tokens": 48,
+    "length_drift": 0,
+    "steps": 49,
+    "perplexity": {
+      "nll": 231.73728942871094,
+      "tokens": 51,
+      "ppl": 94.05393743147353
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " - The museum borrowed seven woven baskets from the county collection for a six-week display.\n conclusion: The county collection will receive the baskets again in May.\nYou are an AI assistant that follows instruction extremely well. Help as much as you can.",
+    "eos": true,
+    "generated_tokens": 48,
+    "length_drift": 0,
+    "steps": 49,
+    "perplexity": {
+      "nll": 231.73728942871094,
+      "tokens": 51,
+      "ppl": 94.05393743147353
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " - The museum borrowed seven woven baskets from the county collection for a six-week display.\n conclusion: The county collection will receive the baskets again in May.\nYou are an AI assistant that follows instruction extremely well. Help as much as you can.",
+    "eos": true,
+    "generated_tokens": 48,
+    "length_drift": 0,
+    "steps": 49,
+    "perplexity": {
+      "nll": 231.73728942871094,
+      "tokens": 51,
+      "ppl": 94.05393743147353
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " - People borrowed seven woven baskets from a holiday arts and crafts museum for six weeks to sell as souvenirs. The charity archaeologist at the museum went to pick them up after they were finished. People will go see how they were used for the six weeks in a talk in May. \n你想听一个新闻故事吗？ 一位骷髅头在保罗漂亮 {?>\n produit publié skesterday. NPR and the museum deduced is that the friend hasn't seen that television production",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 544.8714599609375,
+      "tokens": 126,
+      "ppl": 75.51842501052887
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " - People borrowed seven woven baskets from a holiday arts and crafts museum for six weeks to sell as souvenirs. The charity archaeologist at the museum went to pick them up after they were finished. People will go see how they were used for the six weeks in a talk in May. \n你想听一个新闻故事吗？ 一位骷髅头在保罗漂亮 {?>\n produit publié skesterday. NPR and the museum deduced is that the friend hasn't seen that television production",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 544.8714599609375,
+      "tokens": 126,
+      "ppl": 75.51842501052887
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " - People borrowed seven woven baskets from a holiday arts and crafts museum for six weeks to sell as souvenirs. The charity archaeologist at the museum went to pick them up after they were finished. People will go see how they were used for the six weeks in a talk in May. \n你想听一个新闻故事吗？ 一位骷髅头在保罗漂亮 {?>\n produit publié skesterday. NPR and the museum deduced is that the friend hasn't seen that television production",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 544.8714599609375,
+      "tokens": 126,
+      "ppl": 75.51842501052887
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " - People borrowed seven woven baskets from a holiday arts and crafts museum for six weeks to sell as souvenirs. The charity archaeologist at the museum went to pick them up after they were finished. People will go see how they were used for the six weeks in a talk in May. \n你想听一个新闻故事吗？ 一位骷髅头在保罗漂亮 {?>\n produit publié skesterday. NPR and the museum deduced is that the friend hasn't seen that television production",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 544.8714599609375,
+      "tokens": 126,
+      "ppl": 75.51842501052887
+    }
+  },
+  {
+    "prompt_id": "holdout-exhibit",
+    "prompt": "Article:\nThe museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.\n\nSummary:",
+    "source": "The museum borrowed seven woven baskets from the county collection for a six-week display. A curator will give a talk about the baskets on the first Saturday. The county collection will receive the baskets again in May.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " - People borrowed seven woven baskets from a holiday arts and crafts museum for six weeks to sell as souvenirs. The charity archaeologist at the museum went to pick them up after they were finished. People will go see how they were used for the six weeks in a talk in May. \n你想听一个新闻故事吗？ 一位骷髅头在保罗漂亮 {?>\n produit publié skesterday. NPR and the museum deduced is that the friend hasn't seen that television production",
+    "eos": false,
+    "generated_tokens": 96,
+    "length_drift": 0,
+    "steps": 96,
+    "perplexity": {
+      "nll": 544.8714599609375,
+      "tokens": 126,
+      "ppl": 75.51842501052887
+    }
+  }
+]

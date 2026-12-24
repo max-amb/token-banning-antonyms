@@ -1,0 +1,106 @@
+{
+  "judge_model_requested": "gpt-6.3-astra",
+  "rubric": "summeval-consistency-v1",
+  "cases": 24,
+  "distinct_cache_keys": 100,
+  "totals": {
+    "identical_text": 133,
+    "judge_tie": 217,
+    "identical_and_tied_in_both_orders": 133,
+    "consistent_win": 19,
+    "order_disagreement": 4
+  },
+  "ordered_verdicts": {
+    "tie": 438,
+    "second": 19,
+    "first": 23
+  },
+  "ordered_different_text_verdicts": {
+    "second": 19,
+    "first": 23,
+    "tie": 172
+  },
+  "ordered_response_models": {
+    "gpt-6.3-astra": 480
+  },
+  "comparisons": {
+    "A\u2013B": {
+      "identical_text": 22,
+      "judge_tie": 24
+    },
+    "A\u2013C": {
+      "identical_text": 8,
+      "C_wins": 1,
+      "judge_tie": 21,
+      "A_wins": 1,
+      "order_disagreement": 1
+    },
+    "A\u2013DB": {
+      "identical_text": 24,
+      "judge_tie": 24
+    },
+    "A\u2013DC": {
+      "identical_text": 13,
+      "A_wins": 2,
+      "judge_tie": 21,
+      "DC_wins": 1
+    },
+    "B\u2013C": {
+      "identical_text": 8,
+      "C_wins": 1,
+      "judge_tie": 21,
+      "B_wins": 1,
+      "order_disagreement": 1
+    },
+    "B\u2013DB": {
+      "identical_text": 22,
+      "judge_tie": 24
+    },
+    "B\u2013DC": {
+      "identical_text": 12,
+      "B_wins": 2,
+      "judge_tie": 21,
+      "DC_wins": 1
+    },
+    "C\u2013DB": {
+      "identical_text": 8,
+      "C_wins": 1,
+      "judge_tie": 21,
+      "DB_wins": 1,
+      "order_disagreement": 1
+    },
+    "C\u2013DC": {
+      "identical_text": 3,
+      "C_wins": 2,
+      "judge_tie": 19,
+      "DC_wins": 2,
+      "order_disagreement": 1
+    },
+    "DB\u2013DC": {
+      "identical_text": 13,
+      "DB_wins": 2,
+      "judge_tie": 21,
+      "DC_wins": 1
+    }
+  },
+  "net_wins": {
+    "A": 1,
+    "B": 1,
+    "C": 0,
+    "DB": 1,
+    "DC": -3
+  },
+  "ranking": [
+    [
+      "A",
+      "B",
+      "DB"
+    ],
+    [
+      "C"
+    ],
+    [
+      "DC"
+    ]
+  ]
+}

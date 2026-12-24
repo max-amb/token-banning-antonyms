@@ -1,0 +1,25 @@
+{
+  "paired_cases": 24,
+  "steps_checked": 9323,
+  "same_text_as_control": {
+    "B": 22,
+    "C": 10,
+    "DB": 23,
+    "DC": 15
+  },
+  "reference_evictions": {
+    "A": 0,
+    "B": 2,
+    "C": 25,
+    "DB": 1,
+    "DC": 15
+  },
+  "donor_steps_without_placebo": {
+    "DB": 0,
+    "DC": 94
+  },
+  "placebo_steps_without_donor": {
+    "DB": 8,
+    "DC": 39
+  }
+}
