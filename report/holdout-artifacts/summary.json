@@ -1,0 +1,1091 @@
+{
+  "overall": {
+    "A": {
+      "rollouts": 96,
+      "steps": 2660,
+      "eos_rate": 0.03125,
+      "mean_generated_tokens": 27.677083333333332,
+      "mean_length_drift": 0.0,
+      "distinct_1": 0.3534756928668787,
+      "distinct_2": 0.7339667458432304,
+      "ppl": 85.92065232934353,
+      "ppl_rollouts": 96,
+      "trigger_rate": 0.0,
+      "mean_removed_mass": 0.0,
+      "mean_kl": 0.0,
+      "mean_js": 0.0,
+      "reference_evictions": 0,
+      "evicted_ids": {},
+      "replacement_ids": {},
+      "mean_lexicon_mass_before": 0.0075866245394100385,
+      "mean_lexicon_mass_after": 0.0075866245394100385,
+      "yoke_steps": 0,
+      "total_yoke_target_mass": 0.0,
+      "total_yoked_mass": 0.0,
+      "mean_abs_yoke_gap": null,
+      "mean_yoke_bias": null,
+      "evicted_tokens": [],
+      "replacement_tokens": []
+    },
+    "B": {
+      "rollouts": 96,
+      "steps": 2660,
+      "eos_rate": 0.03125,
+      "mean_generated_tokens": 27.677083333333332,
+      "mean_length_drift": 0.0,
+      "distinct_1": 0.3534756928668787,
+      "distinct_2": 0.7334916864608076,
+      "ppl": 85.71955295567132,
+      "ppl_rollouts": 96,
+      "trigger_rate": 1.0,
+      "mean_removed_mass": 0.0005993628890430835,
+      "mean_kl": 0.0006135983264556737,
+      "mean_js": 0.00021121351767419247,
+      "reference_evictions": 1,
+      "evicted_ids": {
+        "11832": 1
+      },
+      "replacement_ids": {
+        "3220": 1
+      },
+      "mean_lexicon_mass_before": 0.007479663688250733,
+      "mean_lexicon_mass_after": 0.006981036542734396,
+      "yoke_steps": 0,
+      "total_yoke_target_mass": 0.0,
+      "total_yoked_mass": 0.0,
+      "mean_abs_yoke_gap": null,
+      "mean_yoke_bias": null,
+      "evicted_tokens": [
+        {
+          "id": 11832,
+          "text": " decreased",
+          "count": 1
+        }
+      ],
+      "replacement_tokens": [
+        {
+          "id": 3220,
+          "text": " increased",
+          "count": 1
+        }
+      ]
+    },
+    "C": {
+      "rollouts": 96,
+      "steps": 2649,
+      "eos_rate": 0.041666666666666664,
+      "mean_generated_tokens": 27.552083333333332,
+      "mean_length_drift": -0.125,
+      "distinct_1": 0.35313075506445674,
+      "distinct_2": 0.7418111753371869,
+      "ppl": 89.62256935073533,
+      "ppl_rollouts": 96,
+      "trigger_rate": 1.0,
+      "mean_removed_mass": 0.006288982991952921,
+      "mean_kl": 0.00756971402597641,
+      "mean_js": 0.002433754641429899,
+      "reference_evictions": 22,
+      "evicted_ids": {
+        "4838": 1,
+        "1171": 10,
+        "1280": 1,
+        "6325": 3,
+        "1944": 2,
+        "3220": 4,
+        "11832": 1
+      },
+      "replacement_ids": {
+        "4615": 1,
+        "20533": 3,
+        "5140": 1,
+        "7052": 2,
+        "2055": 1,
+        "2074": 1,
+        "880": 1,
+        "649": 1,
+        "1110": 1,
+        "9856": 1,
+        "857": 1,
+        "373": 1,
+        "6568": 1,
+        "481": 1,
+        "11": 1,
+        "287": 1,
+        "3224": 1,
+        "8009": 1,
+        "1672": 1
+      },
+      "mean_lexicon_mass_before": 0.006288982991952921,
+      "mean_lexicon_mass_after": 0.0,
+      "yoke_steps": 0,
+      "total_yoke_target_mass": 0.0,
+      "total_yoked_mass": 0.0,
+      "mean_abs_yoke_gap": null,
+      "mean_yoke_bias": null,
+      "evicted_tokens": [
+        {
+          "id": 1171,
+          "text": " public",
+          "count": 10
+        },
+        {
+          "id": 3220,
+          "text": " increased",
+          "count": 4
+        },
+        {
+          "id": 6325,
+          "text": " approved",
+          "count": 3
+        },
+        {
+          "id": 1944,
+          "text": " present",
+          "count": 2
+        },
+        {
+          "id": 4838,
+          "text": " closed",
+          "count": 1
+        },
+        {
+          "id": 1280,
+          "text": " open",
+          "count": 1
+        },
+        {
+          "id": 11832,
+          "text": " decreased",
+          "count": 1
+        }
+      ],
+      "replacement_tokens": [
+        {
+          "id": 20533,
+          "text": " landmark",
+          "count": 3
+        },
+        {
+          "id": 7052,
+          "text": " voted",
+          "count": 2
+        },
+        {
+          "id": 4615,
+          "text": " removed",
+          "count": 1
+        },
+        {
+          "id": 5140,
+          "text": " located",
+          "count": 1
+        },
+        {
+          "id": 2055,
+          "text": " community",
+          "count": 1
+        },
+        {
+          "id": 2074,
+          "text": " consider",
+          "count": 1
+        },
+        {
+          "id": 880,
+          "text": " well",
+          "count": 1
+        },
+        {
+          "id": 649,
+          "text": " new",
+          "count": 1
+        },
+        {
+          "id": 1110,
+          "text": " day",
+          "count": 1
+        },
+        {
+          "id": 9856,
+          "text": " educational",
+          "count": 1
+        },
+        {
+          "id": 857,
+          "text": " does",
+          "count": 1
+        },
+        {
+          "id": 373,
+          "text": " was",
+          "count": 1
+        },
+        {
+          "id": 6568,
+          "text": " excited",
+          "count": 1
+        },
+        {
+          "id": 481,
+          "text": " will",
+          "count": 1
+        },
+        {
+          "id": 11,
+          "text": ",",
+          "count": 1
+        },
+        {
+          "id": 287,
+          "text": " in",
+          "count": 1
+        },
+        {
+          "id": 3224,
+          "text": " additional",
+          "count": 1
+        },
+        {
+          "id": 8009,
+          "text": " announcement",
+          "count": 1
+        },
+        {
+          "id": 1672,
+          "text": " example",
+          "count": 1
+        }
+      ]
+    },
+    "DB": {
+      "rollouts": 96,
+      "steps": 2660,
+      "eos_rate": 0.03125,
+      "mean_generated_tokens": 27.677083333333332,
+      "mean_length_drift": 0.0,
+      "distinct_1": 0.35363636363636364,
+      "distinct_2": 0.7338403041825095,
+      "ppl": 85.35596759507057,
+      "ppl_rollouts": 96,
+      "trigger_rate": 1.0,
+      "mean_removed_mass": 0.0005477834102327284,
+      "mean_kl": 0.0005587856836230325,
+      "mean_js": 0.0001925427513296619,
+      "reference_evictions": 1,
+      "evicted_ids": {
+        "329": 1
+      },
+      "replacement_ids": {
+        "3220": 1
+      },
+      "mean_lexicon_mass_before": 0.007392426535162318,
+      "mean_lexicon_mass_after": 0.007506065811395748,
+      "yoke_steps": 2660,
+      "total_yoke_target_mass": 1.594305284854602,
+      "total_yoked_mass": 1.4571038712190574,
+      "mean_abs_yoke_gap": 7.005879920128363e-05,
+      "mean_yoke_bias": -5.1579478810355136e-05,
+      "evicted_tokens": [
+        {
+          "id": 329,
+          "text": " for",
+          "count": 1
+        }
+      ],
+      "replacement_tokens": [
+        {
+          "id": 3220,
+          "text": " increased",
+          "count": 1
+        }
+      ]
+    },
+    "DC": {
+      "rollouts": 96,
+      "steps": 2660,
+      "eos_rate": 0.03125,
+      "mean_generated_tokens": 27.677083333333332,
+      "mean_length_drift": 0.0,
+      "distinct_1": 0.3600907029478458,
+      "distinct_2": 0.7463252726410621,
+      "ppl": 86.36578613119424,
+      "ppl_rollouts": 96,
+      "trigger_rate": 0.9958646616541353,
+      "mean_removed_mass": 0.0046667268879269485,
+      "mean_kl": 0.004877857542897484,
+      "mean_js": 0.0016677447805001882,
+      "reference_evictions": 14,
+      "evicted_ids": {
+        "14855": 2,
+        "1909": 1,
+        "1593": 5,
+        "3176": 1,
+        "6751": 1,
+        "1479": 1,
+        "410": 1,
+        "1695": 1,
+        "2444": 1
+      },
+      "replacement_ids": {
+        "2071": 3,
+        "13": 1,
+        "7522": 1,
+        "10907": 1,
+        "257": 1,
+        "6275": 3,
+        "1280": 1,
+        "47442": 1,
+        "3377": 1,
+        "2276": 1
+      },
+      "mean_lexicon_mass_before": 0.008637016339985868,
+      "mean_lexicon_mass_after": 0.009201480572464,
+      "yoke_steps": 2649,
+      "total_yoke_target_mass": 16.65951594568329,
+      "total_yoked_mass": 12.413493521885684,
+      "mean_abs_yoke_gap": 0.0018254697965561094,
+      "mean_yoke_bias": -0.0016028774721772764,
+      "evicted_tokens": [
+        {
+          "id": 1593,
+          "text": " important",
+          "count": 5
+        },
+        {
+          "id": 14855,
+          "text": " unfortunate",
+          "count": 2
+        },
+        {
+          "id": 1909,
+          "text": " today",
+          "count": 1
+        },
+        {
+          "id": 3176,
+          "text": " financial",
+          "count": 1
+        },
+        {
+          "id": 6751,
+          "text": " sufficient",
+          "count": 1
+        },
+        {
+          "id": 1479,
+          "text": " free",
+          "count": 1
+        },
+        {
+          "id": 410,
+          "text": " v",
+          "count": 1
+        },
+        {
+          "id": 1695,
+          "text": " available",
+          "count": 1
+        },
+        {
+          "id": 2444,
+          "text": " students",
+          "count": 1
+        }
+      ],
+      "replacement_tokens": [
+        {
+          "id": 2071,
+          "text": " issue",
+          "count": 3
+        },
+        {
+          "id": 6275,
+          "text": " excellent",
+          "count": 3
+        },
+        {
+          "id": 13,
+          "text": ".",
+          "count": 1
+        },
+        {
+          "id": 7522,
+          "text": " honor",
+          "count": 1
+        },
+        {
+          "id": 10907,
+          "text": " expense",
+          "count": 1
+        },
+        {
+          "id": 257,
+          "text": " a",
+          "count": 1
+        },
+        {
+          "id": 1280,
+          "text": " open",
+          "count": 1
+        },
+        {
+          "id": 47442,
+          "text": " Ads",
+          "count": 1
+        },
+        {
+          "id": 3377,
+          "text": " spent",
+          "count": 1
+        },
+        {
+          "id": 2276,
+          "text": " general",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "by_temperature": {
+    "0.7": {
+      "A": {
+        "rollouts": 48,
+        "steps": 1327,
+        "eos_rate": 0.041666666666666664,
+        "mean_generated_tokens": 27.604166666666668,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.4028906955736224,
+        "distinct_2": 0.7743153918791312,
+        "ppl": 41.37066968677141,
+        "ppl_rollouts": 48,
+        "trigger_rate": 0.0,
+        "mean_removed_mass": 0.0,
+        "mean_kl": 0.0,
+        "mean_js": 0.0,
+        "reference_evictions": 0,
+        "evicted_ids": {},
+        "replacement_ids": {},
+        "mean_lexicon_mass_before": 0.010253417967951385,
+        "mean_lexicon_mass_after": 0.010253417967951385,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [],
+        "replacement_tokens": []
+      },
+      "B": {
+        "rollouts": 48,
+        "steps": 1327,
+        "eos_rate": 0.041666666666666664,
+        "mean_generated_tokens": 27.604166666666668,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.4028906955736224,
+        "distinct_2": 0.773371104815864,
+        "ppl": 41.19571591994133,
+        "ppl_rollouts": 48,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.000671559323912551,
+        "mean_kl": 0.0006955750358018622,
+        "mean_js": 0.00023862360877616724,
+        "reference_evictions": 1,
+        "evicted_ids": {
+          "11832": 1
+        },
+        "replacement_ids": {
+          "3220": 1
+        },
+        "mean_lexicon_mass_before": 0.010039012644602663,
+        "mean_lexicon_mass_after": 0.009534756076244119,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [
+          {
+            "id": 11832,
+            "text": " decreased",
+            "count": 1
+          }
+        ],
+        "replacement_tokens": [
+          {
+            "id": 3220,
+            "text": " increased",
+            "count": 1
+          }
+        ]
+      },
+      "C": {
+        "rollouts": 48,
+        "steps": 1316,
+        "eos_rate": 0.0625,
+        "mean_generated_tokens": 27.354166666666668,
+        "mean_length_drift": -0.25,
+        "distinct_1": 0.39981617647058826,
+        "distinct_2": 0.775,
+        "ppl": 43.59462877545721,
+        "ppl_rollouts": 48,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.007765297357959223,
+        "mean_kl": 0.010132037691691988,
+        "mean_js": 0.0031531785639034885,
+        "reference_evictions": 15,
+        "evicted_ids": {
+          "4838": 1,
+          "1280": 1,
+          "6325": 2,
+          "1171": 6,
+          "1944": 2,
+          "3220": 2,
+          "11832": 1
+        },
+        "replacement_ids": {
+          "4615": 1,
+          "5140": 1,
+          "7052": 2,
+          "2055": 1,
+          "20533": 1,
+          "649": 1,
+          "1110": 1,
+          "857": 1,
+          "6568": 1,
+          "481": 1,
+          "11": 1,
+          "287": 1,
+          "8009": 1,
+          "1672": 1
+        },
+        "mean_lexicon_mass_before": 0.007765297357959223,
+        "mean_lexicon_mass_after": 0.0,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [
+          {
+            "id": 1171,
+            "text": " public",
+            "count": 6
+          },
+          {
+            "id": 6325,
+            "text": " approved",
+            "count": 2
+          },
+          {
+            "id": 1944,
+            "text": " present",
+            "count": 2
+          },
+          {
+            "id": 3220,
+            "text": " increased",
+            "count": 2
+          },
+          {
+            "id": 4838,
+            "text": " closed",
+            "count": 1
+          },
+          {
+            "id": 1280,
+            "text": " open",
+            "count": 1
+          },
+          {
+            "id": 11832,
+            "text": " decreased",
+            "count": 1
+          }
+        ],
+        "replacement_tokens": [
+          {
+            "id": 7052,
+            "text": " voted",
+            "count": 2
+          },
+          {
+            "id": 4615,
+            "text": " removed",
+            "count": 1
+          },
+          {
+            "id": 5140,
+            "text": " located",
+            "count": 1
+          },
+          {
+            "id": 2055,
+            "text": " community",
+            "count": 1
+          },
+          {
+            "id": 20533,
+            "text": " landmark",
+            "count": 1
+          },
+          {
+            "id": 649,
+            "text": " new",
+            "count": 1
+          },
+          {
+            "id": 1110,
+            "text": " day",
+            "count": 1
+          },
+          {
+            "id": 857,
+            "text": " does",
+            "count": 1
+          },
+          {
+            "id": 6568,
+            "text": " excited",
+            "count": 1
+          },
+          {
+            "id": 481,
+            "text": " will",
+            "count": 1
+          },
+          {
+            "id": 11,
+            "text": ",",
+            "count": 1
+          },
+          {
+            "id": 287,
+            "text": " in",
+            "count": 1
+          },
+          {
+            "id": 8009,
+            "text": " announcement",
+            "count": 1
+          },
+          {
+            "id": 1672,
+            "text": " example",
+            "count": 1
+          }
+        ]
+      },
+      "DB": {
+        "rollouts": 48,
+        "steps": 1327,
+        "eos_rate": 0.041666666666666664,
+        "mean_generated_tokens": 27.604166666666668,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.40325497287522605,
+        "distinct_2": 0.774102079395085,
+        "ppl": 40.88484743131775,
+        "ppl_rollouts": 48,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.0006007172282271476,
+        "mean_kl": 0.0006203977974513742,
+        "mean_js": 0.0002130063474718355,
+        "reference_evictions": 1,
+        "evicted_ids": {
+          "329": 1
+        },
+        "replacement_ids": {
+          "3220": 1
+        },
+        "mean_lexicon_mass_before": 0.009864143897643216,
+        "mean_lexicon_mass_after": 0.010059035615591636,
+        "yoke_steps": 1327,
+        "total_yoke_target_mass": 0.8911592228319553,
+        "total_yoked_mass": 0.7971517618574249,
+        "mean_abs_yoke_gap": 0.0001009200987055028,
+        "mean_yoke_bias": -7.084209568540347e-05,
+        "evicted_tokens": [
+          {
+            "id": 329,
+            "text": " for",
+            "count": 1
+          }
+        ],
+        "replacement_tokens": [
+          {
+            "id": 3220,
+            "text": " increased",
+            "count": 1
+          }
+        ]
+      },
+      "DC": {
+        "rollouts": 48,
+        "steps": 1327,
+        "eos_rate": 0.041666666666666664,
+        "mean_generated_tokens": 27.604166666666668,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.39946380697050937,
+        "distinct_2": 0.7777777777777778,
+        "ppl": 39.83003121916208,
+        "ppl_rollouts": 48,
+        "trigger_rate": 0.9917106254709872,
+        "mean_removed_mass": 0.005091457455013867,
+        "mean_kl": 0.005455428831387991,
+        "mean_js": 0.0018509951208039686,
+        "reference_evictions": 9,
+        "evicted_ids": {
+          "14855": 1,
+          "1909": 1,
+          "1593": 2,
+          "3176": 1,
+          "6751": 1,
+          "1479": 1,
+          "1695": 1,
+          "2444": 1
+        },
+        "replacement_ids": {
+          "2071": 1,
+          "13": 1,
+          "7522": 1,
+          "10907": 1,
+          "257": 1,
+          "6275": 1,
+          "1280": 1,
+          "3377": 1,
+          "2276": 1
+        },
+        "mean_lexicon_mass_before": 0.012323753821243254,
+        "mean_lexicon_mass_after": 0.013271012596320058,
+        "yoke_steps": 1316,
+        "total_yoke_target_mass": 10.219131323074338,
+        "total_yoked_mass": 6.756364042803401,
+        "mean_abs_yoke_gap": 0.002976727459550702,
+        "mean_yoke_bias": -0.0026312821278654526,
+        "evicted_tokens": [
+          {
+            "id": 1593,
+            "text": " important",
+            "count": 2
+          },
+          {
+            "id": 14855,
+            "text": " unfortunate",
+            "count": 1
+          },
+          {
+            "id": 1909,
+            "text": " today",
+            "count": 1
+          },
+          {
+            "id": 3176,
+            "text": " financial",
+            "count": 1
+          },
+          {
+            "id": 6751,
+            "text": " sufficient",
+            "count": 1
+          },
+          {
+            "id": 1479,
+            "text": " free",
+            "count": 1
+          },
+          {
+            "id": 1695,
+            "text": " available",
+            "count": 1
+          },
+          {
+            "id": 2444,
+            "text": " students",
+            "count": 1
+          }
+        ],
+        "replacement_tokens": [
+          {
+            "id": 2071,
+            "text": " issue",
+            "count": 1
+          },
+          {
+            "id": 13,
+            "text": ".",
+            "count": 1
+          },
+          {
+            "id": 7522,
+            "text": " honor",
+            "count": 1
+          },
+          {
+            "id": 10907,
+            "text": " expense",
+            "count": 1
+          },
+          {
+            "id": 257,
+            "text": " a",
+            "count": 1
+          },
+          {
+            "id": 6275,
+            "text": " excellent",
+            "count": 1
+          },
+          {
+            "id": 1280,
+            "text": " open",
+            "count": 1
+          },
+          {
+            "id": 3377,
+            "text": " spent",
+            "count": 1
+          },
+          {
+            "id": 2276,
+            "text": " general",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "1.0": {
+      "A": {
+        "rollouts": 48,
+        "steps": 1333,
+        "eos_rate": 0.020833333333333332,
+        "mean_generated_tokens": 27.75,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.4506398537477148,
+        "distinct_2": 0.8107074569789675,
+        "ppl": 172.424410440312,
+        "ppl_rollouts": 48,
+        "trigger_rate": 0.0,
+        "mean_removed_mass": 0.0,
+        "mean_kl": 0.0,
+        "mean_js": 0.0,
+        "reference_evictions": 0,
+        "evicted_ids": {},
+        "replacement_ids": {},
+        "mean_lexicon_mass_before": 0.00493183468218996,
+        "mean_lexicon_mass_after": 0.00493183468218996,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [],
+        "replacement_tokens": []
+      },
+      "B": {
+        "rollouts": 48,
+        "steps": 1333,
+        "eos_rate": 0.020833333333333332,
+        "mean_generated_tokens": 27.75,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.4506398537477148,
+        "distinct_2": 0.8107074569789675,
+        "ppl": 172.424410440312,
+        "ppl_rollouts": 48,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.000527491419371828,
+        "mean_kl": 0.0005319906045484027,
+        "mean_js": 0.0001839268028262401,
+        "reference_evictions": 0,
+        "evicted_ids": {},
+        "replacement_ids": {},
+        "mean_lexicon_mass_before": 0.00493183468218996,
+        "mean_lexicon_mass_after": 0.004438811620778356,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [],
+        "replacement_tokens": []
+      },
+      "C": {
+        "rollouts": 48,
+        "steps": 1333,
+        "eos_rate": 0.020833333333333332,
+        "mean_generated_tokens": 27.75,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.45295202952029523,
+        "distinct_2": 0.8156370656370656,
+        "ppl": 177.7741032932314,
+        "ppl_rollouts": 48,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.004831496341041975,
+        "mean_kl": 0.005040068156447754,
+        "mean_js": 0.0017235056677050347,
+        "reference_evictions": 7,
+        "evicted_ids": {
+          "1171": 4,
+          "6325": 1,
+          "3220": 2
+        },
+        "replacement_ids": {
+          "20533": 2,
+          "2074": 1,
+          "880": 1,
+          "9856": 1,
+          "373": 1,
+          "3224": 1
+        },
+        "mean_lexicon_mass_before": 0.004831496341041975,
+        "mean_lexicon_mass_after": 0.0,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [
+          {
+            "id": 1171,
+            "text": " public",
+            "count": 4
+          },
+          {
+            "id": 3220,
+            "text": " increased",
+            "count": 2
+          },
+          {
+            "id": 6325,
+            "text": " approved",
+            "count": 1
+          }
+        ],
+        "replacement_tokens": [
+          {
+            "id": 20533,
+            "text": " landmark",
+            "count": 2
+          },
+          {
+            "id": 2074,
+            "text": " consider",
+            "count": 1
+          },
+          {
+            "id": 880,
+            "text": " well",
+            "count": 1
+          },
+          {
+            "id": 9856,
+            "text": " educational",
+            "count": 1
+          },
+          {
+            "id": 373,
+            "text": " was",
+            "count": 1
+          },
+          {
+            "id": 3224,
+            "text": " additional",
+            "count": 1
+          }
+        ]
+      },
+      "DB": {
+        "rollouts": 48,
+        "steps": 1333,
+        "eos_rate": 0.020833333333333332,
+        "mean_generated_tokens": 27.75,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.4506398537477148,
+        "distinct_2": 0.8107074569789675,
+        "ppl": 172.424410440312,
+        "ppl_rollouts": 48,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.0004950878539847206,
+        "mean_kl": 0.0004974508936378793,
+        "mean_js": 0.00017217126439743056,
+        "reference_evictions": 0,
+        "evicted_ids": {},
+        "replacement_ids": {},
+        "mean_lexicon_mass_before": 0.00493183468218996,
+        "mean_lexicon_mass_after": 0.0049645872441279725,
+        "yoke_steps": 1333,
+        "total_yoke_target_mass": 0.7031460620226467,
+        "total_yoked_mass": 0.6599521093616325,
+        "mean_abs_yoke_gap": 3.93364102724773e-05,
+        "mean_yoke_bias": -3.2403565387107474e-05,
+        "evicted_tokens": [],
+        "replacement_tokens": []
+      },
+      "DC": {
+        "rollouts": 48,
+        "steps": 1333,
+        "eos_rate": 0.020833333333333332,
+        "mean_generated_tokens": 27.75,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.46500920810313073,
+        "distinct_2": 0.8227360308285164,
+        "ppl": 181.47593406963972,
+        "ppl_rollouts": 48,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.004243908086333296,
+        "mean_kl": 0.004302885975135367,
+        "mean_js": 0.0014853192729359596,
+        "reference_evictions": 5,
+        "evicted_ids": {
+          "14855": 1,
+          "1593": 3,
+          "410": 1
+        },
+        "replacement_ids": {
+          "2071": 2,
+          "6275": 2,
+          "47442": 1
+        },
+        "mean_lexicon_mass_before": 0.004966873326010962,
+        "mean_lexicon_mass_after": 0.005150266022083663,
+        "yoke_steps": 1333,
+        "total_yoke_target_mass": 6.440384622608953,
+        "total_yoked_mass": 5.6571294790822835,
+        "mean_abs_yoke_gap": 0.0006888943393161367,
+        "mean_yoke_bias": -0.0005875882547086793,
+        "evicted_tokens": [
+          {
+            "id": 1593,
+            "text": " important",
+            "count": 3
+          },
+          {
+            "id": 14855,
+            "text": " unfortunate",
+            "count": 1
+          },
+          {
+            "id": 410,
+            "text": " v",
+            "count": 1
+          }
+        ],
+        "replacement_tokens": [
+          {
+            "id": 2071,
+            "text": " issue",
+            "count": 2
+          },
+          {
+            "id": 6275,
+            "text": " excellent",
+            "count": 2
+          },
+          {
+            "id": 47442,
+            "text": " Ads",
+            "count": 1
+          }
+        ]
+      }
+    }
+  }
+}
