@@ -1,0 +1,3602 @@
+[
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is a full day at the pool.\n\nHere's more photos of the pool.\n\nAt the lakeside pool, the",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 99.1927490234375,
+      "tokens": 24,
+      "ppl": 62.36668317499837
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is a full day at the pool.\n\nHere's more photos of the pool.\n\nAt the lakeside pool, the",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 99.1927490234375,
+      "tokens": 24,
+      "ppl": 62.36668317499837
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is a full day at the pool.\n\nHere's more photos of the pool.\n\nAt the lakeside pool, the",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 99.1927490234375,
+      "tokens": 24,
+      "ppl": 62.36668317499837
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is a full day at the pool.\n\nHere's more photos of the pool.\n\nAt the lakeside pool, the",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 99.1927490234375,
+      "tokens": 24,
+      "ppl": 62.36668317499837
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is a full day at the pool.\n\nHere's more photos of the pool.\n\nAt the lakeside pool, the",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 99.1927490234375,
+      "tokens": 24,
+      "ppl": 62.36668317499837
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "A",
+    "text": " The lake is open to the public, but guests should take a tour and take a light walk under the pier. The swimming pool was closed",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 107.5328369140625,
+      "tokens": 28,
+      "ppl": 46.54680945566491
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "B",
+    "text": " The lake is closed to sports fans, but this is not a huge draw. The pool is open for today's practice but will reopen on",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 116.07438659667969,
+      "tokens": 28,
+      "ppl": 63.15006051211293
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "C",
+    "text": " The lake is still overflowing with water, and this is the first time in more than 25 years that Lake Ontario has had a pool overflow.",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 92.13844299316406,
+      "tokens": 30,
+      "ppl": 21.56952487646685
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The lake is open to the public, but guests should take a tour and take a light walk under the pier. The swimming pool was closed",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 107.5328369140625,
+      "tokens": 28,
+      "ppl": 46.54680945566491
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The lake is open from 9 a.m.-6 p.m., but the pool can be rented today.\n\nClick here to",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 89.64274597167969,
+      "tokens": 25,
+      "ppl": 36.07895887873488
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is an important public service announcement to honor the Lake Tang Curve Lakeside Pool, a watershed-building project.\n\nLeon v.",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 159.88528442382812,
+      "tokens": 25,
+      "ppl": 599.0897242429963
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is an important public service announcement to honor the Lake Tang Curve Lakeside Pool, a watershed-building project.\n\nLeon v.",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 159.88528442382812,
+      "tokens": 25,
+      "ppl": 599.0897242429963
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is an important landmark at Garden City.\n\nJune 23\n\nJackson, LE. Washington Township Free Library\n\nLeon v.",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 135.85745239257812,
+      "tokens": 26,
+      "ppl": 185.91445163880752
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is an important public service announcement to honor the Lake Tang Curve Lakeside Pool, a watershed-building project.\n\nLeon v.",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 159.88528442382812,
+      "tokens": 25,
+      "ppl": 599.0897242429963
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is an important public service announcement to honor the Lake Tang Curve Lakeside Pool, a watershed-building project.\n\nLeon v.",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 159.88528442382812,
+      "tokens": 25,
+      "ppl": 599.0897242429963
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "A",
+    "text": " The combined freshly planted spruce, mossy woodland, freshwater lake, and buck tide buggy feeds a healthy ecosystem, providing shade to the crowds",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 163.15420532226562,
+      "tokens": 28,
+      "ppl": 339.3173836584887
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "B",
+    "text": " The combined freshly planted spruce, mossy woodland, freshwater lake, and buck tide buggy feeds a healthy ecosystem, providing shade to the crowds",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 163.15420532226562,
+      "tokens": 28,
+      "ppl": 339.3173836584887
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "C",
+    "text": " The combined freshly planted spruce, mossy woodland, freshwater lake, and buck tide buggy feeds a healthy ecosystem, providing shade to the crowds",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 163.15420532226562,
+      "tokens": 28,
+      "ppl": 339.3173836584887
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The combined freshly planted spruce, mossy woodland, freshwater lake, and buck tide buggy feeds a healthy ecosystem, providing shade to the crowds",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 163.15420532226562,
+      "tokens": 28,
+      "ppl": 339.3173836584887
+    }
+  },
+  {
+    "prompt_id": "pool",
+    "prompt": "Article:\nThe Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.\n\nSummary:",
+    "source": "The Lakeside pool reopened on Monday after a week of repairs. The small wading pool remains closed until Friday. Admission prices did not change.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The combined freshly planted spruce, mossy woodland, freshwater lake, and buck tide buggy feeds a healthy ecosystem, providing shade to the crowds",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 163.15420532226562,
+      "tokens": 28,
+      "ppl": 339.3173836584887
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is a clear example of the potential for the use of small quantities of marijuana to treat conditions such as sleep disorders and heart disease, not",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 93.86572265625,
+      "tokens": 28,
+      "ppl": 28.569714915121185
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is a clear example of the potential for the use of small quantities of marijuana to treat conditions such as sleep disorders and heart disease, not",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 93.86572265625,
+      "tokens": 28,
+      "ppl": 28.569714915121185
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is a clear example of the potential for the use of small quantities of marijuana to treat conditions such as sleep disorders and heart disease, not",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 93.86572265625,
+      "tokens": 28,
+      "ppl": 28.569714915121185
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is a clear example of the potential for the use of small quantities of marijuana to treat conditions such as sleep disorders and heart disease, not",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 93.86572265625,
+      "tokens": 28,
+      "ppl": 28.569714915121185
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is a clear example of the potential for the use of small quantities of marijuana to treat conditions such as sleep disorders and heart disease, not",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 93.86572265625,
+      "tokens": 28,
+      "ppl": 28.569714915121185
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "A",
+    "text": " The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday.",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 103.414306640625,
+      "tokens": 28,
+      "ppl": 40.17994916916787
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "B",
+    "text": " The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday.",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 103.414306640625,
+      "tokens": 28,
+      "ppl": 40.17994916916787
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "C",
+    "text": " The town council voted to increase the street price to $22.50 from $17.50 and to increase the street price to $22",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 81.48383331298828,
+      "tokens": 33,
+      "ppl": 11.813076195562571
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday.",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 103.414306640625,
+      "tokens": 28,
+      "ppl": 40.17994916916787
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday.",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 103.414306640625,
+      "tokens": 28,
+      "ppl": 40.17994916916787
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It would be clear from the chart below that the availability of small edible foods was not sufficient. Ms Ostendorf attended ground-breaking testing",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 141.9154510498047,
+      "tokens": 27,
+      "ppl": 191.7376088273992
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It would be clear from the chart below that the availability of small edible foods was not sufficient. Ms Ostendorf attended ground-breaking testing",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 141.9154510498047,
+      "tokens": 27,
+      "ppl": 191.7376088273992
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It would be clear from the chart below that the availability of small edible foods was not sufficient. Ms Ostendorf attended ground-breaking testing",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 141.9154510498047,
+      "tokens": 27,
+      "ppl": 191.7376088273992
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It would be clear from the chart below that the availability of small edible foods was not sufficient. Ms Ostendorf attended ground-breaking testing",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 141.9154510498047,
+      "tokens": 27,
+      "ppl": 191.7376088273992
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It would be clear from the chart below that the availability of small edible foods was not sufficient. Ms Ostendorf attended ground-breaking testing",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 141.9154510498047,
+      "tokens": 27,
+      "ppl": 191.7376088273992
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "A",
+    "text": " The town council approved changes to the Sunday market permit in August.\n\nOther articles and opinions\n\nupdates about January 5\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 129.95521545410156,
+      "tokens": 24,
+      "ppl": 224.70774435819732
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "B",
+    "text": " The town council approved changes to the Sunday market permit in August.\n\nOther articles and opinions\n\nupdates about January 5\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 129.95521545410156,
+      "tokens": 24,
+      "ppl": 224.70774435819732
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "C",
+    "text": " The town council voted 269 to 72 to approve this permit.\n\nX x\n\nOur Privacy Policy",
+    "eos": true,
+    "generated_tokens": 21,
+    "length_drift": -7,
+    "steps": 22,
+    "perplexity": {
+      "nll": 99.93206787109375,
+      "tokens": 23,
+      "ppl": 77.08221011479435
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The town council approved changes to the Sunday market permit in August.\n\nOther articles and opinions\n\nupdates about January 5\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 129.95521545410156,
+      "tokens": 24,
+      "ppl": 224.70774435819732
+    }
+  },
+  {
+    "prompt_id": "permit",
+    "prompt": "Article:\nThe town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.\n\nSummary:",
+    "source": "The town council approved the Saturday market permit by a vote of five to two. It rejected a separate request to extend the market through Sunday. The Saturday market will close at noon.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The town council approved changes to the Sunday market permit in August.\n\nOther articles and opinions\n\nupdates about January 5\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 129.95521545410156,
+      "tokens": 24,
+      "ppl": 224.70774435819732
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is a clear day at the end of the day.\n\nPraise for the content:\n\nThe next update is v3",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 103.87277221679688,
+      "tokens": 24,
+      "ppl": 75.79498850098138
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is a clear day at the end of the day.\n\nPraise for the content:\n\nThe next update is v3",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 103.87277221679688,
+      "tokens": 24,
+      "ppl": 75.79498850098138
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is a clear day at the end of the day.\n\nPraise for the content:\n\nThe next update is v3",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 103.87277221679688,
+      "tokens": 24,
+      "ppl": 75.79498850098138
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is a clear day at the end of the day.\n\nPraise for the content:\n\nThe next update is v3",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 103.87277221679688,
+      "tokens": 24,
+      "ppl": 75.79498850098138
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is a clear day at the end of the day.\n\nPraise for the content:\n\nThe next update is v3",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 103.87277221679688,
+      "tokens": 24,
+      "ppl": 75.79498850098138
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "A",
+    "text": " The attraction allows users to take photos of the birds in full view of the driver, and can be used for public use as long as their",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 99.79563903808594,
+      "tokens": 28,
+      "ppl": 35.30872023715803
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "B",
+    "text": " The attraction allows users to take photos of the birds in full view of the driver, and can be used for public use as long as their",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 99.79563903808594,
+      "tokens": 28,
+      "ppl": 35.30872023715803
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "C",
+    "text": " The attraction allows users to take photos of the birds in full view of the driver, and can be used for the first time.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 90.24957275390625,
+      "tokens": 26,
+      "ppl": 32.17331600873983
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The attraction allows users to take photos of the birds in full view of the driver, and can be used for public use as long as their",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 99.79563903808594,
+      "tokens": 28,
+      "ppl": 35.30872023715803
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The attraction allows users to take photos of the birds in full view of the driver, and can be used for public use as long as their",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 99.79563903808594,
+      "tokens": 28,
+      "ppl": 35.30872023715803
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is an important public service announcement to honor the history of small species in Christ, Melbourne. Ms Moramber writes with earnest emphasis vign",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 178.59559631347656,
+      "tokens": 27,
+      "ppl": 745.9448839083472
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is an important public service announcement to honor the history of small species in Christ, Melbourne. Ms Moramber writes with earnest emphasis vign",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 178.59559631347656,
+      "tokens": 27,
+      "ppl": 745.9448839083472
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is an important species only at Santa Clara Park when it is edible in almost every way. It is an additional species in Oregon v.",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 134.0247802734375,
+      "tokens": 28,
+      "ppl": 119.89295409726213
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is an important public service announcement to honor the history of small species in Christ, Melbourne. Ms Moramber writes with earnest emphasis vign",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 178.59559631347656,
+      "tokens": 27,
+      "ppl": 745.9448839083472
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is an important public service announcement to honor the history of small species in Christchurch, making good on an additional 25 years' vocation",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 139.5716094970703,
+      "tokens": 30,
+      "ppl": 104.83492636795536
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "A",
+    "text": " The attraction allows users to take photos of gulls, freshwater raccoons, brand new tomato and wine today. Plus, visitors can go",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 147.45687866210938,
+      "tokens": 28,
+      "ppl": 193.70126383122698
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "B",
+    "text": " The attraction allows users to take photos of gulls, freshwater raccoons, brand new tomato and wine today. Plus, visitors can go",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 147.45687866210938,
+      "tokens": 28,
+      "ppl": 193.70126383122698
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "C",
+    "text": " The attraction allows users to take photos of gulls, freshwater raccoons, brand new tomato and wine today. Plus, visitors can go",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 147.45687866210938,
+      "tokens": 28,
+      "ppl": 193.70126383122698
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The attraction allows users to take photos of gulls, freshwater raccoons, brand new tomato and wine today. Plus, visitors can go",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 147.45687866210938,
+      "tokens": 28,
+      "ppl": 193.70126383122698
+    }
+  },
+  {
+    "prompt_id": "trail",
+    "prompt": "Article:\nAt the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.\n\nSummary:",
+    "source": "At the first fork, visitors should turn left to reach the bird hide. The path on the right leads to a picnic area. The signs at both paths were replaced this month.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The attraction allows users to take photos of gulls, freshwater raccoons, brand new tomato and wine today. Plus, visitors can go",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 147.45687866210938,
+      "tokens": 28,
+      "ppl": 193.70126383122698
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is an honor to present to you The Viniest of Days in the North Melbourne North Shore Hall of Fame.\n\nThe V",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 116.37846374511719,
+      "tokens": 26,
+      "ppl": 87.89076700628378
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is an honor to present to you The Viniest of Days in the North Melbourne North Shore Hall of Fame.\n\nThe V",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 116.37846374511719,
+      "tokens": 26,
+      "ppl": 87.89076700628378
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is an honor to be at Santa Clara University to perform for the University of California, Berkeley. This is an honor to be part of",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 78.48805236816406,
+      "tokens": 28,
+      "ppl": 16.49644210136067
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is an honor to present to you The Viniest of Days in the North Melbourne North Shore Hall of Fame.\n\nThe V",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 116.37846374511719,
+      "tokens": 26,
+      "ppl": 87.89076700628378
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is an important public service announcement to honor the memory of small children in Christ, who were shot in an ambush on Christmas Eve, by",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 113.06976318359375,
+      "tokens": 28,
+      "ppl": 56.7244779803555
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "A",
+    "text": " The concert is free to the public, but tickets to Friday's show are limited to 25 people and $5.00 per person.\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 83.36197662353516,
+      "tokens": 30,
+      "ppl": 16.098603902785644
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "B",
+    "text": " The concert is free to the public, but tickets to Friday's show are limited to 25 people and $5.00 per person.\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 83.36197662353516,
+      "tokens": 30,
+      "ppl": 16.098603902785644
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "C",
+    "text": " The concert is free to the general audience.\n\nThe event is not a rehearsal and there is a ticket policy.\n\nThe library",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 100.88907623291016,
+      "tokens": 24,
+      "ppl": 66.93429788677292
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The concert is free to the public, but tickets to Friday's show are limited to 25 people and $5.00 per person.\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 83.36197662353516,
+      "tokens": 30,
+      "ppl": 16.098603902785644
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The concert is free to the public, but tickets to Friday's show are limited to 25 people and $5.00 per person.\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 83.36197662353516,
+      "tokens": 30,
+      "ppl": 16.098603902785644
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It would be clear from only passing by that the Birmingham Festival for Children in Christ Church Melbourne is not a fringe event attended by many vanguard",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 149.15240478515625,
+      "tokens": 28,
+      "ppl": 205.79316262877174
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It would be clear from only passing by that the Birmingham Festival for Children in Christ Church Melbourne is not a fringe event attended by many vanguard",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 149.15240478515625,
+      "tokens": 28,
+      "ppl": 205.79316262877174
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It would be clear from only passing by that the Birmingham Festival for Children in Christ Church Melbourne is not a fringe event attended by many vanguard",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 149.15240478515625,
+      "tokens": 28,
+      "ppl": 205.79316262877174
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It would be clear from only passing by that the Birmingham Festival for Children in Christ Church Melbourne is not a fringe event attended by many vanguard",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 149.15240478515625,
+      "tokens": 28,
+      "ppl": 205.79316262877174
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It would be clear from only passing by that the Birmingham Festival for Children in Christ Church Melbourne is not a fringe event attended by many vanguard",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 149.15240478515625,
+      "tokens": 28,
+      "ppl": 205.79316262877174
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "A",
+    "text": " The concert, which will take place between 3:30pm and 4pm, was held by a concert supervisor, about 1.5 hours",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 96.59280395507812,
+      "tokens": 32,
+      "ppl": 20.461091837599312
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "B",
+    "text": " The concert, which will take place between 3:30pm and 4pm, was held by a concert supervisor, about 1.5 hours",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 96.59280395507812,
+      "tokens": 32,
+      "ppl": 20.461091837599312
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "C",
+    "text": " The concert, which will take place between 3:30pm and 4pm, was held by a concert supervisor, about 1.5 hours",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 96.59280395507812,
+      "tokens": 32,
+      "ppl": 20.461091837599312
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The concert, which will take place between 3:30pm and 4pm, was held by a concert supervisor, about 1.5 hours",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 96.59280395507812,
+      "tokens": 32,
+      "ppl": 20.461091837599312
+    }
+  },
+  {
+    "prompt_id": "concert",
+    "prompt": "Article:\nThursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.\n\nSummary:",
+    "source": "Thursday's rehearsal is private, but Friday's concert is open to the public. Both events are at the library. The library does not charge for tickets to the concert.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The concert, which will take place between 3:30pm and 4pm, was held by a concert supervisor, about 1.5 hours",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 96.59280395507812,
+      "tokens": 32,
+      "ppl": 20.461091837599312
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is well known that only one member of the Committee does not make the final decision on the budget.\n\nTwenty-seven members of",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 89.53846740722656,
+      "tokens": 25,
+      "ppl": 35.928781819880626
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is well known that only one member of the Committee does not make the final decision on the budget.\n\nTwenty-seven members of",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 89.53846740722656,
+      "tokens": 25,
+      "ppl": 35.928781819880626
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is well known that only one member of the Committee does not make the final decision on the budget.\n\nTwenty-seven members of",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 89.53846740722656,
+      "tokens": 25,
+      "ppl": 35.928781819880626
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is well known that only one member of the Committee does not make the final decision on the budget.\n\nTwenty-seven members of",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 89.53846740722656,
+      "tokens": 25,
+      "ppl": 35.928781819880626
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is well known that only one member of the Committee does not make the final decision on the budget.\n\nTwenty-seven members of",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 89.53846740722656,
+      "tokens": 25,
+      "ppl": 35.928781819880626
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "A",
+    "text": " The committee voted on changes to the committee's proposal to revise the rules and procedures for the Federal Transit Administration (FTA) to ensure that",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 86.50719451904297,
+      "tokens": 27,
+      "ppl": 24.630122047851643
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "B",
+    "text": " The committee voted on changes to the committee's proposal to revise the rules and procedures for the Federal Transit Administration (FTA) to ensure that",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 86.50719451904297,
+      "tokens": 27,
+      "ppl": 24.630122047851643
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "C",
+    "text": " The committee voted on changes to the committee's proposal to revise the rules and procedures for the Federal Transit Administration (FTA) to ensure that",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 86.50719451904297,
+      "tokens": 27,
+      "ppl": 24.630122047851643
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The committee voted on changes to the committee's proposal to revise the rules and procedures for the Federal Transit Administration (FTA) to ensure that",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 86.50719451904297,
+      "tokens": 27,
+      "ppl": 24.630122047851643
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The committee voted on changes to the committee's proposal to revise the rules and procedures for the Federal Transit Administration (FTA) to ensure that",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 86.50719451904297,
+      "tokens": 27,
+      "ppl": 24.630122047851643
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It would be clear from only passing by a couple of seats for Mehrotra, that the result will set additional questions in the vanguard",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 140.26380920410156,
+      "tokens": 28,
+      "ppl": 149.81807988466647
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It would be clear from only passing by a couple of seats for Mehrotra, that the result will set additional questions in the vanguard",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 140.26380920410156,
+      "tokens": 28,
+      "ppl": 149.81807988466647
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It would be clear from only passing by a couple of seats for Mehrotra, that the result will set additional questions in the vanguard",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 140.26380920410156,
+      "tokens": 28,
+      "ppl": 149.81807988466647
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It would be clear from only passing by a couple of seats for Mehrotra, that the result will set additional questions in the vanguard",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 140.26380920410156,
+      "tokens": 28,
+      "ppl": 149.81807988466647
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It would be clear from only passing by a couple of seats for Mehrotra, that the result will set additional questions in the vanguard",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 140.26380920410156,
+      "tokens": 28,
+      "ppl": 149.81807988466647
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "A",
+    "text": " The combined budget shows 269 sports teams, 3 consortia, 160 drawhouses, 25 regional and regional national championship numbers, 5 competitions,",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 158.27256774902344,
+      "tokens": 37,
+      "ppl": 72.06993493908716
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "B",
+    "text": " The combined budget shows 269 sports teams, 3 consortia, 160 drawhouses, 25 regional and regional national championship numbers, 5 competitions,",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 158.27256774902344,
+      "tokens": 37,
+      "ppl": 72.06993493908716
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "C",
+    "text": " The combined budget shows 269 sports teams, 3 consortia, 160 drawhouses, 25 regional and regional national championship numbers, 5 competitions,",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 158.27256774902344,
+      "tokens": 37,
+      "ppl": 72.06993493908716
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The combined budget shows 269 sports teams, 3 consortia, 160 drawhouses, 25 regional and regional national championship numbers, 5 competitions,",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 158.27256774902344,
+      "tokens": 37,
+      "ppl": 72.06993493908716
+    }
+  },
+  {
+    "prompt_id": "attendance",
+    "prompt": "Article:\nThree committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.\n\nSummary:",
+    "source": "Three committee members were present at the morning meeting. The chair was absent, and a deputy took notes. The group postponed its budget vote until next week.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The combined budget shows 269 sports teams, 3 consortia, 160 drawhouses, 25 regional and regional national championship numbers, 5 competitions,",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 158.27256774902344,
+      "tokens": 37,
+      "ppl": 72.06993493908716
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is an important step in the evolution of the digital library for books in the library. The library allows online renewals for books on Tuesday",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 112.15020751953125,
+      "tokens": 28,
+      "ppl": 54.89183180357188
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is an important step in the evolution of the digital library for books in the library. The library allows online renewals for books on Tuesday",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 112.15020751953125,
+      "tokens": 28,
+      "ppl": 54.89183180357188
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is an important step in the evolution of the digital library for books in the library. The library allows online renewals for books on Tuesday",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 112.15020751953125,
+      "tokens": 28,
+      "ppl": 54.89183180357188
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is an important step in the evolution of the digital library for books in the library. The library allows online renewals for books on Tuesday",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 112.15020751953125,
+      "tokens": 28,
+      "ppl": 54.89183180357188
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is an important step in the evolution of the digital library for books in the library. The library allows online renewals for books on Tuesday",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 112.15020751953125,
+      "tokens": 28,
+      "ppl": 54.89183180357188
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "A",
+    "text": " The library allows online registrations for books, including board games.\n\nLibrary of Congress\n\nCleveland, Ohio\n\nRoc",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 115.53357696533203,
+      "tokens": 23,
+      "ppl": 151.89644389416472
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "B",
+    "text": " The library allows online registrations for books, including board games.\n\nLibrary of Congress\n\nCleveland, Ohio\n\nRoc",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 115.53357696533203,
+      "tokens": 23,
+      "ppl": 151.89644389416472
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "C",
+    "text": " The library allows online registrations for books, including board games.\n\nLibrary of Congress\n\nCleveland, Ohio\n\nRoc",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 115.53357696533203,
+      "tokens": 23,
+      "ppl": 151.89644389416472
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The library allows online registrations for books, including board games.\n\nLibrary of Congress\n\nCleveland, Ohio\n\nRoc",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 115.53357696533203,
+      "tokens": 23,
+      "ppl": 151.89644389416472
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The library allows online registrations for books, including board games.\n\nLibrary of Congress\n\nCleveland, Ohio\n\nRoc",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 115.53357696533203,
+      "tokens": 23,
+      "ppl": 151.89644389416472
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is an important public service announcement to honor the hard work of more than 20,000 content-educators across 25 states, vowing",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 116.35488891601562,
+      "tokens": 34,
+      "ppl": 30.636821886966295
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is an important public service announcement to honor the hard work of more than 20,000 content-educators across 25 states, vowing",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 116.35488891601562,
+      "tokens": 34,
+      "ppl": 30.636821886966295
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is an important step in the evolution of the digital library for books in the library, making it better suited for charity reading, vocation",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 113.09715270996094,
+      "tokens": 28,
+      "ppl": 56.779992863374616
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is an important public service announcement to honor the hard work of more than 20,000 content-educators across 25 states, vowing",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 116.35488891601562,
+      "tokens": 34,
+      "ppl": 30.636821886966295
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is an important public service announcement to honor the hard work of more than 20,000 content-educators across 25 states, vowing",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 116.35488891601562,
+      "tokens": 34,
+      "ppl": 30.636821886966295
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "A",
+    "text": " The library allows users to take advantage of his copyrighted Too Watch My Head online books award and can deprecate books about minors.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 163.5731964111328,
+      "tokens": 26,
+      "ppl": 539.8421516369998
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "B",
+    "text": " The library allows users to take advantage of his copyrighted Too Watch My Head online books award and can deprecate books about minors.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 163.5731964111328,
+      "tokens": 26,
+      "ppl": 539.8421516369998
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "C",
+    "text": " The library allows users to take advantage of his copyrighted Too Watch My Head online books award and can deprecate books about minors.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 163.5731964111328,
+      "tokens": 26,
+      "ppl": 539.8421516369998
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The library allows users to take advantage of his copyrighted Too Watch My Head online books award and can deprecate books about minors.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 163.5731964111328,
+      "tokens": 26,
+      "ppl": 539.8421516369998
+    }
+  },
+  {
+    "prompt_id": "catalog",
+    "prompt": "Article:\nThe library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.\n\nSummary:",
+    "source": "The library enabled online renewals for books on Tuesday. It kept online renewals for board games disabled. Patrons can still renew games in person.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The library allows users to take advantage of his copyrighted Too Watch My Head online books award and can deprecate books about minors.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 163.5731964111328,
+      "tokens": 26,
+      "ppl": 539.8421516369998
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is hoped that by presenting Garden to the general public it will be easier to organize a community garden in an environment that is beneficial to both",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 103.4569091796875,
+      "tokens": 28,
+      "ppl": 40.241130267689144
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is hoped that by presenting Garden to the general public it will be easier to organize a community garden in an environment that is beneficial to both",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 103.4569091796875,
+      "tokens": 28,
+      "ppl": 40.241130267689144
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is hoped that by presenting Garden to the general general meeting, the committee will, with the result that the additional 25 acres of garden space",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 125.11647033691406,
+      "tokens": 30,
+      "ppl": 64.75099137222993
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is hoped that by presenting Garden to the general public it will be easier to organize a community garden in an environment that is beneficial to both",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 103.4569091796875,
+      "tokens": 28,
+      "ppl": 40.241130267689144
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is hoped that by presenting Garden to the public it may serve as a tool to help reduce the number of garden beds in the vaults",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 107.42135620117188,
+      "tokens": 28,
+      "ppl": 46.361853913809604
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "A",
+    "text": " The board allows gardening to take place in his Garden Too Party.\n\nOther articles:\n\n(updates about January 5)\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 147.14080810546875,
+      "tokens": 23,
+      "ppl": 600.2981445418459
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "B",
+    "text": " The board allows gardening to take place in his Garden Too Party.\n\nOther articles:\n\n(updates about January 5)\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 147.14080810546875,
+      "tokens": 23,
+      "ppl": 600.2981445418459
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "C",
+    "text": " The board allows gardening to take place in his Garden Too Party.\n\nOther articles:\n\n(updates about January 5)\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 147.14080810546875,
+      "tokens": 23,
+      "ppl": 600.2981445418459
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The board allows gardening to take place in his Garden Too Party.\n\nOther articles:\n\n(updates about January 5)\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 147.14080810546875,
+      "tokens": 23,
+      "ppl": 600.2981445418459
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The board allows gardening to take place in his office, but he has not wanted to permit it under certain circumstances. The board has not enforced",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 113.68773651123047,
+      "tokens": 28,
+      "ppl": 57.99033182461022
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is hoped that by presenting Garden Santa's Utility Plan as an open source tool, we will change the current system of clearing overhead vaults",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 139.24412536621094,
+      "tokens": 28,
+      "ppl": 144.46026360246628
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is hoped that by presenting Garden Santa's Utility Plan as an open source tool, we will change the current system of clearing overhead vaults",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 139.24412536621094,
+      "tokens": 28,
+      "ppl": 144.46026360246628
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is hoped that by presenting Garden Santa's Utility Plan as an alternative in the future, customers will choose an additional 25 banknotes vaults",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 152.3269500732422,
+      "tokens": 30,
+      "ppl": 160.38304774012562
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is hoped that by presenting Garden Santa's Utility Plan as an open source tool, we will change the current system of clearing overhead vaults",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 139.24412536621094,
+      "tokens": 28,
+      "ppl": 144.46026360246628
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is hoped that by presenting Garden Santa's Utility Plan as an open source tool, we will change the current system of clearing overhead vaults",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 139.24412536621094,
+      "tokens": 28,
+      "ppl": 144.46026360246628
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "A",
+    "text": " The board allows Garden Mastering Staff to designate 26 Too Many or Off 1 Garden Breeds per customer for today's garden exam.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 183.78077697753906,
+      "tokens": 29,
+      "ppl": 565.2500341869985
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "B",
+    "text": " The board allows Garden Mastering Staff to designate 26 Too Many or Off 1 Garden Breeds per customer for today's garden exam.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 183.78077697753906,
+      "tokens": 29,
+      "ppl": 565.2500341869985
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "C",
+    "text": " The board allows Garden Mastering Staff to designate 26 Too Many or Off 1 Garden Breeds per customer for today's garden exam.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 183.78077697753906,
+      "tokens": 29,
+      "ppl": 565.2500341869985
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The board allows Garden Mastering Staff to designate 26 Too Many or Off 1 Garden Breeds per customer for today's garden exam.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 183.78077697753906,
+      "tokens": 29,
+      "ppl": 565.2500341869985
+    }
+  },
+  {
+    "prompt_id": "garden",
+    "prompt": "Article:\nMembership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.\n\nSummary:",
+    "source": "Membership at the garden increased from 30 to 42 this spring. The monthly fee decreased from twelve dollars to ten. The board kept the number of garden beds unchanged.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The board allows Garden Mastering Staff to designate 26 Too Many or Off 1 Garden Breeds per customer for today's garden exam.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 183.78077697753906,
+      "tokens": 29,
+      "ppl": 565.2500341869985
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is an old sign at the museum that has been placed on the roof of the building. It says: \"Twenty-seven years ago",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 82.20472717285156,
+      "tokens": 27,
+      "ppl": 21.002038930112516
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is an old sign at the museum that has been placed on the roof of the building. It says: \"Twenty-seven years ago",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 82.20472717285156,
+      "tokens": 27,
+      "ppl": 21.002038930112516
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is an old sign at the museum that has been placed on the roof of the building. It says: \"Twenty-seven years ago",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 82.20472717285156,
+      "tokens": 27,
+      "ppl": 21.002038930112516
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is an old sign at the museum that has been placed on the roof of the building. It says: \"Twenty-seven years ago",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 82.20472717285156,
+      "tokens": 27,
+      "ppl": 21.002038930112516
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is a clear example of the human cost of a museum's closure in the face of such a radical move.\n\nThe vandals",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 103.27804565429688,
+      "tokens": 27,
+      "ppl": 45.8379706899903
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "A",
+    "text": " The museum, which housed some 300,000 people in the 19th and 20th centuries, was demolished today. It was once the first",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 91.18727111816406,
+      "tokens": 37,
+      "ppl": 11.757846924198782
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "B",
+    "text": " The museum, which housed some 300,000 people in the 19th and 20th centuries, was demolished today. It was once the first",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 91.18727111816406,
+      "tokens": 37,
+      "ppl": 11.757846924198782
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "C",
+    "text": " The museum, which housed some 300,000 people in the 19th and 20th centuries, was demolished today. It was once the first",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 91.18727111816406,
+      "tokens": 37,
+      "ppl": 11.757846924198782
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The museum, which housed some 300,000 people in the 19th and 20th centuries, was demolished today. It was once the first",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 91.18727111816406,
+      "tokens": 37,
+      "ppl": 11.757846924198782
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The museum, which housed some 300,000 people in the 19th and 20th centuries, was closed today. It was then re-",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 91.8461685180664,
+      "tokens": 37,
+      "ppl": 11.969106584125441
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is an old well at the Santa Clara Museum without any guest list in almost every category. Ms Moramber collected 25 banknotes vaults",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 193.87823486328125,
+      "tokens": 30,
+      "ppl": 640.7297933266653
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is an old well at the Santa Clara Museum without any guest list in almost every category. Ms Moramber collected 25 banknotes vaults",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 193.87823486328125,
+      "tokens": 30,
+      "ppl": 640.7297933266653
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is an old well at the Santa Clara Museum without any guest list in almost every category. Ms Moramber collected 25 banknotes vaults",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 193.87823486328125,
+      "tokens": 30,
+      "ppl": 640.7297933266653
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is an old well at the Santa Clara Museum without any guest list in almost every category. Ms Moramber collected 25 banknotes vaults",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 193.87823486328125,
+      "tokens": 30,
+      "ppl": 640.7297933266653
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is a clear example of vandalism by a museum without any small details in it, something that Ms Morambert attended in 2009 vandals",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 147.157958984375,
+      "tokens": 33,
+      "ppl": 86.42976254868586
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "A",
+    "text": " The attraction, which housed sports teams, met this year.\n\nEmpty driver award credits\n\n(up) (down)\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 148.13037109375,
+      "tokens": 22,
+      "ppl": 839.8293245051457
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "B",
+    "text": " The attraction, which housed sports teams, met this year.\n\nEmpty driver award credits\n\n(up) (down)\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 148.13037109375,
+      "tokens": 22,
+      "ppl": 839.8293245051457
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "C",
+    "text": " The attraction, which housed sports teams, met this year.\n\nEmpty driver award credits\n\n(up) (down)\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 148.13037109375,
+      "tokens": 22,
+      "ppl": 839.8293245051457
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The attraction, which housed sports teams, met this year.\n\nEmpty driver award credits\n\n(up) (down)\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 148.13037109375,
+      "tokens": 22,
+      "ppl": 839.8293245051457
+    }
+  },
+  {
+    "prompt_id": "sign",
+    "prompt": "Article:\nA sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.\n\nSummary:",
+    "source": "A sign claiming the museum had moved was false. The museum remains at its old address and is open on Saturdays. Staff took down the sign on Tuesday.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The attraction, which housed sports teams, met with Toohi when she and her husband decided to deposition today. Her husband said his wife",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 156.5998992919922,
+      "tokens": 28,
+      "ppl": 268.5007067449275
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is hoped that the new mural should have a negative impact on the community, resulting in the change in the name of the neighborhood, not",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 97.021484375,
+      "tokens": 28,
+      "ppl": 31.978154998689103
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is hoped that the new mural should have a negative impact on the community, resulting in the change in the name of the neighborhood, not",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 97.021484375,
+      "tokens": 28,
+      "ppl": 31.978154998689103
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is hoped that the new mural should have a negative impact on the community, resulting in the change in the name of the neighborhood, not",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 97.021484375,
+      "tokens": 28,
+      "ppl": 31.978154998689103
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is hoped that the new mural should have a negative impact on the community, resulting in the change in the name of the neighborhood, not",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 97.021484375,
+      "tokens": 28,
+      "ppl": 31.978154998689103
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is hoped that the new mural should have a negative impact on the community, resulting in the change in the name of the neighborhood, not",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 97.021484375,
+      "tokens": 28,
+      "ppl": 31.978154998689103
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "A",
+    "text": " The project, which will cover two buildings on 26th Street, will draw a line in the sand between the public and artists.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 93.419189453125,
+      "tokens": 28,
+      "ppl": 28.117709898760342
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "B",
+    "text": " The project, which will cover two buildings on 26th Street, will draw a line in the sand between the public and artists.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 93.419189453125,
+      "tokens": 28,
+      "ppl": 28.117709898760342
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "C",
+    "text": " The project, which will cover two buildings on 26th Street, will draw a line in the sand between the South York Street facade and the",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 106.03564453125,
+      "tokens": 30,
+      "ppl": 34.27860793959056
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The project, which will cover two buildings on 26th Street, will draw a line in the sand between the public and artists.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 93.419189453125,
+      "tokens": 28,
+      "ppl": 28.117709898760342
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The project, which will cover two buildings on 26th Street, will draw a line in the sand between the public and artists.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 93.419189453125,
+      "tokens": 28,
+      "ppl": 28.117709898760342
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It would be clear that only one should choose the mural.\n\nPana, Melbourne. Ms Moramber, 25, acted v de",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 168.50889587402344,
+      "tokens": 28,
+      "ppl": 410.82808924156507
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It would be clear that only one should choose the mural.\n\nPana, Melbourne. Ms Moramber, 25, acted v de",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 168.50889587402344,
+      "tokens": 28,
+      "ppl": 410.82808924156507
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It would be clear that only one should choose the mural.\n\nPana, Melbourne. Ms Moramber, 25, acted v de",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 168.50889587402344,
+      "tokens": 28,
+      "ppl": 410.82808924156507
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It would be clear that only one human being uses the mural for its illustrations, not multiple. Ms. Elliott proposes a short overhead vign",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 148.79290771484375,
+      "tokens": 27,
+      "ppl": 247.3609074378778
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It would be clear that only one human being uses the mural for its illustrations, not multiple. Ms. Elliott proposes a short overhead vign",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 148.79290771484375,
+      "tokens": 27,
+      "ppl": 247.3609074378778
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "A",
+    "text": " The combined potential needs of Addison's Garden Tattoo will be huge and cohesive, and people want to come together about it.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 143.75796508789062,
+      "tokens": 24,
+      "ppl": 399.38074579499937
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "B",
+    "text": " The combined potential needs of Addison's Garden Tattoo will be huge and cohesive, and people want to come together about it.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 143.75796508789062,
+      "tokens": 24,
+      "ppl": 399.38074579499937
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "C",
+    "text": " The combined potential needs of Addison's Garden Tattoo will be huge and cohesive, and people want to come together about it.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 143.75796508789062,
+      "tokens": 24,
+      "ppl": 399.38074579499937
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The combined potential needs of Addison's Garden Tattoo will be huge and cohesive, and people want to come together about it.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 143.75796508789062,
+      "tokens": 24,
+      "ppl": 399.38074579499937
+    }
+  },
+  {
+    "prompt_id": "survey",
+    "prompt": "Article:\nIn a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.\n\nSummary:",
+    "source": "In a survey about the proposed mural, 18 residents answered yes and 7 answered no. The survey was advisory. The committee will make its decision next month.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The combined potential needs of Addison's Garden Tattoo will be huge and cohesive, and people want to come together about it.\n\n",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 143.75796508789062,
+      "tokens": 24,
+      "ppl": 399.38074579499937
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "A",
+    "text": " It is a clear example of the potential of the new mint biscuits being in the mix with the likes of Cadbury's. The vina",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 120.57188415527344,
+      "tokens": 28,
+      "ppl": 74.1536075777397
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "B",
+    "text": " It is a clear example of the potential of the new mint biscuits being in the mix with the likes of Cadbury's. The vina",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 120.57188415527344,
+      "tokens": 28,
+      "ppl": 74.1536075777397
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "C",
+    "text": " It is a clear example of the potential of the new mint biscuits being in the mix with the likes of Cadbury's. The vina",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 120.57188415527344,
+      "tokens": 28,
+      "ppl": 74.1536075777397
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It is a clear example of the potential of the new mint biscuits being in the mix with the likes of Cadbury's. The vina",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 120.57188415527344,
+      "tokens": 28,
+      "ppl": 74.1536075777397
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 0.7,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It is a clear example of the potential of the new mint biscuits being in the mix with the likes of Cadbury's. The vina",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 120.57188415527344,
+      "tokens": 28,
+      "ppl": 74.1536075777397
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "A",
+    "text": " The most popular lemon biscuits in the tasting group: Too sweet or too salty. The most popular lemon biscuits in the tasting group: Too sweet",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 92.68409729003906,
+      "tokens": 28,
+      "ppl": 27.389133079466774
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "B",
+    "text": " The most popular lemon biscuits in the tasting group: Too sweet or too salty. The most popular lemon biscuits in the tasting group: Too sweet",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 92.68409729003906,
+      "tokens": 28,
+      "ppl": 27.389133079466774
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "C",
+    "text": " The most popular lemon biscuits in the tasting group: Too sweet or too salty. The most popular lemon biscuits in the tasting group: Too sweet",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 92.68409729003906,
+      "tokens": 28,
+      "ppl": 27.389133079466774
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The most popular lemon biscuits in the tasting group: Too sweet or too salty. The most popular lemon biscuits in the tasting group: Too sweet",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 92.68409729003906,
+      "tokens": 28,
+      "ppl": 27.389133079466774
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 0.7,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The most popular lemon biscuits in the tasting group: Too sweet or too salty. The most popular lemon biscuits in the tasting group: Too sweet",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 92.68409729003906,
+      "tokens": 28,
+      "ppl": 27.389133079466774
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "A",
+    "text": " It would be clear by now that Santa Clara has entered a small piña colada category. Ms. Elliott had attended previous Google vAs",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 161.1454620361328,
+      "tokens": 28,
+      "ppl": 315.82715077649794
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "B",
+    "text": " It would be clear by now that Santa Clara has entered a small piña colada category. Ms. Elliott had attended previous Google vAs",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 161.1454620361328,
+      "tokens": 28,
+      "ppl": 315.82715077649794
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "C",
+    "text": " It would be clear by now that Santa Clara has entered a small piña colada category. Ms. Elliott had attended previous Google vAs",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 161.1454620361328,
+      "tokens": 28,
+      "ppl": 315.82715077649794
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DB",
+    "text": " It would be clear by now that Santa Clara has entered a small piña colada category. Ms. Elliott had attended previous Google vAs",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 161.1454620361328,
+      "tokens": 28,
+      "ppl": 315.82715077649794
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 1.0,
+    "seed": 17,
+    "arm": "DC",
+    "text": " It would be clear by now that Santa Clara has entered a small piña colada category. Ms. Elliott had attended previous Google vAs",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 161.1454620361328,
+      "tokens": 28,
+      "ppl": 315.82715077649794
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "A",
+    "text": " The combined freshly-made Ingredients are #UK #i_highly_glued brand new mint biscuits, today's recipe #English says #",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 186.5158233642578,
+      "tokens": 26,
+      "ppl": 1304.6440370569007
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "B",
+    "text": " The combined freshly-made Ingredients are #UK #i_highly_glued brand new mint biscuits, today's recipe #English says #",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 186.5158233642578,
+      "tokens": 26,
+      "ppl": 1304.6440370569007
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "C",
+    "text": " The combined freshly-made Ingredients are #UK #i_highly_glued brand new mint biscuits, today's recipe #English says #",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 186.5158233642578,
+      "tokens": 26,
+      "ppl": 1304.6440370569007
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DB",
+    "text": " The combined freshly-made Ingredients are #UK #i_highly_glued brand new mint biscuits, today's recipe #English says #",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 186.5158233642578,
+      "tokens": 26,
+      "ppl": 1304.6440370569007
+    }
+  },
+  {
+    "prompt_id": "menu",
+    "prompt": "Article:\nMost guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.\n\nSummary:",
+    "source": "Most guests in the tasting group said they like the lemon biscuits. They said they dislike the new mint biscuits. The bakery plans to keep both options on the menu through June.",
+    "temperature": 1.0,
+    "seed": 43,
+    "arm": "DC",
+    "text": " The combined freshly-made Ingredients are #UK #i_highly_glued brand new mint biscuits, today's recipe #English says #",
+    "eos": false,
+    "generated_tokens": 28,
+    "length_drift": 0,
+    "steps": 28,
+    "perplexity": {
+      "nll": 186.5158233642578,
+      "tokens": 26,
+      "ppl": 1304.6440370569007
+    }
+  }
+]

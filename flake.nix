@@ -8,11 +8,14 @@
       system = "x86_64-linux";
       pkgs = import nixpkgs { inherit system; };
     in {
-      devShells.${system}.default = pkgs.mkShell {
-        packages = with pkgs; [ uv git ];
-        shellHook = ''
-          export HF_HOME=$PWD/.hf-cache
-        '';
+      devShells.${system} = {
+        default = pkgs.mkShell {
+          packages = with pkgs; [ uv git ];
+          shellHook = ''
+            export HF_HOME=$PWD/.hf-cache
+          '';
+        };
+        report = pkgs.mkShell { packages = with pkgs; [ pandoc typst ]; };
       };
     };
 }

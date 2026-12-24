@@ -1,0 +1,1043 @@
+{
+  "overall": {
+    "A": {
+      "rollouts": 40,
+      "steps": 1120,
+      "eos_rate": 0.0,
+      "mean_generated_tokens": 28.0,
+      "mean_length_drift": 0.0,
+      "distinct_1": 0.4424778761061947,
+      "distinct_2": 0.7881944444444444,
+      "ppl": 101.84958323382082,
+      "ppl_rollouts": 40,
+      "trigger_rate": 0.0,
+      "mean_removed_mass": 0.0,
+      "mean_kl": 0.0,
+      "mean_js": 0.0,
+      "reference_evictions": 0,
+      "evicted_ids": {},
+      "replacement_ids": {},
+      "mean_lexicon_mass_before": 0.011845690118944823,
+      "mean_lexicon_mass_after": 0.011845690118944823,
+      "yoke_steps": 0,
+      "total_yoke_target_mass": 0.0,
+      "total_yoked_mass": 0.0,
+      "mean_abs_yoke_gap": null,
+      "mean_yoke_bias": null,
+      "evicted_tokens": [],
+      "replacement_tokens": []
+    },
+    "B": {
+      "rollouts": 40,
+      "steps": 1120,
+      "eos_rate": 0.0,
+      "mean_generated_tokens": 28.0,
+      "mean_length_drift": 0.0,
+      "distinct_1": 0.43853820598006643,
+      "distinct_2": 0.7879490150637312,
+      "ppl": 102.63992195376197,
+      "ppl_rollouts": 40,
+      "trigger_rate": 1.0,
+      "mean_removed_mass": 0.0006652846872137161,
+      "mean_kl": 0.000690221924326439,
+      "mean_js": 0.00023659969558235744,
+      "reference_evictions": 1,
+      "evicted_ids": {
+        "1280": 1
+      },
+      "replacement_ids": {
+        "4838": 1
+      },
+      "mean_lexicon_mass_before": 0.011143742257625756,
+      "mean_lexicon_mass_after": 0.010608794644135718,
+      "yoke_steps": 0,
+      "total_yoke_target_mass": 0.0,
+      "total_yoked_mass": 0.0,
+      "mean_abs_yoke_gap": null,
+      "mean_yoke_bias": null,
+      "evicted_tokens": [
+        {
+          "id": 1280,
+          "text": " open",
+          "count": 1
+        }
+      ],
+      "replacement_tokens": [
+        {
+          "id": 4838,
+          "text": " closed",
+          "count": 1
+        }
+      ]
+    },
+    "C": {
+      "rollouts": 40,
+      "steps": 1114,
+      "eos_rate": 0.025,
+      "mean_generated_tokens": 27.825,
+      "mean_length_drift": -0.175,
+      "distinct_1": 0.4265033407572383,
+      "distinct_2": 0.7657342657342657,
+      "ppl": 90.48259003714475,
+      "ppl_rollouts": 40,
+      "trigger_rate": 1.0,
+      "mean_removed_mass": 0.0136601661423794,
+      "mean_kl": 0.03687024791890974,
+      "mean_js": 0.006802770227772163,
+      "reference_evictions": 18,
+      "evicted_ids": {
+        "1280": 2,
+        "4838": 1,
+        "1171": 10,
+        "6325": 2,
+        "1944": 2,
+        "645": 1
+      },
+      "replacement_ids": {
+        "991": 1,
+        "43347": 1,
+        "20533": 1,
+        "7052": 2,
+        "262": 1,
+        "4693": 1,
+        "307": 1,
+        "1620": 1,
+        "2059": 1,
+        "2276": 2,
+        "5386": 1,
+        "257": 1,
+        "2239": 1,
+        "3249": 1,
+        "5559": 1,
+        "2520": 1
+      },
+      "mean_lexicon_mass_before": 0.0136601661423794,
+      "mean_lexicon_mass_after": 0.0,
+      "yoke_steps": 0,
+      "total_yoke_target_mass": 0.0,
+      "total_yoked_mass": 0.0,
+      "mean_abs_yoke_gap": null,
+      "mean_yoke_bias": null,
+      "evicted_tokens": [
+        {
+          "id": 1171,
+          "text": " public",
+          "count": 10
+        },
+        {
+          "id": 1280,
+          "text": " open",
+          "count": 2
+        },
+        {
+          "id": 6325,
+          "text": " approved",
+          "count": 2
+        },
+        {
+          "id": 1944,
+          "text": " present",
+          "count": 2
+        },
+        {
+          "id": 4838,
+          "text": " closed",
+          "count": 1
+        },
+        {
+          "id": 645,
+          "text": " no",
+          "count": 1
+        }
+      ],
+      "replacement_tokens": [
+        {
+          "id": 7052,
+          "text": " voted",
+          "count": 2
+        },
+        {
+          "id": 2276,
+          "text": " general",
+          "count": 2
+        },
+        {
+          "id": 991,
+          "text": " still",
+          "count": 1
+        },
+        {
+          "id": 43347,
+          "text": " overflowing",
+          "count": 1
+        },
+        {
+          "id": 20533,
+          "text": " landmark",
+          "count": 1
+        },
+        {
+          "id": 262,
+          "text": " the",
+          "count": 1
+        },
+        {
+          "id": 4693,
+          "text": " species",
+          "count": 1
+        },
+        {
+          "id": 307,
+          "text": " be",
+          "count": 1
+        },
+        {
+          "id": 1620,
+          "text": " perform",
+          "count": 1
+        },
+        {
+          "id": 2059,
+          "text": " University",
+          "count": 1
+        },
+        {
+          "id": 5386,
+          "text": " audience",
+          "count": 1
+        },
+        {
+          "id": 257,
+          "text": " a",
+          "count": 1
+        },
+        {
+          "id": 2239,
+          "text": " step",
+          "count": 1
+        },
+        {
+          "id": 3249,
+          "text": " meeting",
+          "count": 1
+        },
+        {
+          "id": 5559,
+          "text": " alternative",
+          "count": 1
+        },
+        {
+          "id": 2520,
+          "text": " South",
+          "count": 1
+        }
+      ]
+    },
+    "DB": {
+      "rollouts": 40,
+      "steps": 1120,
+      "eos_rate": 0.0,
+      "mean_generated_tokens": 28.0,
+      "mean_length_drift": 0.0,
+      "distinct_1": 0.44334433443344334,
+      "distinct_2": 0.7905638665132336,
+      "ppl": 100.46669866328858,
+      "ppl_rollouts": 40,
+      "trigger_rate": 1.0,
+      "mean_removed_mass": 0.0005787224357555217,
+      "mean_kl": 0.0005908887258363774,
+      "mean_js": 0.00020354820117615954,
+      "reference_evictions": 1,
+      "evicted_ids": {
+        "815": 1
+      },
+      "replacement_ids": {
+        "1692": 1
+      },
+      "mean_lexicon_mass_before": 0.011887522605148415,
+      "mean_lexicon_mass_after": 0.011989920359959348,
+      "yoke_steps": 1120,
+      "total_yoke_target_mass": 0.745118849679362,
+      "total_yoked_mass": 0.6481691280461842,
+      "mean_abs_yoke_gap": 9.728961707970494e-05,
+      "mean_yoke_bias": -8.656225145819442e-05,
+      "evicted_tokens": [
+        {
+          "id": 815,
+          "text": " should",
+          "count": 1
+        }
+      ],
+      "replacement_tokens": [
+        {
+          "id": 1692,
+          "text": " human",
+          "count": 1
+        }
+      ]
+    },
+    "DC": {
+      "rollouts": 40,
+      "steps": 1120,
+      "eos_rate": 0.0,
+      "mean_generated_tokens": 28.0,
+      "mean_length_drift": 0.0,
+      "distinct_1": 0.44565217391304346,
+      "distinct_2": 0.7875,
+      "ppl": 85.55192472841432,
+      "ppl_rollouts": 40,
+      "trigger_rate": 0.9946428571428572,
+      "mean_removed_mass": 0.008424451429676478,
+      "mean_kl": 0.0117539164286189,
+      "mean_js": 0.0034100196085254564,
+      "reference_evictions": 11,
+      "evicted_ids": {
+        "284": 1,
+        "11": 1,
+        "7522": 1,
+        "2276": 1,
+        "481": 1,
+        "11652": 1,
+        "281": 2,
+        "33359": 1,
+        "428": 1,
+        "815": 1
+      },
+      "replacement_ids": {
+        "422": 1,
+        "36964": 1,
+        "1593": 1,
+        "1171": 1,
+        "743": 1,
+        "2607": 1,
+        "257": 2,
+        "4838": 1,
+        "351": 1,
+        "1692": 1
+      },
+      "mean_lexicon_mass_before": 0.01113157299848271,
+      "mean_lexicon_mass_after": 0.011791139524166947,
+      "yoke_steps": 1114,
+      "total_yoke_target_mass": 15.217425082610651,
+      "total_yoked_mass": 9.435385601237655,
+      "mean_abs_yoke_gap": 0.005719833657254227,
+      "mean_yoke_bias": -0.0051903406475520605,
+      "evicted_tokens": [
+        {
+          "id": 281,
+          "text": " an",
+          "count": 2
+        },
+        {
+          "id": 284,
+          "text": " to",
+          "count": 1
+        },
+        {
+          "id": 11,
+          "text": ",",
+          "count": 1
+        },
+        {
+          "id": 7522,
+          "text": " honor",
+          "count": 1
+        },
+        {
+          "id": 2276,
+          "text": " general",
+          "count": 1
+        },
+        {
+          "id": 481,
+          "text": " will",
+          "count": 1
+        },
+        {
+          "id": 11652,
+          "text": " Garden",
+          "count": 1
+        },
+        {
+          "id": 33359,
+          "text": " demolished",
+          "count": 1
+        },
+        {
+          "id": 428,
+          "text": " this",
+          "count": 1
+        },
+        {
+          "id": 815,
+          "text": " should",
+          "count": 1
+        }
+      ],
+      "replacement_tokens": [
+        {
+          "id": 257,
+          "text": " a",
+          "count": 2
+        },
+        {
+          "id": 422,
+          "text": " from",
+          "count": 1
+        },
+        {
+          "id": 36964,
+          "text": "church",
+          "count": 1
+        },
+        {
+          "id": 1593,
+          "text": " important",
+          "count": 1
+        },
+        {
+          "id": 1171,
+          "text": " public",
+          "count": 1
+        },
+        {
+          "id": 743,
+          "text": " may",
+          "count": 1
+        },
+        {
+          "id": 2607,
+          "text": " office",
+          "count": 1
+        },
+        {
+          "id": 4838,
+          "text": " closed",
+          "count": 1
+        },
+        {
+          "id": 351,
+          "text": " with",
+          "count": 1
+        },
+        {
+          "id": 1692,
+          "text": " human",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "by_temperature": {
+    "0.7": {
+      "A": {
+        "rollouts": 20,
+        "steps": 560,
+        "eos_rate": 0.0,
+        "mean_generated_tokens": 28.0,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.4904051172707889,
+        "distinct_2": 0.8285077951002228,
+        "ppl": 41.85123888502213,
+        "ppl_rollouts": 20,
+        "trigger_rate": 0.0,
+        "mean_removed_mass": 0.0,
+        "mean_kl": 0.0,
+        "mean_js": 0.0,
+        "reference_evictions": 0,
+        "evicted_ids": {},
+        "replacement_ids": {},
+        "mean_lexicon_mass_before": 0.01841356145248384,
+        "mean_lexicon_mass_after": 0.01841356145248384,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [],
+        "replacement_tokens": []
+      },
+      "B": {
+        "rollouts": 20,
+        "steps": 560,
+        "eos_rate": 0.0,
+        "mean_generated_tokens": 28.0,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.49145299145299143,
+        "distinct_2": 0.8348214285714286,
+        "ppl": 42.5111019160589,
+        "ppl_rollouts": 20,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.0007908607972430636,
+        "mean_kl": 0.0008373561132884692,
+        "mean_js": 0.00028531294593822334,
+        "reference_evictions": 1,
+        "evicted_ids": {
+          "1280": 1
+        },
+        "replacement_ids": {
+          "4838": 1
+        },
+        "mean_lexicon_mass_before": 0.017009665729845705,
+        "mean_lexicon_mass_after": 0.016457144682412377,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [
+          {
+            "id": 1280,
+            "text": " open",
+            "count": 1
+          }
+        ],
+        "replacement_tokens": [
+          {
+            "id": 4838,
+            "text": " closed",
+            "count": 1
+          }
+        ]
+      },
+      "C": {
+        "rollouts": 20,
+        "steps": 560,
+        "eos_rate": 0.0,
+        "mean_generated_tokens": 28.0,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.46466809421841543,
+        "distinct_2": 0.7919463087248322,
+        "ppl": 38.107882578116225,
+        "ppl_rollouts": 20,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.021743211953485424,
+        "mean_kl": 0.0675091354734778,
+        "mean_js": 0.011559659653804373,
+        "reference_evictions": 13,
+        "evicted_ids": {
+          "1280": 1,
+          "4838": 1,
+          "6325": 1,
+          "1171": 7,
+          "1944": 2,
+          "645": 1
+        },
+        "replacement_ids": {
+          "991": 1,
+          "43347": 1,
+          "7052": 1,
+          "262": 1,
+          "307": 1,
+          "1620": 1,
+          "2059": 1,
+          "2276": 2,
+          "5386": 1,
+          "257": 1,
+          "3249": 1,
+          "2520": 1
+        },
+        "mean_lexicon_mass_before": 0.021743211953485424,
+        "mean_lexicon_mass_after": 0.0,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [
+          {
+            "id": 1171,
+            "text": " public",
+            "count": 7
+          },
+          {
+            "id": 1944,
+            "text": " present",
+            "count": 2
+          },
+          {
+            "id": 1280,
+            "text": " open",
+            "count": 1
+          },
+          {
+            "id": 4838,
+            "text": " closed",
+            "count": 1
+          },
+          {
+            "id": 6325,
+            "text": " approved",
+            "count": 1
+          },
+          {
+            "id": 645,
+            "text": " no",
+            "count": 1
+          }
+        ],
+        "replacement_tokens": [
+          {
+            "id": 2276,
+            "text": " general",
+            "count": 2
+          },
+          {
+            "id": 991,
+            "text": " still",
+            "count": 1
+          },
+          {
+            "id": 43347,
+            "text": " overflowing",
+            "count": 1
+          },
+          {
+            "id": 7052,
+            "text": " voted",
+            "count": 1
+          },
+          {
+            "id": 262,
+            "text": " the",
+            "count": 1
+          },
+          {
+            "id": 307,
+            "text": " be",
+            "count": 1
+          },
+          {
+            "id": 1620,
+            "text": " perform",
+            "count": 1
+          },
+          {
+            "id": 2059,
+            "text": " University",
+            "count": 1
+          },
+          {
+            "id": 5386,
+            "text": " audience",
+            "count": 1
+          },
+          {
+            "id": 257,
+            "text": " a",
+            "count": 1
+          },
+          {
+            "id": 3249,
+            "text": " meeting",
+            "count": 1
+          },
+          {
+            "id": 2520,
+            "text": " South",
+            "count": 1
+          }
+        ]
+      },
+      "DB": {
+        "rollouts": 20,
+        "steps": 560,
+        "eos_rate": 0.0,
+        "mean_generated_tokens": 28.0,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.4904051172707889,
+        "distinct_2": 0.8285077951002228,
+        "ppl": 41.85123888502213,
+        "ppl_rollouts": 20,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.000647176260613455,
+        "mean_kl": 0.0006695526909577121,
+        "mean_js": 0.00022976457050660035,
+        "reference_evictions": 0,
+        "evicted_ids": {},
+        "replacement_ids": {},
+        "mean_lexicon_mass_before": 0.01841356145248384,
+        "mean_lexicon_mass_after": 0.01859296775008972,
+        "yoke_steps": 560,
+        "total_yoke_target_mass": 0.4428820464561156,
+        "total_yoked_mass": 0.3624187059435348,
+        "mean_abs_yoke_gap": 0.00015885111266835392,
+        "mean_yoke_bias": -0.0001436845366296085,
+        "evicted_tokens": [],
+        "replacement_tokens": []
+      },
+      "DC": {
+        "rollouts": 20,
+        "steps": 560,
+        "eos_rate": 0.0,
+        "mean_generated_tokens": 28.0,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.4936440677966102,
+        "distinct_2": 0.8230088495575221,
+        "ppl": 38.64117177815326,
+        "ppl_rollouts": 20,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.012276599202042297,
+        "mean_kl": 0.018877379532700196,
+        "mean_js": 0.005221025543766971,
+        "reference_evictions": 7,
+        "evicted_ids": {
+          "284": 1,
+          "7522": 1,
+          "2276": 1,
+          "481": 1,
+          "11652": 1,
+          "281": 1,
+          "33359": 1
+        },
+        "replacement_ids": {
+          "422": 1,
+          "1593": 1,
+          "1171": 1,
+          "743": 1,
+          "2607": 1,
+          "257": 1,
+          "4838": 1
+        },
+        "mean_lexicon_mass_before": 0.016367023570843426,
+        "mean_lexicon_mass_after": 0.017487653705410822,
+        "yoke_steps": 560,
+        "total_yoke_target_mass": 12.176198693951838,
+        "total_yoked_mass": 6.874895553143686,
+        "mean_abs_yoke_gap": 0.010416426227417216,
+        "mean_yoke_bias": -0.00946661275144313,
+        "evicted_tokens": [
+          {
+            "id": 284,
+            "text": " to",
+            "count": 1
+          },
+          {
+            "id": 7522,
+            "text": " honor",
+            "count": 1
+          },
+          {
+            "id": 2276,
+            "text": " general",
+            "count": 1
+          },
+          {
+            "id": 481,
+            "text": " will",
+            "count": 1
+          },
+          {
+            "id": 11652,
+            "text": " Garden",
+            "count": 1
+          },
+          {
+            "id": 281,
+            "text": " an",
+            "count": 1
+          },
+          {
+            "id": 33359,
+            "text": " demolished",
+            "count": 1
+          }
+        ],
+        "replacement_tokens": [
+          {
+            "id": 422,
+            "text": " from",
+            "count": 1
+          },
+          {
+            "id": 1593,
+            "text": " important",
+            "count": 1
+          },
+          {
+            "id": 1171,
+            "text": " public",
+            "count": 1
+          },
+          {
+            "id": 743,
+            "text": " may",
+            "count": 1
+          },
+          {
+            "id": 2607,
+            "text": " office",
+            "count": 1
+          },
+          {
+            "id": 257,
+            "text": " a",
+            "count": 1
+          },
+          {
+            "id": 4838,
+            "text": " closed",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "1.0": {
+      "A": {
+        "rollouts": 20,
+        "steps": 560,
+        "eos_rate": 0.0,
+        "mean_generated_tokens": 28.0,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.5977011494252874,
+        "distinct_2": 0.8578313253012049,
+        "ppl": 242.78822158624703,
+        "ppl_rollouts": 20,
+        "trigger_rate": 0.0,
+        "mean_removed_mass": 0.0,
+        "mean_kl": 0.0,
+        "mean_js": 0.0,
+        "reference_evictions": 0,
+        "evicted_ids": {},
+        "replacement_ids": {},
+        "mean_lexicon_mass_before": 0.005277818785405804,
+        "mean_lexicon_mass_after": 0.005277818785405804,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [],
+        "replacement_tokens": []
+      },
+      "B": {
+        "rollouts": 20,
+        "steps": 560,
+        "eos_rate": 0.0,
+        "mean_generated_tokens": 28.0,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.5977011494252874,
+        "distinct_2": 0.8578313253012049,
+        "ppl": 242.78822158624703,
+        "ppl_rollouts": 20,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.0005397085771843686,
+        "mean_kl": 0.0005430877353644088,
+        "mean_js": 0.00018788644522649148,
+        "reference_evictions": 0,
+        "evicted_ids": {},
+        "replacement_ids": {},
+        "mean_lexicon_mass_before": 0.005277818785405804,
+        "mean_lexicon_mass_after": 0.004760444605859062,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [],
+        "replacement_tokens": []
+      },
+      "C": {
+        "rollouts": 20,
+        "steps": 554,
+        "eos_rate": 0.05,
+        "mean_generated_tokens": 27.65,
+        "mean_length_drift": -0.35,
+        "distinct_1": 0.568445475638051,
+        "distinct_2": 0.8661800486618005,
+        "ppl": 213.17583800278175,
+        "ppl_rollouts": 20,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.005489578318878722,
+        "mean_kl": 0.005899531257252502,
+        "mean_js": 0.001994362143696282,
+        "reference_evictions": 5,
+        "evicted_ids": {
+          "1171": 3,
+          "6325": 1,
+          "1280": 1
+        },
+        "replacement_ids": {
+          "20533": 1,
+          "7052": 1,
+          "4693": 1,
+          "2239": 1,
+          "5559": 1
+        },
+        "mean_lexicon_mass_before": 0.005489578318878722,
+        "mean_lexicon_mass_after": 0.0,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [
+          {
+            "id": 1171,
+            "text": " public",
+            "count": 3
+          },
+          {
+            "id": 6325,
+            "text": " approved",
+            "count": 1
+          },
+          {
+            "id": 1280,
+            "text": " open",
+            "count": 1
+          }
+        ],
+        "replacement_tokens": [
+          {
+            "id": 20533,
+            "text": " landmark",
+            "count": 1
+          },
+          {
+            "id": 7052,
+            "text": " voted",
+            "count": 1
+          },
+          {
+            "id": 4693,
+            "text": " species",
+            "count": 1
+          },
+          {
+            "id": 2239,
+            "text": " step",
+            "count": 1
+          },
+          {
+            "id": 5559,
+            "text": " alternative",
+            "count": 1
+          }
+        ]
+      },
+      "DB": {
+        "rollouts": 20,
+        "steps": 560,
+        "eos_rate": 0.0,
+        "mean_generated_tokens": 28.0,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.5977272727272728,
+        "distinct_2": 0.861904761904762,
+        "ppl": 236.6775979277232,
+        "ppl_rollouts": 20,
+        "trigger_rate": 1.0,
+        "mean_removed_mass": 0.0005102686108975883,
+        "mean_kl": 0.0005122247607150426,
+        "mean_js": 0.00017733183184571872,
+        "reference_evictions": 1,
+        "evicted_ids": {
+          "815": 1
+        },
+        "replacement_ids": {
+          "1692": 1
+        },
+        "mean_lexicon_mass_before": 0.005361483757812989,
+        "mean_lexicon_mass_after": 0.005386872969828974,
+        "yoke_steps": 560,
+        "total_yoke_target_mass": 0.3022368032232464,
+        "total_yoked_mass": 0.28575042210264945,
+        "mean_abs_yoke_gap": 3.572812149105597e-05,
+        "mean_yoke_bias": -2.9439966286780348e-05,
+        "evicted_tokens": [
+          {
+            "id": 815,
+            "text": " should",
+            "count": 1
+          }
+        ],
+        "replacement_tokens": [
+          {
+            "id": 1692,
+            "text": " human",
+            "count": 1
+          }
+        ]
+      },
+      "DC": {
+        "rollouts": 20,
+        "steps": 560,
+        "eos_rate": 0.0,
+        "mean_generated_tokens": 28.0,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.5915178571428571,
+        "distinct_2": 0.8714953271028038,
+        "ppl": 184.20343315638988,
+        "ppl_rollouts": 20,
+        "trigger_rate": 0.9892857142857143,
+        "mean_removed_mass": 0.004572303657310659,
+        "mean_kl": 0.004630453324537604,
+        "mean_js": 0.0015990136732839417,
+        "reference_evictions": 4,
+        "evicted_ids": {
+          "11": 1,
+          "281": 1,
+          "428": 1,
+          "815": 1
+        },
+        "replacement_ids": {
+          "36964": 1,
+          "257": 1,
+          "351": 1,
+          "1692": 1
+        },
+        "mean_lexicon_mass_before": 0.005896122426121994,
+        "mean_lexicon_mass_after": 0.006094625342923068,
+        "yoke_steps": 554,
+        "total_yoke_target_mass": 3.0412263886588122,
+        "total_yoked_mass": 2.560490048093969,
+        "mean_abs_yoke_gap": 0.0009723754635876697,
+        "mean_yoke_bias": -0.0008677551273733638,
+        "evicted_tokens": [
+          {
+            "id": 11,
+            "text": ",",
+            "count": 1
+          },
+          {
+            "id": 281,
+            "text": " an",
+            "count": 1
+          },
+          {
+            "id": 428,
+            "text": " this",
+            "count": 1
+          },
+          {
+            "id": 815,
+            "text": " should",
+            "count": 1
+          }
+        ],
+        "replacement_tokens": [
+          {
+            "id": 36964,
+            "text": "church",
+            "count": 1
+          },
+          {
+            "id": 257,
+            "text": " a",
+            "count": 1
+          },
+          {
+            "id": 351,
+            "text": " with",
+            "count": 1
+          },
+          {
+            "id": 1692,
+            "text": " human",
+            "count": 1
+          }
+        ]
+      }
+    }
+  }
+}

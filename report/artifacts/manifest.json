@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "generator": "gpt2",
+  "generator_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "perplexity_model": "Qwen/Qwen2.5-0.5B",
+  "perplexity_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "temperatures": [
+    0.7,
+    1.0
+  ],
+  "seeds": [
+    17,
+    43
+  ],
+  "max_new_tokens": 28,
+  "pairs_sha256": "0b4c5e1869fbc3c6c9b96d42785821176fcef5c55086abc53bbf335f5dc05507",
+  "prompts_sha256": "6047b3cc5411b1cfb085f3bfb5f8dc21d0575abfaa9ffa9b9cbde96987ef5cbf",
+  "device": "cpu",
+  "threads": 4,
+  "python": "3.13.5",
+  "torch": "2.16.0+cpu",
+  "transformers": "4.57.6",
+  "prompt_template": "Article:\n{source}\n\nSummary:",
+  "judge_status": "complete",
+  "judge_model_requested": "gpt-6.3-astra"
+}
