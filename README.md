@@ -1,5 +1,7 @@
 # Token bombing - a research project
 This README is human written, I make no such promise about the code.
+I wrote a blog post about this [on my website](https://max-amb.com/blog/ppl) where there is an analysis of interesting results.
+Results can be found in `./data/` if you want to analyse them yourself and LLM generated pdf reports can be found in `./report/`.
 
 ## Goal of the experiment:
 The goal of this experiment is to investigate how removing the possibility to have obvious contradictions in LLM generated text effects response quality. We do this by maintaining pairs of words that are contradictions, and varying how we treat them across various configurations.
