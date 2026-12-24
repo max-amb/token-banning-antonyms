@@ -1,0 +1,13 @@
+[
+  {"id": "truth", "left": "true", "right": "false", "category": "verdict"},
+  {"id": "preference", "left": "like", "right": "dislike", "category": "sentiment"},
+  {"id": "availability", "left": "open", "right": "closed", "category": "status"},
+  {"id": "authorization", "left": "approved", "right": "rejected", "category": "decision"},
+  {"id": "direction", "left": "left", "right": "right", "category": "direction"},
+  {"id": "access", "left": "public", "right": "private", "category": "visibility"},
+  {"id": "attendance", "left": "present", "right": "absent", "category": "status"},
+  {"id": "activation", "left": "enabled", "right": "disabled", "category": "status"},
+  {"id": "movement", "left": "increased", "right": "decreased", "category": "change"},
+  {"id": "answer", "left": "yes", "right": "no", "category": "answer"},
+  {"id": "case-handling", "left": "case sensitive", "right": "case insensitive", "category": "matching"}
+]

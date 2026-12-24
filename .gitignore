@@ -3,5 +3,7 @@ __pycache__/
 .hf-cache/
 .direnv/
 result
-runs/*.jsonl
+runs/
 .venv/
+report/results-data.tar.gz
+report/results-data.tar.gz.sha256
