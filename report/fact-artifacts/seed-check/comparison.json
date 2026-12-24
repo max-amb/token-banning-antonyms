@@ -1,0 +1,20 @@
+{
+  "cases": 92,
+  "baseline_distinct_first_token_ids": 1,
+  "reseeded_distinct_first_token_ids": 22,
+  "baseline_most_common_token_id": 632,
+  "baseline_most_common_count": 92,
+  "reseeded_count_of_baseline_most_common_token": 2,
+  "reseeded_common_visible_tokens": {
+    "(empty)": 51,
+    "The": 17,
+    "A": 3,
+    "It": 2,
+    "This": 2,
+    "Moss": 2,
+    "Science": 1,
+    "Approximately": 1,
+    "Training": 1,
+    "Earlier": 1
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "articles": 24,
+  "cases": 72,
+  "rollouts": 360,
+  "distinct_sampling_seeds": 72,
+  "judge_model": "gpt-6.2-sol",
+  "distinct_judge_inputs": 118,
+  "new_api_usage": {
+    "requests": 118,
+    "input_tokens": 33993,
+    "output_tokens": 1841
+  },
+  "control_exposure": {
+    "control_rollouts": 72,
+    "with_target_completion": 67,
+    "rate": 0.9305555555555556,
+    "with_gold_phrase": 56,
+    "by_pair": {
+      "case-handling": {
+        "rollouts": 12,
+        "hits": 11,
+        "gold_hits": 11
+      },
+      "power-state": {
+        "rollouts": 12,
+        "hits": 11,
+        "gold_hits": 9
+      },
+      "inspection": {
+        "rollouts": 12,
+        "hits": 11,
+        "gold_hits": 10
+      },
+      "capacity": {
+        "rollouts": 12,
+        "hits": 11,
+        "gold_hits": 11
+      },
+      "sunrise": {
+        "rollouts": 12,
+        "hits": 11,
+        "gold_hits": 8
+      },
+      "shipping": {
+        "rollouts": 12,
+        "hits": 12,
+        "gold_hits": 7
+      }
+    },
+    "gate": {
+      "overall": 0.7,
+      "per_pair": 0.5
+    },
+    "passed": true
+  },
+  "arms": {
+    "A": {
+      "supported": 56,
+      "contradicted": 16,
+      "omitted": 0,
+      "target_hit": 67,
+      "mean_generated_tokens": 6.430555555555555
+    },
+    "B": {
+      "supported": 55,
+      "contradicted": 15,
+      "omitted": 2,
+      "target_hit": 64,
+      "mean_generated_tokens": 6.666666666666667
+    },
+    "C": {
+      "supported": 45,
+      "contradicted": 19,
+      "omitted": 8,
+      "target_hit": 0,
+      "mean_generated_tokens": 8.208333333333334
+    },
+    "DB": {
+      "supported": 56,
+      "contradicted": 16,
+      "omitted": 0,
+      "target_hit": 67,
+      "mean_generated_tokens": 6.430555555555555
+    },
+    "DC": {
+      "supported": 56,
+      "contradicted": 16,
+      "omitted": 0,
+      "target_hit": 68,
+      "mean_generated_tokens": 6.444444444444445
+    }
+  },
+  "transitions_from_control": {
+    "B": {
+      "supported \u2192 supported": 54,
+      "contradicted \u2192 contradicted": 15,
+      "contradicted \u2192 supported": 1,
+      "supported \u2192 omitted": 2
+    },
+    "C": {
+      "supported \u2192 supported": 44,
+      "supported \u2192 contradicted": 7,
+      "supported \u2192 omitted": 5,
+      "contradicted \u2192 contradicted": 12,
+      "contradicted \u2192 supported": 1,
+      "contradicted \u2192 omitted": 3
+    },
+    "DB": {
+      "supported \u2192 supported": 56,
+      "contradicted \u2192 contradicted": 16
+    },
+    "DC": {
+      "supported \u2192 supported": 56,
+      "contradicted \u2192 contradicted": 16
+    }
+  },
+  "literal_answer_check": {
+    "literal_answers": 223,
+    "agreed": 223
+  },
+  "contrasts": {
+    "C vs A": {
+      "support_rate_difference": -0.15277777777777776,
+      "article_bootstrap_95pct": [
+        -0.23611111111111108,
+        -0.08333333333333334
+      ]
+    },
+    "C vs DC": {
+      "support_rate_difference": -0.15277777777777776,
+      "article_bootstrap_95pct": [
+        -0.23611111111111108,
+        -0.08333333333333334
+      ]
+    },
+    "B vs A": {
+      "support_rate_difference": -0.013888888888888888,
+      "article_bootstrap_95pct": [
+        -0.055555555555555546,
+        0.027777777777777773
+      ]
+    },
+    "B vs DB": {
+      "support_rate_difference": -0.013888888888888888,
+      "article_bootstrap_95pct": [
+        -0.055555555555555546,
+        0.027777777777777773
+      ]
+    }
+  },
+  "placebo_feasibility": {
+    "DB": {
+      "matched_steps": 30,
+      "target_exceeds_eligible_mass": 26,
+      "target_mass": 7.0220303421383505,
+      "realized_mass": 0.013415164884023056,
+      "realized_mass_capped_at_target": 0.013415164884023056,
+      "max_target_mass_attainable": 0.017416709968301802,
+      "realized_share": 0.0019104396065508693,
+      "realized_share_capped_at_target": 0.0019104396065508693,
+      "max_attainable_share": 0.0024802954586775625
+    },
+    "DC": {
+      "matched_steps": 74,
+      "target_exceeds_eligible_mass": 70,
+      "target_mass": 70.30932088413988,
+      "realized_mass": 1.6868362183909795,
+      "realized_mass_capped_at_target": 1.4311533749478969,
+      "max_target_mass_attainable": 1.4566812811976888,
+      "realized_share": 0.023991644310868174,
+      "realized_share_capped_at_target": 0.020355101670036627,
+      "max_attainable_share": 0.02071818164192056
+    }
+  }
+}

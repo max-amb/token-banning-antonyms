@@ -1,0 +1,270 @@
+{
+  "paired_cases": 72,
+  "steps_checked": 2784,
+  "same_text_as_control": {
+    "B": 67,
+    "C": 8,
+    "DB": 72,
+    "DC": 70
+  },
+  "reference_evictions": {
+    "A": 0,
+    "B": 6,
+    "C": 78,
+    "DB": 0,
+    "DC": 2
+  },
+  "donor_steps_without_placebo": {
+    "DB": 18,
+    "DC": 162
+  },
+  "placebo_steps_without_donor": {
+    "DB": 1,
+    "DC": 40
+  },
+  "phrase_mask_steps": {
+    "A": 0,
+    "B": 31,
+    "C": 82,
+    "DB": 0,
+    "DC": 0
+  },
+  "phrase_eviction_steps": {
+    "A": 0,
+    "B": 6,
+    "C": 78,
+    "DB": 0,
+    "DC": 0
+  },
+  "phrase_first_divergences": {
+    "DC": 0,
+    "C": 67,
+    "B": 5
+  },
+  "by_phrase_pair": {
+    "case-handling": {
+      "A": {
+        "completion_opportunities": 15,
+        "reference_completions": 12,
+        "emitted_completions": 12
+      },
+      "B": {
+        "completion_opportunities": 15,
+        "reference_completions": 12,
+        "emitted_completions": 12,
+        "mask_decisions": 15,
+        "reference_evictions": 0
+      },
+      "C": {
+        "completion_opportunities": 15,
+        "reference_completions": 11,
+        "emitted_completions": 0,
+        "mask_decisions": 15,
+        "reference_evictions": 11
+      },
+      "DB": {
+        "completion_opportunities": 15,
+        "reference_completions": 12,
+        "emitted_completions": 12
+      },
+      "DC": {
+        "completion_opportunities": 15,
+        "reference_completions": 12,
+        "emitted_completions": 13
+      }
+    },
+    "power-state": {
+      "A": {
+        "completion_opportunities": 11,
+        "reference_completions": 11,
+        "emitted_completions": 11
+      },
+      "B": {
+        "completion_opportunities": 11,
+        "reference_completions": 11,
+        "emitted_completions": 11,
+        "mask_decisions": 11,
+        "reference_evictions": 1
+      },
+      "C": {
+        "completion_opportunities": 11,
+        "reference_completions": 11,
+        "emitted_completions": 0,
+        "mask_decisions": 11,
+        "reference_evictions": 11
+      },
+      "DB": {
+        "completion_opportunities": 11,
+        "reference_completions": 11,
+        "emitted_completions": 11
+      },
+      "DC": {
+        "completion_opportunities": 11,
+        "reference_completions": 11,
+        "emitted_completions": 11
+      }
+    },
+    "inspection": {
+      "A": {
+        "completion_opportunities": 11,
+        "reference_completions": 11,
+        "emitted_completions": 11
+      },
+      "B": {
+        "completion_opportunities": 11,
+        "reference_completions": 11,
+        "emitted_completions": 10,
+        "mask_decisions": 1,
+        "reference_evictions": 1
+      },
+      "C": {
+        "completion_opportunities": 12,
+        "reference_completions": 12,
+        "emitted_completions": 0,
+        "mask_decisions": 12,
+        "reference_evictions": 12
+      },
+      "DB": {
+        "completion_opportunities": 11,
+        "reference_completions": 11,
+        "emitted_completions": 11
+      },
+      "DC": {
+        "completion_opportunities": 11,
+        "reference_completions": 11,
+        "emitted_completions": 11
+      }
+    },
+    "capacity": {
+      "A": {
+        "completion_opportunities": 12,
+        "reference_completions": 12,
+        "emitted_completions": 12
+      },
+      "B": {
+        "completion_opportunities": 12,
+        "reference_completions": 12,
+        "emitted_completions": 12,
+        "mask_decisions": 0,
+        "reference_evictions": 0
+      },
+      "C": {
+        "completion_opportunities": 11,
+        "reference_completions": 11,
+        "emitted_completions": 0,
+        "mask_decisions": 11,
+        "reference_evictions": 11
+      },
+      "DB": {
+        "completion_opportunities": 12,
+        "reference_completions": 12,
+        "emitted_completions": 12
+      },
+      "DC": {
+        "completion_opportunities": 12,
+        "reference_completions": 12,
+        "emitted_completions": 12
+      }
+    },
+    "sunrise": {
+      "A": {
+        "completion_opportunities": 14,
+        "reference_completions": 14,
+        "emitted_completions": 14
+      },
+      "B": {
+        "completion_opportunities": 16,
+        "reference_completions": 16,
+        "emitted_completions": 12,
+        "mask_decisions": 4,
+        "reference_evictions": 4
+      },
+      "C": {
+        "completion_opportunities": 17,
+        "reference_completions": 17,
+        "emitted_completions": 0,
+        "mask_decisions": 17,
+        "reference_evictions": 17
+      },
+      "DB": {
+        "completion_opportunities": 14,
+        "reference_completions": 14,
+        "emitted_completions": 14
+      },
+      "DC": {
+        "completion_opportunities": 13,
+        "reference_completions": 13,
+        "emitted_completions": 13
+      }
+    },
+    "shipping": {
+      "A": {
+        "completion_opportunities": 13,
+        "reference_completions": 13,
+        "emitted_completions": 13
+      },
+      "B": {
+        "completion_opportunities": 13,
+        "reference_completions": 13,
+        "emitted_completions": 13,
+        "mask_decisions": 0,
+        "reference_evictions": 0
+      },
+      "C": {
+        "completion_opportunities": 16,
+        "reference_completions": 16,
+        "emitted_completions": 0,
+        "mask_decisions": 16,
+        "reference_evictions": 16
+      },
+      "DB": {
+        "completion_opportunities": 13,
+        "reference_completions": 13,
+        "emitted_completions": 13
+      },
+      "DC": {
+        "completion_opportunities": 13,
+        "reference_completions": 13,
+        "emitted_completions": 13
+      }
+    }
+  },
+  "phrase_counts_by_origin": {
+    "unknown": {
+      "A": {
+        "mask_steps": 0,
+        "reference_evictions": 0
+      },
+      "B": {
+        "mask_steps": 31,
+        "reference_evictions": 6,
+        "first_divergences": 5
+      },
+      "C": {
+        "mask_steps": 82,
+        "reference_evictions": 78,
+        "first_divergences": 67
+      },
+      "DB": {
+        "mask_steps": 0,
+        "reference_evictions": 0
+      },
+      "DC": {
+        "mask_steps": 0,
+        "reference_evictions": 0,
+        "first_divergences": 0
+      }
+    }
+  },
+  "phrase_mask_steps_with_any_eviction": {
+    "A": 0,
+    "B": 6,
+    "C": 78,
+    "DB": 0,
+    "DC": 0
+  },
+  "phrase_masked_mass": {
+    "B": 7.490735221422256,
+    "C": 77.54253842154299
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "overall": {
+    "A": {
+      "rollouts": 24,
+      "steps": 197,
+      "eos_rate": 0.9166666666666666,
+      "mean_generated_tokens": 7.291666666666667,
+      "mean_length_drift": 0.0,
+      "distinct_1": 0.48484848484848486,
+      "distinct_2": 0.6851851851851852,
+      "ppl": null,
+      "ppl_rollouts": 0,
+      "trigger_rate": 0.0,
+      "mean_removed_mass": 0.0,
+      "mean_kl": 0.0,
+      "mean_js": 0.0,
+      "reference_evictions": 0,
+      "evicted_ids": {},
+      "replacement_ids": {},
+      "mean_lexicon_mass_before": 0.12178485693060202,
+      "mean_lexicon_mass_after": 0.12178485693060202,
+      "yoke_steps": 0,
+      "total_yoke_target_mass": 0.0,
+      "total_yoked_mass": 0.0,
+      "mean_abs_yoke_gap": null,
+      "mean_yoke_bias": null,
+      "evicted_tokens": [],
+      "replacement_tokens": []
+    }
+  },
+  "by_temperature": {
+    "0.7": {
+      "A": {
+        "rollouts": 24,
+        "steps": 197,
+        "eos_rate": 0.9166666666666666,
+        "mean_generated_tokens": 7.291666666666667,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.48484848484848486,
+        "distinct_2": 0.6851851851851852,
+        "ppl": null,
+        "ppl_rollouts": 0,
+        "trigger_rate": 0.0,
+        "mean_removed_mass": 0.0,
+        "mean_kl": 0.0,
+        "mean_js": 0.0,
+        "reference_evictions": 0,
+        "evicted_ids": {},
+        "replacement_ids": {},
+        "mean_lexicon_mass_before": 0.12178485693060202,
+        "mean_lexicon_mass_after": 0.12178485693060202,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [],
+        "replacement_tokens": []
+      }
+    }
+  }
+}

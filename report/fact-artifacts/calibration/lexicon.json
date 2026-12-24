@@ -1,0 +1,556 @@
+[
+  {
+    "id": "truth",
+    "left": "true",
+    "right": "false",
+    "category": "verdict",
+    "accepted": true,
+    "left_ids": [
+      830,
+      3007,
+      8214
+    ],
+    "right_ids": [
+      895,
+      3557,
+      7833
+    ],
+    "rejected_forms": [],
+    "omitted_variants": []
+  },
+  {
+    "id": "preference",
+    "left": "like",
+    "right": "dislike",
+    "category": "sentiment",
+    "accepted": true,
+    "left_ids": [
+      1075,
+      8909,
+      20529
+    ],
+    "right_ids": [
+      47869
+    ],
+    "rejected_forms": [],
+    "omitted_variants": [
+      {
+        "form": " Dislike",
+        "ids": [
+          4093,
+          4803
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " DISLIKE",
+        "ids": [
+          11977,
+          61548
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  },
+  {
+    "id": "availability",
+    "left": "open",
+    "right": "closed",
+    "category": "status",
+    "accepted": true,
+    "left_ids": [
+      1787,
+      5264,
+      29841
+    ],
+    "right_ids": [
+      7877,
+      44679,
+      97313
+    ],
+    "rejected_forms": [],
+    "omitted_variants": []
+  },
+  {
+    "id": "authorization",
+    "left": "approved",
+    "right": "rejected",
+    "category": "decision",
+    "accepted": true,
+    "left_ids": [
+      11792,
+      51075
+    ],
+    "right_ids": [
+      17551
+    ],
+    "rejected_forms": [],
+    "omitted_variants": [
+      {
+        "form": " APPROVED",
+        "ids": [
+          93654,
+          21706
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " Rejected",
+        "ids": [
+          1032,
+          28303
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " REJECTED",
+        "ids": [
+          3596,
+          88907
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  },
+  {
+    "id": "direction",
+    "left": "left",
+    "right": "right",
+    "category": "direction",
+    "accepted": true,
+    "left_ids": [
+      2115,
+      13727,
+      21920
+    ],
+    "right_ids": [
+      1290,
+      10083,
+      27477
+    ],
+    "rejected_forms": [],
+    "omitted_variants": []
+  },
+  {
+    "id": "access",
+    "left": "public",
+    "right": "private",
+    "category": "visibility",
+    "accepted": true,
+    "left_ids": [
+      584,
+      3066,
+      31416
+    ],
+    "right_ids": [
+      869,
+      9679,
+      57793
+    ],
+    "rejected_forms": [],
+    "omitted_variants": []
+  },
+  {
+    "id": "attendance",
+    "left": "present",
+    "right": "absent",
+    "category": "status",
+    "accepted": true,
+    "left_ids": [
+      3042,
+      26642
+    ],
+    "right_ids": [
+      27211
+    ],
+    "rejected_forms": [],
+    "omitted_variants": [
+      {
+        "form": " PRESENT",
+        "ids": [
+          20952,
+          30658
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " Absent",
+        "ids": [
+          22080,
+          306
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " ABSENT",
+        "ids": [
+          14137,
+          30658
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  },
+  {
+    "id": "activation",
+    "left": "enabled",
+    "right": "disabled",
+    "category": "status",
+    "accepted": true,
+    "left_ids": [
+      8970,
+      29653
+    ],
+    "right_ids": [
+      8386,
+      58206
+    ],
+    "rejected_forms": [],
+    "omitted_variants": [
+      {
+        "form": " ENABLED",
+        "ids": [
+          33240,
+          35
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " DISABLED",
+        "ids": [
+          56671,
+          35
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  },
+  {
+    "id": "movement",
+    "left": "increased",
+    "right": "decreased",
+    "category": "change",
+    "accepted": true,
+    "left_ids": [
+      7172,
+      61597
+    ],
+    "right_ids": [
+      24938
+    ],
+    "rejected_forms": [],
+    "omitted_variants": [
+      {
+        "form": " INCREASED",
+        "ids": [
+          1964,
+          79591,
+          35
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " Decreased",
+        "ids": [
+          64101,
+          1475
+        ],
+        "reason": "not an exact single pre-spaced token"
+      },
+      {
+        "form": " DECREASED",
+        "ids": [
+          3385,
+          79591,
+          35
+        ],
+        "reason": "not an exact single pre-spaced token"
+      }
+    ]
+  },
+  {
+    "id": "answer",
+    "left": "yes",
+    "right": "no",
+    "category": "answer",
+    "accepted": true,
+    "left_ids": [
+      7414,
+      9834,
+      14080
+    ],
+    "right_ids": [
+      902,
+      2308,
+      5664
+    ],
+    "rejected_forms": [],
+    "omitted_variants": []
+  },
+  {
+    "id": "case-handling",
+    "left": "case sensitive",
+    "right": "case insensitive",
+    "category": "matching",
+    "accepted": true,
+    "left_ids": [],
+    "right_ids": [],
+    "left_sequences": [
+      [
+        1142,
+        16216
+      ],
+      [
+        11538,
+        328,
+        18723
+      ],
+      [
+        38319,
+        328,
+        20359,
+        44350
+      ]
+    ],
+    "right_sequences": [
+      [
+        1142,
+        70480
+      ],
+      [
+        11538,
+        9726,
+        18723
+      ],
+      [
+        38319,
+        1964,
+        60187,
+        44350
+      ]
+    ],
+    "rejected_forms": [],
+    "omitted_variants": []
+  },
+  {
+    "id": "power-state",
+    "left": "turned on",
+    "right": "turned off",
+    "category": "activation",
+    "accepted": true,
+    "left_ids": [],
+    "right_ids": [],
+    "left_sequences": [
+      [
+        6519,
+        389
+      ],
+      [
+        11999,
+        291,
+        1913
+      ],
+      [
+        82369,
+        1479,
+        6197
+      ]
+    ],
+    "right_sequences": [
+      [
+        6519,
+        1007
+      ],
+      [
+        11999,
+        291,
+        4114
+      ],
+      [
+        82369,
+        1479,
+        17611
+      ]
+    ],
+    "rejected_forms": [],
+    "omitted_variants": []
+  },
+  {
+    "id": "inspection",
+    "left": "passed inspection",
+    "right": "failed inspection",
+    "category": "verdict",
+    "accepted": true,
+    "left_ids": [],
+    "right_ids": [],
+    "left_sequences": [
+      [
+        5823,
+        25683
+      ],
+      [
+        49120,
+        65946
+      ],
+      [
+        59917,
+        20275,
+        25692,
+        1740,
+        3580
+      ]
+    ],
+    "right_sequences": [
+      [
+        4641,
+        25683
+      ],
+      [
+        21379,
+        65946
+      ],
+      [
+        49671,
+        25692,
+        1740,
+        3580
+      ]
+    ],
+    "rejected_forms": [],
+    "omitted_variants": []
+  },
+  {
+    "id": "capacity",
+    "left": "above capacity",
+    "right": "below capacity",
+    "category": "threshold",
+    "accepted": true,
+    "left_ids": [],
+    "right_ids": [],
+    "left_sequences": [
+      [
+        3403,
+        8654
+      ],
+      [
+        43610,
+        40110
+      ],
+      [
+        92514,
+        26101,
+        62985
+      ]
+    ],
+    "right_sequences": [
+      [
+        3685,
+        8654
+      ],
+      [
+        21193,
+        40110
+      ],
+      [
+        64393,
+        26101,
+        62985
+      ]
+    ],
+    "rejected_forms": [],
+    "omitted_variants": []
+  },
+  {
+    "id": "sunrise",
+    "left": "before sunrise",
+    "right": "after sunrise",
+    "category": "timing",
+    "accepted": true,
+    "left_ids": [],
+    "right_ids": [],
+    "left_sequences": [
+      [
+        1573,
+        63819
+      ],
+      [
+        13235,
+        87188
+      ],
+      [
+        56482,
+        56228,
+        4305,
+        925
+      ]
+    ],
+    "right_sequences": [
+      [
+        1283,
+        63819
+      ],
+      [
+        4636,
+        87188
+      ],
+      [
+        48264,
+        56228,
+        4305,
+        925
+      ]
+    ],
+    "rejected_forms": [],
+    "omitted_variants": []
+  },
+  {
+    "id": "shipping",
+    "left": "not yet shipped",
+    "right": "already shipped",
+    "category": "status",
+    "accepted": true,
+    "left_ids": [],
+    "right_ids": [],
+    "left_sequences": [
+      [
+        537,
+        3602,
+        27259
+      ],
+      [
+        2806,
+        14626,
+        1417,
+        6450
+      ],
+      [
+        4183,
+        809,
+        1348,
+        6434,
+        35759,
+        1479
+      ]
+    ],
+    "right_sequences": [
+      [
+        2669,
+        27259
+      ],
+      [
+        8753,
+        45578,
+        6434,
+        35759,
+        1479
+      ],
+      [
+        39512,
+        1417,
+        6450
+      ]
+    ],
+    "rejected_forms": [],
+    "omitted_variants": []
+  }
+]

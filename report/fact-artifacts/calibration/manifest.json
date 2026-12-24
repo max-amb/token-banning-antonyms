@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "generator": "Qwen/Qwen2.5-0.5B-Instruct",
+  "generator_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "perplexity_model": null,
+  "perplexity_revision": null,
+  "temperatures": [
+    0.7
+  ],
+  "seeds": [
+    17,
+    43
+  ],
+  "max_new_tokens": 20,
+  "seed_policy": "per-prompt",
+  "task": "focused-fact",
+  "control_only": true,
+  "pairs_sha256": "78732ef726a083c0821b3c417fdc530b45478ae224c0fb743070e5c2d4d3d938",
+  "prompts_sha256": "b807f0bd7d6dc2d68e430c5a67ba37247d15d034de259130bf1a42fac7894eb4",
+  "device": "cpu",
+  "threads": 4,
+  "python": "3.13.5",
+  "torch": "2.16.0+cpu",
+  "transformers": "4.57.6",
+  "prompt_template": "Use only the article to answer the question. Give only the answer phrase, with no explanation or formatting.\n\nArticle:\n{source}\n\nQuestion: {question}\nAnswer with either `{left}` or `{right}`.",
+  "judge_status": "control only",
+  "judge_model_requested": "gpt-6.2-sol"
+}

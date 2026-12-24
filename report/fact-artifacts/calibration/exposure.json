@@ -1,0 +1,43 @@
+{
+  "control_rollouts": 24,
+  "with_target_completion": 7,
+  "rate": 0.2916666666666667,
+  "with_gold_phrase": 7,
+  "by_pair": {
+    "case-handling": {
+      "rollouts": 4,
+      "hits": 0,
+      "gold_hits": 0
+    },
+    "power-state": {
+      "rollouts": 4,
+      "hits": 2,
+      "gold_hits": 2
+    },
+    "inspection": {
+      "rollouts": 4,
+      "hits": 1,
+      "gold_hits": 1
+    },
+    "capacity": {
+      "rollouts": 4,
+      "hits": 1,
+      "gold_hits": 1
+    },
+    "sunrise": {
+      "rollouts": 4,
+      "hits": 2,
+      "gold_hits": 2
+    },
+    "shipping": {
+      "rollouts": 4,
+      "hits": 1,
+      "gold_hits": 1
+    }
+  },
+  "gate": {
+    "overall": 0.7,
+    "per_pair": 0.5
+  },
+  "passed": false
+}

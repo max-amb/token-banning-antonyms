@@ -1,0 +1,73 @@
+{
+  "paired_cases": 24,
+  "steps_checked": 197,
+  "same_text_as_control": {},
+  "reference_evictions": {
+    "A": 0
+  },
+  "donor_steps_without_placebo": {},
+  "placebo_steps_without_donor": {},
+  "phrase_mask_steps": {
+    "A": 0
+  },
+  "phrase_eviction_steps": {
+    "A": 0
+  },
+  "phrase_first_divergences": {},
+  "by_phrase_pair": {
+    "case-handling": {
+      "A": {
+        "completion_opportunities": 2,
+        "reference_completions": 2,
+        "emitted_completions": 2
+      }
+    },
+    "power-state": {
+      "A": {
+        "completion_opportunities": 3,
+        "reference_completions": 3,
+        "emitted_completions": 3
+      }
+    },
+    "inspection": {
+      "A": {
+        "completion_opportunities": 4,
+        "reference_completions": 4,
+        "emitted_completions": 4
+      }
+    },
+    "capacity": {
+      "A": {
+        "completion_opportunities": 4,
+        "reference_completions": 4,
+        "emitted_completions": 4
+      }
+    },
+    "sunrise": {
+      "A": {
+        "completion_opportunities": 7,
+        "reference_completions": 7,
+        "emitted_completions": 7
+      }
+    },
+    "shipping": {
+      "A": {
+        "completion_opportunities": 4,
+        "reference_completions": 4,
+        "emitted_completions": 4
+      }
+    }
+  },
+  "phrase_counts_by_origin": {
+    "unknown": {
+      "A": {
+        "mask_steps": 0,
+        "reference_evictions": 0
+      }
+    }
+  },
+  "phrase_mask_steps_with_any_eviction": {
+    "A": 0
+  },
+  "phrase_masked_mass": {}
+}

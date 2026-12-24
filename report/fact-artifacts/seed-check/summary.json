@@ -1,0 +1,91 @@
+{
+  "overall": {
+    "A": {
+      "rollouts": 92,
+      "steps": 92,
+      "eos_rate": 0.0,
+      "mean_generated_tokens": 1.0,
+      "mean_length_drift": 0.0,
+      "distinct_1": 0.4878048780487805,
+      "distinct_2": null,
+      "ppl": null,
+      "ppl_rollouts": 0,
+      "trigger_rate": 0.0,
+      "mean_removed_mass": 0.0,
+      "mean_kl": 0.0,
+      "mean_js": 0.0,
+      "reference_evictions": 0,
+      "evicted_ids": {},
+      "replacement_ids": {},
+      "mean_lexicon_mass_before": 0.0026854345888186024,
+      "mean_lexicon_mass_after": 0.0026854345888186024,
+      "yoke_steps": 0,
+      "total_yoke_target_mass": 0.0,
+      "total_yoked_mass": 0.0,
+      "mean_abs_yoke_gap": null,
+      "mean_yoke_bias": null,
+      "evicted_tokens": [],
+      "replacement_tokens": []
+    }
+  },
+  "by_temperature": {
+    "0.7": {
+      "A": {
+        "rollouts": 46,
+        "steps": 46,
+        "eos_rate": 0.0,
+        "mean_generated_tokens": 1.0,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.3333333333333333,
+        "distinct_2": null,
+        "ppl": null,
+        "ppl_rollouts": 0,
+        "trigger_rate": 0.0,
+        "mean_removed_mass": 0.0,
+        "mean_kl": 0.0,
+        "mean_js": 0.0,
+        "reference_evictions": 0,
+        "evicted_ids": {},
+        "replacement_ids": {},
+        "mean_lexicon_mass_before": 0.0007267812504411101,
+        "mean_lexicon_mass_after": 0.0007267812504411101,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [],
+        "replacement_tokens": []
+      }
+    },
+    "1.0": {
+      "A": {
+        "rollouts": 46,
+        "steps": 46,
+        "eos_rate": 0.0,
+        "mean_generated_tokens": 1.0,
+        "mean_length_drift": 0.0,
+        "distinct_1": 0.6896551724137931,
+        "distinct_2": null,
+        "ppl": null,
+        "ppl_rollouts": 0,
+        "trigger_rate": 0.0,
+        "mean_removed_mass": 0.0,
+        "mean_kl": 0.0,
+        "mean_js": 0.0,
+        "reference_evictions": 0,
+        "evicted_ids": {},
+        "replacement_ids": {},
+        "mean_lexicon_mass_before": 0.004644087927196095,
+        "mean_lexicon_mass_after": 0.004644087927196095,
+        "yoke_steps": 0,
+        "total_yoke_target_mass": 0.0,
+        "total_yoked_mass": 0.0,
+        "mean_abs_yoke_gap": null,
+        "mean_yoke_bias": null,
+        "evicted_tokens": [],
+        "replacement_tokens": []
+      }
+    }
+  }
+}
