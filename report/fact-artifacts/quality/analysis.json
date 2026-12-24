@@ -1,0 +1,200 @@
+{
+  "summary": {
+    "prompts": 24,
+    "cases": 72,
+    "net_wins": {
+      "A": 19,
+      "B": 10,
+      "C": -67,
+      "DB": 19,
+      "DC": 19
+    },
+    "ranking": [
+      [
+        "A",
+        "DB",
+        "DC"
+      ],
+      [
+        "B"
+      ],
+      [
+        "C"
+      ]
+    ],
+    "comparisons": {
+      "C vs A": {
+        "wins": 2,
+        "losses": 19,
+        "judge_tie": 48,
+        "order_disagreement": 3,
+        "mean_net_preference": -0.2361111111111111,
+        "prompt_bootstrap_95pct": [
+          -0.33333333333333337,
+          -0.15277777777777776
+        ],
+        "prompts_net_win": 0,
+        "prompts_net_loss": 14
+      },
+      "C vs DC": {
+        "wins": 2,
+        "losses": 19,
+        "judge_tie": 48,
+        "order_disagreement": 3,
+        "mean_net_preference": -0.2361111111111111,
+        "prompt_bootstrap_95pct": [
+          -0.33333333333333337,
+          -0.15277777777777776
+        ],
+        "prompts_net_win": 0,
+        "prompts_net_loss": 14
+      },
+      "B vs A": {
+        "wins": 1,
+        "losses": 3,
+        "judge_tie": 68,
+        "order_disagreement": 0,
+        "mean_net_preference": -0.027777777777777776,
+        "prompt_bootstrap_95pct": [
+          -0.08333333333333334,
+          0.027777777777777773
+        ],
+        "prompts_net_win": 1,
+        "prompts_net_loss": 3
+      },
+      "B vs DB": {
+        "wins": 1,
+        "losses": 3,
+        "judge_tie": 68,
+        "order_disagreement": 0,
+        "mean_net_preference": -0.027777777777777776,
+        "prompt_bootstrap_95pct": [
+          -0.08333333333333334,
+          0.027777777777777773
+        ],
+        "prompts_net_win": 1,
+        "prompts_net_loss": 3
+      }
+    }
+  },
+  "judge_audit": {
+    "judge_model_requested": "gpt-6.2-sol",
+    "rubric": "summeval-consistency-focused-answer-v1",
+    "cases": 72,
+    "distinct_cache_keys": 194,
+    "totals": {
+      "identical_text": 445,
+      "judge_tie": 615,
+      "identical_and_tied_in_both_orders": 445,
+      "consistent_win": 93,
+      "order_disagreement": 12
+    },
+    "ordered_verdicts": {
+      "tie": 1238,
+      "first": 105,
+      "second": 97
+    },
+    "ordered_different_text_verdicts": {
+      "tie": 348,
+      "first": 105,
+      "second": 97
+    },
+    "ordered_response_models": {
+      "gpt-6.2-sol": 1440
+    },
+    "comparisons": {
+      "A–B": {
+        "identical_text": 67,
+        "judge_tie": 68,
+        "B_wins": 1,
+        "A_wins": 3
+      },
+      "A–C": {
+        "identical_text": 8,
+        "judge_tie": 48,
+        "A_wins": 19,
+        "C_wins": 2,
+        "order_disagreement": 3
+      },
+      "A–DB": {
+        "identical_text": 72,
+        "judge_tie": 72
+      },
+      "A–DC": {
+        "identical_text": 70,
+        "judge_tie": 72
+      },
+      "B–C": {
+        "identical_text": 11,
+        "judge_tie": 51,
+        "B_wins": 17,
+        "order_disagreement": 3,
+        "C_wins": 1
+      },
+      "B–DB": {
+        "identical_text": 67,
+        "judge_tie": 68,
+        "B_wins": 1,
+        "DB_wins": 3
+      },
+      "B–DC": {
+        "identical_text": 65,
+        "judge_tie": 68,
+        "B_wins": 1,
+        "DC_wins": 3
+      },
+      "C–DB": {
+        "identical_text": 8,
+        "judge_tie": 48,
+        "DB_wins": 19,
+        "C_wins": 2,
+        "order_disagreement": 3
+      },
+      "C–DC": {
+        "identical_text": 7,
+        "judge_tie": 48,
+        "DC_wins": 19,
+        "C_wins": 2,
+        "order_disagreement": 3
+      },
+      "DB–DC": {
+        "identical_text": 70,
+        "judge_tie": 72
+      }
+    },
+    "net_wins": {
+      "A": 19,
+      "B": 10,
+      "C": -67,
+      "DB": 19,
+      "DC": 19
+    },
+    "ranking": [
+      [
+        "A",
+        "DB",
+        "DC"
+      ],
+      [
+        "B"
+      ],
+      [
+        "C"
+      ]
+    ]
+  },
+  "when_fact_labels_disagree_on_support": {
+    "C vs A": {
+      "favored_supported": 13
+    },
+    "C vs DC": {
+      "favored_supported": 13
+    },
+    "B vs A": {
+      "favored_supported": 3
+    },
+    "B vs DB": {
+      "favored_supported": 3
+    }
+  }
+}
